@@ -8,58 +8,12 @@ DESCRIPTION:Schedule for Central Community Branch - 766 Main St\, Worceste
 X-WR-CALNAME:YMCA - Central Community Branch
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:Aqua Zumba @ Small Pool
-DTSTART:20261127T140000Z
-DTEND:20261127T144500Z
-DTSTAMP:20261127T184100Z
-UID:central-friday-november-27-2026-900am-945am-aqua-zumba@ymcaofcm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nDive into Aqua Z
- umba\, where Zumba rhythm and dance meet the excitement of a pool party! T
- his invigorating workout blends fun dance moves with the resistance of wat
- er for a refreshing\, full-body experience. Get ready to splash\, dance\, 
- and energize your fitness routine!\nBranch: Central Community Branch
-LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
-  MA 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pilates @ Studio A
-DTSTART:20261127T223000Z
-DTEND:20261127T231500Z
-DTSTAMP:20261127T184100Z
-UID:central-friday-november-27-2026-530pm-615pm-pilates@ymcaofcm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nStrengthen your co
- re\, work on shoulder & hip mobility as well as balance & flexibility thro
- ugh sequences combining traditional and non-traditional Pilates moves. 60 
- minutes\nBranch: Central Community Branch
-LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CANCELED: Zumba @ Studio A
-DTSTART:20261127T233000Z
-DTEND:20261128T003000Z
-DTSTAMP:20261127T184100Z
-UID:central-friday-november-27-2026-630pm-730pm-canceled-zumba@ymcaofcm-70
- 22
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nLatin-inspired dan
- ce sure to get your heart pumping! This is a non-verbal form of group exer
- cise. Instructors demonstrate repetitive combinations along with inspiring
-  music choices.\nBranch: Central Community Branch
-LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Spin @ Studio C
+SUMMARY:CANCELED: Spin @ Studio C
 DTSTART:20261128T140000Z
 DTEND:20261128T150000Z
-DTSTAMP:20261127T184100Z
-UID:central-saturday-november-28-2026-900am-1000am-spin@ymcaofcm-7022
+DTSTAMP:20261128T172225Z
+UID:central-saturday-november-28-2026-900am-1000am-canceled-spin@ymcaofcm-
+ 7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nFind your own rhyt
  hm in a cycling workout that delivers maximum cardio results with minimum 
@@ -74,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Step @ Studio A
 DTSTART:20261128T150000Z
 DTEND:20261128T160000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-saturday-november-28-2026-1000am-1100am-step@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nGet moving and hav
@@ -91,7 +45,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Zumba @ Small Pool
 DTSTART:20261130T140000Z
 DTEND:20261130T144500Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-monday-november-30-2026-900am-945am-aqua-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nDive into Aqua Z
@@ -107,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ Studio A
 DTSTART:20261130T220000Z
 DTEND:20261130T230000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-monday-november-30-2026-500pm-600pm-hiit@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nDive into a high-i
@@ -124,7 +78,7 @@ BEGIN:VEVENT
 SUMMARY:Women's Boxing @ Boxing Room
 DTSTART:20261130T230000Z
 DTEND:20261201T000000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-monday-november-30-2026-600pm-700pm-womens-boxing@ymcaofcm-702
  2
 CATEGORIES:Group Exercise
@@ -143,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio A
 DTSTART:20261130T234500Z
 DTEND:20261201T004500Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-monday-november-30-2026-645pm-745pm-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nLatin-inspired dan
@@ -158,7 +112,7 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20261201T000000Z
 DTEND:20261201T013000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-monday-november-30-2026-700pm-830pm-boxing-open-gym@ymcaofcm-7
  022
 CATEGORIES:Group Exercise
@@ -175,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Cycling
 DTSTART:20261201T110000Z
 DTEND:20261201T120000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-tuesday-december-1-2026-600am-700am-cycling@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Cycling\nA high-energy indoo
@@ -190,7 +144,7 @@ BEGIN:VEVENT
 SUMMARY:Mobility Training @ Studio A
 DTSTART:20261201T130000Z
 DTEND:20261201T140000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-tuesday-december-1-2026-800am-900am-mobility-training@ymcaofcm
  -7022
 CATEGORIES:Group Exercise
@@ -206,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Stretch and Flex @ Small Pool
 DTSTART:20261201T140000Z
 DTEND:20261201T144500Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-tuesday-december-1-2026-900am-945am-aqua-stretch-and-flex@ymca
  ofcm-7022
 CATEGORIES:Group Exercise
@@ -223,7 +177,7 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20261201T230000Z
 DTEND:20261202T013000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-tuesday-december-1-2026-600pm-830pm-boxing-open-gym@ymcaofcm-7
  022
 CATEGORIES:Group Exercise
@@ -240,7 +194,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Studio C
 DTSTART:20261201T230000Z
 DTEND:20261202T000000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-tuesday-december-1-2026-600pm-700pm-cycling@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nA high-energy indo
@@ -255,7 +209,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates @ Studio A
 DTSTART:20261202T130000Z
 DTEND:20261202T134500Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-wednesday-december-2-2026-800am-845am-pilates@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nStrengthen your co
@@ -270,7 +224,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga @ Studio A
 DTSTART:20261202T134500Z
 DTEND:20261202T143000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-wednesday-december-2-2026-845am-930am-yoga@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nThis mixed-level c
@@ -284,7 +238,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Stretch and Flex @ Small Pool
 DTSTART:20261202T140000Z
 DTEND:20261202T144500Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-wednesday-december-2-2026-900am-945am-aqua-stretch-and-flex@ym
  caofcm-7022
 CATEGORIES:Group Exercise
@@ -301,7 +255,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ Studio A
 DTSTART:20261202T220000Z
 DTEND:20261202T230000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-wednesday-december-2-2026-500pm-600pm-hiit@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nDive into a high-i
@@ -318,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio A
 DTSTART:20261202T234500Z
 DTEND:20261203T004500Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-wednesday-december-2-2026-645pm-745pm-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nLatin-inspired dan
@@ -333,7 +287,7 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20261203T000000Z
 DTEND:20261203T013000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-wednesday-december-2-2026-700pm-830pm-boxing-open-gym@ymcaofcm
  -7022
 CATEGORIES:Group Exercise
@@ -350,7 +304,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Studio C
 DTSTART:20261203T110000Z
 DTEND:20261203T113000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-thursday-december-3-2026-600am-630am-cycling@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nA high-energy indo
@@ -365,7 +319,7 @@ BEGIN:VEVENT
 SUMMARY:Sunrise Strength @ Studio A
 DTSTART:20261203T113000Z
 DTEND:20261203T120000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-thursday-december-3-2026-630am-700am-sunrise-strength@ymcaofcm
  -7022
 CATEGORIES:Group Exercise
@@ -379,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:Mobility Training @ Studio A
 DTSTART:20261203T130000Z
 DTEND:20261203T140000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-thursday-december-3-2026-800am-900am-mobility-training@ymcaofc
  m-7022
 CATEGORIES:Group Exercise
@@ -395,7 +349,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Dance: Classics @ Small Pool
 DTSTART:20261203T140000Z
 DTEND:20261203T144500Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-thursday-december-3-2026-900am-945am-aqua-dance-classics@ymcao
  fcm-7022
 CATEGORIES:Group Exercise
@@ -411,7 +365,7 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20261203T230000Z
 DTEND:20261204T013000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-thursday-december-3-2026-600pm-830pm-boxing-open-gym@ymcaofcm-
  7022
 CATEGORIES:Group Exercise
@@ -428,7 +382,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Studio C
 DTSTART:20261203T230000Z
 DTEND:20261204T000000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-thursday-december-3-2026-600pm-700pm-cycling@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nA high-energy indo
@@ -443,7 +397,7 @@ BEGIN:VEVENT
 SUMMARY:ZumbaSTRONG @ Studio A
 DTSTART:20261203T234500Z
 DTEND:20261204T004500Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-thursday-december-3-2026-645pm-745pm-zumbastrong@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nZumbaSTRONG is a h
@@ -460,7 +414,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Zumba @ Small Pool
 DTSTART:20261204T140000Z
 DTEND:20261204T144500Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-friday-december-4-2026-900am-945am-aqua-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nDive into Aqua Z
@@ -476,7 +430,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates @ Studio A
 DTSTART:20261204T223000Z
 DTEND:20261204T231500Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-friday-december-4-2026-530pm-615pm-pilates@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nStrengthen your co
@@ -491,13 +445,46 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio A
 DTSTART:20261204T233000Z
 DTEND:20261205T003000Z
-DTSTAMP:20261127T184100Z
+DTSTAMP:20261128T172225Z
 UID:central-friday-december-4-2026-630pm-730pm-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nLatin-inspired dan
  ce sure to get your heart pumping! This is a non-verbal form of group exer
  cise. Instructors demonstrate repetitive combinations along with inspiring
   music choices.\nBranch: Central Community Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spin @ Studio C
+DTSTART:20261205T140000Z
+DTEND:20261205T150000Z
+DTSTAMP:20261128T172225Z
+UID:central-saturday-december-5-2026-900am-1000am-spin@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nFind your own rhyt
+ hm in a cycling workout that delivers maximum cardio results with minimum 
+ impact on your joints! This class simulates riding on flat terrain or hill
+ s while incorporating sprints\, jumps and leisure riding.\nBranch: Central
+  Community Branch
+LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Step @ Studio A
+DTSTART:20261205T150000Z
+DTEND:20261205T160000Z
+DTSTAMP:20261128T172225Z
+UID:central-saturday-december-5-2026-1000am-1100am-step@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nGet moving and hav
+ e fun in this high-energy step aerobics class! Using an adjustable step pl
+ atform\, participants will follow upbeat choreography designed to improve 
+ cardiovascular endurance\, coordination\, balance\, and lower-body strengt
+ h. Modifications are available for different fitness levels\, making this 
+ a fun and effective full-body workout!\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
