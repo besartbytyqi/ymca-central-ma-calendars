@@ -1,11 +1,6 @@
-# Greendale Family Branch - 75 Shore Dr, Worcester, MA 01605 - 2026-11-28 to 2026-12-04
-# 74 events
+# Greendale Family Branch - 75 Shore Dr, Worcester, MA 01605 - 2026-11-29 to 2026-12-05
+# 71 events
 
-Sat 11/28 08:15AM - 09:00AM | Les Mills Body Combat Rotation @ Main Studio (Lower Level) [Group Exercise]
-Sat 11/28 08:30AM - 09:15AM | Cycling /Rotating Instructors @ Spin Studio (Lower Level) [Group Exercise]
-Sat 11/28 09:15AM - 10:15AM | Power PiYo with Pat D @ SMB Studio (Main Level) [Group Exercise]
-Sat 11/28 09:30AM - 10:15AM | Gladiator Fitness HIIT w/Geoff @ HIIT DECK (Wellness Center) [Group Exercise]
-Sat 11/28 09:30AM - 10:30AM | Les Mills BodyPump w/Francesca @ Main Studio (Lower Level) [Group Exercise]
 Sun 11/29 08:15AM - 09:00AM | Stretch, Flex, &amp; Reset w/Jacob @ SMB Studio (Main Level) [Group Exercise]
 Sun 11/29 09:30AM - 10:30AM | Pilates with Pat D. @ SMB Studio (Main Level) [Group Exercise]
 Mon 11/30 05:30AM - 06:30AM | Les Mills Body Pump w/Theresa @ Main Studio (Lower Level) [Group Exercise]
@@ -75,3 +70,5 @@ Sat 12/05 08:30AM - 09:15AM | Cycling /Rotating Instructors @ Spin Studio (Lower
 Sat 12/05 09:15AM - 10:15AM | Power PiYo with Pat D @ SMB Studio (Main Level) [Group Exercise]
 Sat 12/05 09:30AM - 10:15AM | Gladiator Fitness HIIT w/Geoff @ HIIT DECK (Wellness Center) [Group Exercise]
 Sat 12/05 09:30AM - 10:30AM | Les Mills BodyPump w/Francesca @ Main Studio (Lower Level) [Group Exercise]
+Sun 12/06 08:15AM - 09:00AM | Stretch, Flex, &amp; Reset w/Jacob @ SMB Studio (Main Level) [Group Exercise]
+Sun 12/06 09:30AM - 10:30AM | Pilates with Pat D. @ SMB Studio (Main Level) [Group Exercise]
