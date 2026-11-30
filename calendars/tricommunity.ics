@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:Water Fitness @ Pool
 DTSTART:20261130T131500Z
 DTEND:20261130T134500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-monday-november-30-2026-815am-845am-water-fitness@ymcaofc
  m-7026
 CATEGORIES:Group Exercise
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:Group Exercise @ Gym
 DTSTART:20261130T140000Z
 DTEND:20261130T163000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-monday-november-30-2026-900am-1130am-group-exercise@ymcao
  fcm-7026
 CATEGORIES:Group Exercise
@@ -41,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:Fit After 50 @ Gym
 DTSTART:20261130T140000Z
 DTEND:20261130T144500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-monday-november-30-2026-900am-945am-fit-after-50@ymcaofcm
  -7026
 CATEGORIES:Group Exercise
@@ -57,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Progressive Hatha @ Lower Level
 DTSTART:20261130T150000Z
 DTEND:20261130T160000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-monday-november-30-2026-1000am-1100am-progressive-hatha@y
  mcaofcm-7026
 CATEGORIES:Group Exercise
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:Mindfulness Meditation @ Studio 2
 DTSTART:20261130T161500Z
 DTEND:20261130T170000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-monday-november-30-2026-1115am-1200pm-mindfulness-meditat
  ion@ymcaofcm-7026
 CATEGORIES:Group Exercise
@@ -88,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Toy Box @ Lower Level
 DTSTART:20261130T223000Z
 DTEND:20261130T231500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-monday-november-30-2026-530pm-615pm-toy-box@ymcaofcm-7026
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nEach week we'll
@@ -104,7 +104,7 @@ BEGIN:VEVENT
 SUMMARY:Power Pulse @ Studio 2
 DTSTART:20261201T110000Z
 DTEND:20261201T114500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-600am-645am-power-pulse@ymcaofcm-
  7026
 CATEGORIES:Group Exercise
@@ -121,7 +121,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Lower Level
 DTSTART:20261201T111500Z
 DTEND:20261201T120000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-615am-700am-cycling@ymcaofcm-7026
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nA high-energy i
@@ -136,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:Pool Tabata @ Pool
 DTSTART:20261201T121500Z
 DTEND:20261201T130000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-715am-800am-pool-tabata@ymcaofcm-
  7026
 CATEGORIES:Group Exercise
@@ -152,7 +152,7 @@ BEGIN:VEVENT
 SUMMARY:Group Exercise @ Gym
 DTSTART:20261201T130000Z
 DTEND:20261201T153000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-800am-1030am-group-exercise@ymcao
  fcm-7026
 CATEGORIES:Group Exercise
@@ -166,7 +166,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga for All @ Lower Level
 DTSTART:20261201T133000Z
 DTEND:20261201T143000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-830am-930am-yoga-for-all@ymcaofcm
  -7026
 CATEGORIES:Group Exercise
@@ -180,7 +180,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba Fusion @ Gym
 DTSTART:20261201T140000Z
 DTEND:20261201T150000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-900am-1000am-zumba-fusion@ymcaofc
  m-7026
 CATEGORIES:Group Exercise
@@ -195,7 +195,7 @@ BEGIN:VEVENT
 SUMMARY:Water Volleyball @ Pool
 DTSTART:20261201T140000Z
 DTEND:20261201T150000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-900am-1000am-water-volleyball@ymc
  aofcm-7026
 CATEGORIES:Group Exercise
@@ -212,7 +212,7 @@ BEGIN:VEVENT
 SUMMARY:Strength Training Circuit @ Fitness Center
 DTSTART:20261201T150000Z
 DTEND:20261201T161500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-1000am-1115am-strength-training-c
  ircuit@ymcaofcm-7026
 CATEGORIES:Group Exercise
@@ -226,7 +226,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Lower Level
 DTSTART:20261201T214500Z
 DTEND:20261201T223000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-445pm-530pm-cycling@ymcaofcm-7026
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nA high-energy i
@@ -241,7 +241,7 @@ BEGIN:VEVENT
 SUMMARY:Fitball @ Lower Level
 DTSTART:20261201T224500Z
 DTEND:20261201T234500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-545pm-645pm-fitball@ymcaofcm-7026
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nLarge stability
@@ -255,7 +255,7 @@ BEGIN:VEVENT
 SUMMARY:Gentle Yoga @ Studio 2
 DTSTART:20261201T230000Z
 DTEND:20261202T000000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-tuesday-december-1-2026-600pm-700pm-gentle-yoga@ymcaofcm-
  7026
 CATEGORIES:Group Exercise
@@ -274,7 +274,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Lower Level
 DTSTART:20261202T110000Z
 DTEND:20261202T114500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-wednesday-december-2-2026-600am-645am-cycling@ymcaofcm-70
  26
 CATEGORIES:Group Exercise
@@ -290,7 +290,7 @@ BEGIN:VEVENT
 SUMMARY:Water Fitness @ Pool
 DTSTART:20261202T131500Z
 DTEND:20261202T134500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-wednesday-december-2-2026-815am-845am-water-fitness@ymcao
  fcm-7026
 CATEGORIES:Group Exercise
@@ -306,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Gym
 DTSTART:20261202T140000Z
 DTEND:20261202T144500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-wednesday-december-2-2026-900am-945am-zumba@ymcaofcm-7026
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Gym\nLatin-inspired dance su
@@ -321,7 +321,7 @@ BEGIN:VEVENT
 SUMMARY:Group Exercise @ Gym
 DTSTART:20261202T140000Z
 DTEND:20261202T160000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-wednesday-december-2-2026-900am-1100am-group-exercise@ymc
  aofcm-7026
 CATEGORIES:Group Exercise
@@ -335,7 +335,7 @@ BEGIN:VEVENT
 SUMMARY:POUND @ Lower Level
 DTSTART:20261202T140000Z
 DTEND:20261202T144500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-wednesday-december-2-2026-900am-945am-pound@ymcaofcm-7026
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nUse lightly wei
@@ -351,7 +351,7 @@ BEGIN:VEVENT
 SUMMARY:Fit After 50 @ Gym
 DTSTART:20261202T150000Z
 DTEND:20261202T154500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-wednesday-december-2-2026-1000am-1045am-fit-after-50@ymca
  ofcm-7026
 CATEGORIES:Group Exercise
@@ -367,7 +367,7 @@ BEGIN:VEVENT
 SUMMARY:TRX @ Lower Level
 DTSTART:20261202T160000Z
 DTEND:20261202T170000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-wednesday-december-2-2026-1100am-1200pm-trx@ymcaofcm-7026
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nLearn how to ma
@@ -382,7 +382,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga @ Lower Level
 DTSTART:20261202T230000Z
 DTEND:20261203T000000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-wednesday-december-2-2026-600pm-700pm-yoga@ymcaofcm-7026
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nThis mixed-leve
@@ -396,7 +396,7 @@ BEGIN:VEVENT
 SUMMARY:Power Pulse @ Studio 2
 DTSTART:20261203T110000Z
 DTEND:20261203T114500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-thursday-december-3-2026-600am-645am-power-pulse@ymcaofcm
  -7026
 CATEGORIES:Group Exercise
@@ -413,7 +413,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Lower Level
 DTSTART:20261203T111500Z
 DTEND:20261203T120000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-thursday-december-3-2026-615am-700am-cycling@ymcaofcm-702
  6
 CATEGORIES:Group Exercise
@@ -429,7 +429,7 @@ BEGIN:VEVENT
 SUMMARY:Group Exercise @ Gym
 DTSTART:20261203T130000Z
 DTEND:20261203T163000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-thursday-december-3-2026-800am-1130am-group-exercise@ymca
  ofcm-7026
 CATEGORIES:Group Exercise
@@ -443,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga for All @ Lower Level
 DTSTART:20261203T133000Z
 DTEND:20261203T143000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-thursday-december-3-2026-830am-930am-yoga-for-all@ymcaofc
  m-7026
 CATEGORIES:Group Exercise
@@ -457,7 +457,7 @@ BEGIN:VEVENT
 SUMMARY:Water Volleyball @ Pool
 DTSTART:20261203T140000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-thursday-december-3-2026-900am-1000am-water-volleyball@ym
  caofcm-7026
 CATEGORIES:Group Exercise
@@ -474,7 +474,7 @@ BEGIN:VEVENT
 SUMMARY:Strength Training Circuit @ Fitness Center
 DTSTART:20261203T150000Z
 DTEND:20261203T161500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-thursday-december-3-2026-1000am-1115am-strength-training-
  circuit@ymcaofcm-7026
 CATEGORIES:Group Exercise
@@ -488,7 +488,7 @@ BEGIN:VEVENT
 SUMMARY:Circuits &amp\; More @ Lower Level
 DTSTART:20261203T220000Z
 DTEND:20261203T230000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-thursday-december-3-2026-500pm-600pm-circuits-amp-more@ym
  caofcm-7026
 CATEGORIES:Group Exercise
@@ -503,7 +503,7 @@ BEGIN:VEVENT
 SUMMARY:Power Yoga @ Lower Level
 DTSTART:20261203T231500Z
 DTEND:20261204T001500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-thursday-december-3-2026-615pm-715pm-power-yoga@ymcaofcm-
  7026
 CATEGORIES:Group Exercise
@@ -520,7 +520,7 @@ BEGIN:VEVENT
 SUMMARY:Water Fitness @ Pool
 DTSTART:20261204T121500Z
 DTEND:20261204T140000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-friday-december-4-2026-715am-900am-water-fitness@ymcaofcm
  -7026
 CATEGORIES:Group Exercise
@@ -536,7 +536,7 @@ BEGIN:VEVENT
 SUMMARY:Group Exercise @ Gym
 DTSTART:20261204T140000Z
 DTEND:20261204T163000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-friday-december-4-2026-900am-1130am-group-exercise@ymcaof
  cm-7026
 CATEGORIES:Group Exercise
@@ -550,7 +550,7 @@ BEGIN:VEVENT
 SUMMARY:Fitball @ Lower Level
 DTSTART:20261204T140000Z
 DTEND:20261204T144500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-friday-december-4-2026-900am-945am-fitball@ymcaofcm-7026
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nLarge stability
@@ -564,7 +564,7 @@ BEGIN:VEVENT
 SUMMARY:Progressive Hatha @ Lower Level
 DTSTART:20261204T150000Z
 DTEND:20261204T160000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-friday-december-4-2026-1000am-1100am-progressive-hatha@ym
  caofcm-7026
 CATEGORIES:Group Exercise
@@ -581,7 +581,7 @@ BEGIN:VEVENT
 SUMMARY:Mindfulness Meditation @ Studio 2
 DTSTART:20261204T161500Z
 DTEND:20261204T170000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-friday-december-4-2026-1115am-1200pm-mindfulness-meditati
  on@ymcaofcm-7026
 CATEGORIES:Group Exercise
@@ -595,7 +595,7 @@ BEGIN:VEVENT
 SUMMARY:Cycle Fusion @ Lower Level
 DTSTART:20261205T130000Z
 DTEND:20261205T140000Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-saturday-december-5-2026-800am-900am-cycle-fusion@ymcaofc
  m-7026
 CATEGORIES:Group Exercise
@@ -611,12 +611,91 @@ BEGIN:VEVENT
 SUMMARY:Yoga for All @ Lower Level
 DTSTART:20261205T141500Z
 DTEND:20261205T151500Z
-DTSTAMP:20261129T172614Z
+DTSTAMP:20261130T215803Z
 UID:tricommunity-saturday-december-5-2026-915am-1015am-yoga-for-all@ymcaof
  cm-7026
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nBranch: Tri-Com
  munity Family Branch
+LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
+ bridge\, MA 01550
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Water Fitness @ Pool
+DTSTART:20261207T131500Z
+DTEND:20261207T134500Z
+DTSTAMP:20261130T215803Z
+UID:tricommunity-monday-december-7-2026-815am-845am-water-fitness@ymcaofcm
+ -7026
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Pool\nGet a great total body
+  workout using a variety of equipment and the resistance of the water. Whi
+ teboard workout guidelines will be available. Self-led class.\nBranch: Tri
+ -Community Family Branch
+LOCATION:Pool\, Tri-Community Family Branch\, 43 Everett St\, Southbridge
+ \, MA 01550
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Group Exercise @ Gym
+DTSTART:20261207T140000Z
+DTEND:20261207T163000Z
+DTSTAMP:20261130T215803Z
+UID:tricommunity-monday-december-7-2026-900am-1130am-group-exercise@ymcaof
+ cm-7026
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Gym\nBranch: Tri-Community F
+ amily Branch
+LOCATION:Gym\, Tri-Community Family Branch\, 43 Everett St\, Southbridge\,
+  MA 01550
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fit After 50 @ Gym
+DTSTART:20261207T140000Z
+DTEND:20261207T144500Z
+DTSTAMP:20261130T215803Z
+UID:tricommunity-monday-december-7-2026-900am-945am-fit-after-50@ymcaofcm-
+ 7026
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Gym\nAn energetic\, fun clas
+ s for all (even if you're under 50!). Weights\, bands and chairs can be us
+ ed to target balance\, core and cardio.\nBranch: Tri-Community Family Bran
+ ch
+LOCATION:Gym\, Tri-Community Family Branch\, 43 Everett St\, Southbridge\,
+  MA 01550
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Progressive Hatha @ Lower Level
+DTSTART:20261207T150000Z
+DTEND:20261207T160000Z
+DTSTAMP:20261130T215803Z
+UID:tricommunity-monday-december-7-2026-1000am-1100am-progressive-hatha@ym
+ caofcm-7026
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nThis all-levels
+  yoga class offers familiar postures at a slower pace and with slightly lo
+ nger holds. Class will include a warm-up\, sun salutations\, strength & ba
+ lance\, core work\, twisting\, folding poses\, & shivasana. Props are NOT 
+ used in this class.\nBranch: Tri-Community Family Branch
+LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
+ bridge\, MA 01550
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toy Box @ Lower Level
+DTSTART:20261207T223000Z
+DTEND:20261207T231500Z
+DTSTAMP:20261130T215803Z
+UID:tricommunity-monday-december-7-2026-530pm-615pm-toy-box@ymcaofcm-7026
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Lower Level\nEach week we'll
+  crack open our "toy box" and use different equipment for a fun and unique
+  full body strength and cardio workout. Equipment will include steps\, sta
+ bility balls\, Bosu\, dumbbells and more.\nBranch: Tri-Community Family Br
+ anch
 LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
  bridge\, MA 01550
 STATUS:CONFIRMED

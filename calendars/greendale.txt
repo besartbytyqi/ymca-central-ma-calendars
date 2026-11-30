@@ -1,8 +1,6 @@
-# Greendale Family Branch - 75 Shore Dr, Worcester, MA 01605 - 2026-11-29 to 2026-12-05
-# 71 events
+# Greendale Family Branch - 75 Shore Dr, Worcester, MA 01605 - 2026-11-30 to 2026-12-06
+# 81 events
 
-Sun 11/29 08:15AM - 09:00AM | Stretch, Flex, &amp; Reset w/Jacob @ SMB Studio (Main Level) [Group Exercise]
-Sun 11/29 09:30AM - 10:30AM | Pilates with Pat D. @ SMB Studio (Main Level) [Group Exercise]
 Mon 11/30 05:30AM - 06:30AM | Les Mills Body Pump w/Theresa @ Main Studio (Lower Level) [Group Exercise]
 Mon 11/30 08:15AM - 09:00AM | Spin Revolution w/ Jill W @ Spin Studio (Lower Level) [Group Exercise]
 Mon 11/30 08:15AM - 09:15AM | Morning Movement and Flow @ SMB Studio (Main Level) [Group Exercise]
@@ -72,3 +70,15 @@ Sat 12/05 09:30AM - 10:15AM | Gladiator Fitness HIIT w/Geoff @ HIIT DECK (Wellne
 Sat 12/05 09:30AM - 10:30AM | Les Mills BodyPump w/Francesca @ Main Studio (Lower Level) [Group Exercise]
 Sun 12/06 08:15AM - 09:00AM | Stretch, Flex, &amp; Reset w/Jacob @ SMB Studio (Main Level) [Group Exercise]
 Sun 12/06 09:30AM - 10:30AM | Pilates with Pat D. @ SMB Studio (Main Level) [Group Exercise]
+Mon 12/07 05:30AM - 06:30AM | Les Mills Body Pump w/Theresa @ Main Studio (Lower Level) [Group Exercise]
+Mon 12/07 08:15AM - 09:00AM | Spin Revolution w/ Jill W @ Spin Studio (Lower Level) [Group Exercise]
+Mon 12/07 08:15AM - 09:15AM | Morning Movement and Flow @ SMB Studio (Main Level) [Group Exercise]
+Mon 12/07 09:00AM - 09:45AM | Deep Water Burdenko - 6 Lanes @ Woodbury Pool (3ft-10ft) [Group Exercise]
+Mon 12/07 09:15AM - 10:00AM | Les Mills Body Pump w/ Tori @ Main Studio (Lower Level) [Group Exercise]
+Mon 12/07 09:30AM - 10:15AM | Body Burn HIIT w/ Tarsha @ HIIT DECK (Wellness Center) [Group Exercise]
+Mon 12/07 09:45AM - 10:30AM | Aqua Flow @ Alden Pool (4ft) [Group Exercise]
+Mon 12/07 10:30AM - 11:15AM | Now and Zen w/ Tarsha @ SMB Studio (Main Level) [Group Exercise]
+Mon 12/07 05:15PM - 06:00PM | Cycling with Paul @ Spin Studio (Lower Level) [Group Exercise]
+Mon 12/07 05:15PM - 06:00PM | Zumba + Lift with Linda K @ Main Studio (Lower Level) [Group Exercise]
+Mon 12/07 06:15PM - 07:15PM | Les Mills Body Pump w/Victoria @ Main Studio (Lower Level) [Group Exercise]
+Mon 12/07 06:15PM - 07:00PM | Hatha Flow w/Paula @ SMB Studio (Main Level) [Group Exercise]
