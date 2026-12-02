@@ -9,129 +9,13 @@ X-WR-CALNAME:YMCA - Montachusett Community Branch
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 SUMMARY:Yoga @ Community Room
-DTSTART:20261130T130000Z
-DTEND:20261130T140000Z
-DTSTAMP:20261130T215803Z
-UID:montachusett-monday-november-30-2026-800am-900am-yoga@ymcaofcm-7025
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Community Room\nThis mixed-l
- evel class includes breathing\, centering\, sun salutations\, poses\, stre
- tches and a final relaxation/meditation.\nBranch: Montachusett Community B
- ranch
-LOCATION:Community Room\, Montachusett Community Branch\, 55 Wallace Ave\,
-  Fitchburg\, MA 01420
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chair Yoga @ Gymnasium
-DTSTART:20261130T141500Z
-DTEND:20261130T151500Z
-DTSTAMP:20261130T215803Z
-UID:montachusett-monday-november-30-2026-915am-1015am-chair-yoga@ymcaofcm-
- 7025
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nFrom a chair\, pr
- actice seated and standing poses designed to promote flexibility\, strengt
- h\, and relaxation through gentle stretching\, breathing exercises\, and m
- indfulness techniques.\nBranch: Montachusett Community Branch
-LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
- hburg\, MA 01420
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Water Fit @ Pool
-DTSTART:20261130T153000Z
-DTEND:20261130T163000Z
-DTSTAMP:20261130T215803Z
-UID:montachusett-monday-november-30-2026-1030am-1130am-water-fit@ymcaofcm-
- 7025
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Pool\nIncorporate stretching
- \, toning\, muscle strengthening and cardiovascular exercises using water 
- resistance and other equipment. Ability to swim is not required.\nBranch: 
- Montachusett Community Branch
-LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
- \, MA 01420
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Total Strength @ Lower Studio
-DTSTART:20261130T230000Z
-DTEND:20261201T000000Z
-DTSTAMP:20261130T215803Z
-UID:montachusett-monday-november-30-2026-600pm-700pm-total-strength@ymcaof
- cm-7025
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Lower Studio\nLet's get thos
- e muscles moving with a total body strength workout to create stronger\, l
- eaner and more balanced muscles. Dumbbells\, resistance bands\, Bosu and s
- teps may be used as tools for strength work in class. Set to upbeat music
- \, this class will get you moving.\nBranch: Montachusett Community Branch
-LOCATION:Lower Studio\, Montachusett Community Branch\, 55 Wallace Ave\, F
- itchburg\, MA 01420
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A.Y.A. @ Gymnasium
-DTSTART:20261201T141500Z
-DTEND:20261201T151500Z
-DTSTAMP:20261130T215803Z
-UID:montachusett-tuesday-december-1-2026-915am-1015am-aya@ymcaofcm-7025
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nFrom a chair\, en
- joy a high energy workout tailored for seniors that utilizes lightly weigh
- ted drumsticks. Engage in fun and accessible movements inspired by Pound\,
-  blending gentle cardio\, strength training\, and rhythmic exercises.\nBra
- nch: Montachusett Community Branch
-LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
- hburg\, MA 01420
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Water Fit @ Pool
-DTSTART:20261201T153000Z
-DTEND:20261201T163000Z
-DTSTAMP:20261130T215803Z
-UID:montachusett-tuesday-december-1-2026-1030am-1130am-water-fit@ymcaofcm-
- 7025
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Pool\nIncorporate stretching
- \, toning\, muscle strengthening and cardiovascular exercises using water 
- resistance and other equipment. Ability to swim is not required.\nBranch: 
- Montachusett Community Branch
-LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
- \, MA 01420
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sculpt with Pat D @ Upper Studio
-DTSTART:20261201T223000Z
-DTEND:20261201T233000Z
-DTSTAMP:20261130T215803Z
-UID:montachusett-tuesday-december-1-2026-530pm-630pm-sculpt-with-pat-d@ymc
- aofcm-7025
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Upper Studio\nJoin Pat on Tu
- esdays in the main studio for a dynamic full-body strength workout combini
- ng Pilates and yoga principles\, designed to tone\, tighten\, and transfor
- m your muscles while improving endurance\, enhancing core stability\, and 
- promoting flexibility and mindfulness.\nBranch: Montachusett Community Bra
- nch
-LOCATION:Upper Studio\, Montachusett Community Branch\, 55 Wallace Ave\, F
- itchburg\, MA 01420
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yoga @ Community Room
 DTSTART:20261202T130000Z
 DTEND:20261202T140000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-wednesday-december-2-2026-800am-900am-yoga@ymcaofcm-7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Community Room\nThis mixed-l
- evel class includes breathing\, centering\, sun salutations\, poses\, stre
- tches and a final relaxation/meditation.\nBranch: Montachusett Community B
- ranch
+DESCRIPTION:Category: Group Exercise\nStudio: Community Room\nBranch: Mont
+ achusett Community Branch
 LOCATION:Community Room\, Montachusett Community Branch\, 55 Wallace Ave\,
   Fitchburg\, MA 01420
 STATUS:CONFIRMED
@@ -140,15 +24,12 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers @ Gymnasium
 DTSTART:20261202T141500Z
 DTEND:20261202T151500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-wednesday-december-2-2026-915am-1015am-silversneakers@ymc
  aofcm-7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nHave fun and move
-  to the music through a variety of exercises designed to increase muscular
-  strength\, range of motion and activity for daily living skills. A chair 
- is used for seated and/or standing support. Weights and bands are optional
- .\nBranch: Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nBranch: Montachus
+ ett Community Branch
 LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
  hburg\, MA 01420
 STATUS:CONFIRMED
@@ -157,14 +38,12 @@ BEGIN:VEVENT
 SUMMARY:Water Fit @ Pool
 DTSTART:20261202T153000Z
 DTEND:20261202T163000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-wednesday-december-2-2026-1030am-1130am-water-fit@ymcaofc
  m-7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Pool\nIncorporate stretching
- \, toning\, muscle strengthening and cardiovascular exercises using water 
- resistance and other equipment. Ability to swim is not required.\nBranch: 
- Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Pool\nBranch: Montachusett C
+ ommunity Branch
 LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
  \, MA 01420
 STATUS:CONFIRMED
@@ -173,14 +52,11 @@ BEGIN:VEVENT
 SUMMARY:POUND @ Community Room
 DTSTART:20261202T230000Z
 DTEND:20261202T234500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-wednesday-december-2-2026-600pm-645pm-pound@ymcaofcm-7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Community Room\nUse lightly 
- weighted drumsticks to transform drumming into a fun and effective workout
- ! Be prepared to find your inner rockstar in this full body workout that c
- ombines cardio and strength training with yoga and Pilates inspired moveme
- nts.\nBranch: Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Community Room\nBranch: Mont
+ achusett Community Branch
 LOCATION:Community Room\, Montachusett Community Branch\, 55 Wallace Ave\,
   Fitchburg\, MA 01420
 STATUS:CONFIRMED
@@ -189,14 +65,12 @@ BEGIN:VEVENT
 SUMMARY:Zumba Gold @ Upper Studio
 DTSTART:20261203T141500Z
 DTEND:20261203T151500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-thursday-december-3-2026-915am-1015am-zumba-gold@ymcaofcm
  -7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Upper Studio\nA low impact a
- nd beginner friendly class suitable for all ages - from kids to seniors. J
- oin the party\, highlighting the basics of Latin and international dance r
- hythms!\nBranch: Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Upper Studio\nBranch: Montac
+ husett Community Branch
 LOCATION:Upper Studio\, Montachusett Community Branch\, 55 Wallace Ave\, F
  itchburg\, MA 01420
 STATUS:CONFIRMED
@@ -205,15 +79,12 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers Stability @ Gymnasium
 DTSTART:20261203T141500Z
 DTEND:20261203T151500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-thursday-december-3-2026-915am-1015am-silversneakers-stab
  ility@ymcaofcm-7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nFocused on improv
- ing balance\, this standing class uses chair support to advance cognition 
- and fall prevention skills. Movements target strengthening the ankle\, kne
- e and hip joints\, while improving reaction time\, coordination\, and agil
- ity.\nBranch: Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nBranch: Montachus
+ ett Community Branch
 LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
  hburg\, MA 01420
 STATUS:CONFIRMED
@@ -222,14 +93,12 @@ BEGIN:VEVENT
 SUMMARY:Water Fit @ Pool
 DTSTART:20261203T153000Z
 DTEND:20261203T163000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-thursday-december-3-2026-1030am-1130am-water-fit@ymcaofcm
  -7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Pool\nIncorporate stretching
- \, toning\, muscle strengthening and cardiovascular exercises using water 
- resistance and other equipment. Ability to swim is not required.\nBranch: 
- Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Pool\nBranch: Montachusett C
+ ommunity Branch
 LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
  \, MA 01420
 STATUS:CONFIRMED
@@ -238,15 +107,12 @@ BEGIN:VEVENT
 SUMMARY:LIVESTRONG @ Lower Studio
 DTSTART:20261203T153000Z
 DTEND:20261203T163000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-thursday-december-3-2026-1030am-1130am-livestrong@ymcaofc
  m-7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Lower Studio\nA free 12-week
-  program for adult cancer survivors to help transition from treatment to r
- egaining physical and emotional strength. Application required for partici
- pation. Please reach out to branch LIVESTRONG coach.\nBranch: Montachusett
-  Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Lower Studio\nBranch: Montac
+ husett Community Branch
 LOCATION:Lower Studio\, Montachusett Community Branch\, 55 Wallace Ave\, F
  itchburg\, MA 01420
 STATUS:CONFIRMED
@@ -255,14 +121,12 @@ BEGIN:VEVENT
 SUMMARY:Water Fit @ Pool
 DTSTART:20261203T154500Z
 DTEND:20261203T163000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-thursday-december-3-2026-1045am-1130am-water-fit@ymcaofcm
  -7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Pool\nIncorporate stretching
- \, toning\, muscle strengthening and cardiovascular exercises using water 
- resistance and other equipment. Ability to swim is not required.\nBranch: 
- Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Pool\nBranch: Montachusett C
+ ommunity Branch
 LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
  \, MA 01420
 STATUS:CONFIRMED
@@ -271,15 +135,12 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers @ Gymnasium
 DTSTART:20261204T141500Z
 DTEND:20261204T151500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-friday-december-4-2026-915am-1015am-silversneakers@ymcaof
  cm-7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nHave fun and move
-  to the music through a variety of exercises designed to increase muscular
-  strength\, range of motion and activity for daily living skills. A chair 
- is used for seated and/or standing support. Weights and bands are optional
- .\nBranch: Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nBranch: Montachus
+ ett Community Branch
 LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
  hburg\, MA 01420
 STATUS:CONFIRMED
@@ -288,13 +149,11 @@ BEGIN:VEVENT
 SUMMARY:Yoga @ Community Room
 DTSTART:20261207T130000Z
 DTEND:20261207T140000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-monday-december-7-2026-800am-900am-yoga@ymcaofcm-7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Community Room\nThis mixed-l
- evel class includes breathing\, centering\, sun salutations\, poses\, stre
- tches and a final relaxation/meditation.\nBranch: Montachusett Community B
- ranch
+DESCRIPTION:Category: Group Exercise\nStudio: Community Room\nBranch: Mont
+ achusett Community Branch
 LOCATION:Community Room\, Montachusett Community Branch\, 55 Wallace Ave\,
   Fitchburg\, MA 01420
 STATUS:CONFIRMED
@@ -303,14 +162,12 @@ BEGIN:VEVENT
 SUMMARY:Chair Yoga @ Gymnasium
 DTSTART:20261207T141500Z
 DTEND:20261207T151500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-monday-december-7-2026-915am-1015am-chair-yoga@ymcaofcm-7
  025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nFrom a chair\, pr
- actice seated and standing poses designed to promote flexibility\, strengt
- h\, and relaxation through gentle stretching\, breathing exercises\, and m
- indfulness techniques.\nBranch: Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nBranch: Montachus
+ ett Community Branch
 LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
  hburg\, MA 01420
 STATUS:CONFIRMED
@@ -319,14 +176,12 @@ BEGIN:VEVENT
 SUMMARY:Water Fit @ Pool
 DTSTART:20261207T153000Z
 DTEND:20261207T163000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-monday-december-7-2026-1030am-1130am-water-fit@ymcaofcm-7
  025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Pool\nIncorporate stretching
- \, toning\, muscle strengthening and cardiovascular exercises using water 
- resistance and other equipment. Ability to swim is not required.\nBranch: 
- Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Pool\nBranch: Montachusett C
+ ommunity Branch
 LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
  \, MA 01420
 STATUS:CONFIRMED
@@ -335,17 +190,109 @@ BEGIN:VEVENT
 SUMMARY:Total Strength @ Lower Studio
 DTSTART:20261207T230000Z
 DTEND:20261208T000000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:montachusett-monday-december-7-2026-600pm-700pm-total-strength@ymcaofc
  m-7025
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Lower Studio\nLet's get thos
- e muscles moving with a total body strength workout to create stronger\, l
- eaner and more balanced muscles. Dumbbells\, resistance bands\, Bosu and s
- teps may be used as tools for strength work in class. Set to upbeat music
- \, this class will get you moving.\nBranch: Montachusett Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Lower Studio\nBranch: Montac
+ husett Community Branch
 LOCATION:Lower Studio\, Montachusett Community Branch\, 55 Wallace Ave\, F
  itchburg\, MA 01420
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A.Y.A. @ Gymnasium
+DTSTART:20261208T141500Z
+DTEND:20261208T151500Z
+DTSTAMP:20261202T063159Z
+UID:montachusett-tuesday-december-8-2026-915am-1015am-aya@ymcaofcm-7025
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nBranch: Montachus
+ ett Community Branch
+LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
+ hburg\, MA 01420
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Water Fit @ Pool
+DTSTART:20261208T153000Z
+DTEND:20261208T163000Z
+DTSTAMP:20261202T063159Z
+UID:montachusett-tuesday-december-8-2026-1030am-1130am-water-fit@ymcaofcm-
+ 7025
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Pool\nBranch: Montachusett C
+ ommunity Branch
+LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
+ \, MA 01420
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sculpt with Pat D @ Upper Studio
+DTSTART:20261208T223000Z
+DTEND:20261208T233000Z
+DTSTAMP:20261202T063159Z
+UID:montachusett-tuesday-december-8-2026-530pm-630pm-sculpt-with-pat-d@ymc
+ aofcm-7025
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Upper Studio\nBranch: Montac
+ husett Community Branch
+LOCATION:Upper Studio\, Montachusett Community Branch\, 55 Wallace Ave\, F
+ itchburg\, MA 01420
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yoga @ Community Room
+DTSTART:20261209T130000Z
+DTEND:20261209T140000Z
+DTSTAMP:20261202T063159Z
+UID:montachusett-wednesday-december-9-2026-800am-900am-yoga@ymcaofcm-7025
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Community Room\nBranch: Mont
+ achusett Community Branch
+LOCATION:Community Room\, Montachusett Community Branch\, 55 Wallace Ave\,
+  Fitchburg\, MA 01420
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SilverSneakers @ Gymnasium
+DTSTART:20261209T141500Z
+DTEND:20261209T151500Z
+DTSTAMP:20261202T063159Z
+UID:montachusett-wednesday-december-9-2026-915am-1015am-silversneakers@ymc
+ aofcm-7025
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Gymnasium\nBranch: Montachus
+ ett Community Branch
+LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
+ hburg\, MA 01420
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Water Fit @ Pool
+DTSTART:20261209T153000Z
+DTEND:20261209T163000Z
+DTSTAMP:20261202T063159Z
+UID:montachusett-wednesday-december-9-2026-1030am-1130am-water-fit@ymcaofc
+ m-7025
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Pool\nBranch: Montachusett C
+ ommunity Branch
+LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
+ \, MA 01420
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:POUND @ Community Room
+DTSTART:20261209T230000Z
+DTEND:20261209T234500Z
+DTSTAMP:20261202T063159Z
+UID:montachusett-wednesday-december-9-2026-600pm-645pm-pound@ymcaofcm-7025
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Community Room\nBranch: Mont
+ achusett Community Branch
+LOCATION:Community Room\, Montachusett Community Branch\, 55 Wallace Ave\,
+  Fitchburg\, MA 01420
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

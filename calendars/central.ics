@@ -8,180 +8,14 @@ DESCRIPTION:Schedule for Central Community Branch - 766 Main St\, Worceste
 X-WR-CALNAME:YMCA - Central Community Branch
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:Aqua Zumba @ Small Pool
-DTSTART:20261130T140000Z
-DTEND:20261130T144500Z
-DTSTAMP:20261130T215803Z
-UID:central-monday-november-30-2026-900am-945am-aqua-zumba@ymcaofcm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nDive into Aqua Z
- umba\, where Zumba rhythm and dance meet the excitement of a pool party! T
- his invigorating workout blends fun dance moves with the resistance of wat
- er for a refreshing\, full-body experience. Get ready to splash\, dance\, 
- and energize your fitness routine!\nBranch: Central Community Branch
-LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
-  MA 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HIIT @ Studio A
-DTSTART:20261130T220000Z
-DTEND:20261130T230000Z
-DTSTAMP:20261130T215803Z
-UID:central-monday-november-30-2026-500pm-600pm-hiit@ymcaofcm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nDive into a high-i
- ntensity interval training workout where you'll power through circuits of 
- 10-30 second intervals using dumbbells\, kettlebells\, resistance bands\, 
- and bodyweight exercises. This intense class is designed to boost your car
- diovascular health while dramatically increasing muscle strength.\nBranch:
-  Central Community Branch
-LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Women's Boxing @ Boxing Room
-DTSTART:20261130T230000Z
-DTEND:20261201T000000Z
-DTSTAMP:20261130T215803Z
-UID:central-monday-november-30-2026-600pm-700pm-womens-boxing@ymcaofcm-702
- 2
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nFitness\, boxin
- g\, and practical self-defense\, all in a small group environment. *Fee-ba
- sed class\, $80 per 8-week session. Pre-registration is required. Sign up 
- online through the YMCA enrollment platform\, at the front desk\, or throu
- gh the membership service center. Participants must bring their own hand w
- raps and gloves\, available at most sporting goods stores.\nBranch: Centra
- l Community Branch
-LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
- \, MA 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zumba @ Studio A
-DTSTART:20261130T234500Z
-DTEND:20261201T004500Z
-DTSTAMP:20261130T215803Z
-UID:central-monday-november-30-2026-645pm-745pm-zumba@ymcaofcm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nLatin-inspired dan
- ce sure to get your heart pumping! This is a non-verbal form of group exer
- cise. Instructors demonstrate repetitive combinations along with inspiring
-  music choices.\nBranch: Central Community Branch
-LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Boxing Open Gym @ Boxing Room
-DTSTART:20261201T000000Z
-DTEND:20261201T013000Z
-DTSTAMP:20261130T215803Z
-UID:central-monday-november-30-2026-700pm-830pm-boxing-open-gym@ymcaofcm-7
- 022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nAdvanced traini
- ng for those familiar with boxing combinations and punches\, perfect for r
- efining skills and improving technique. Build a routine to work on your en
- durance\, speed\, agility\, balance\, ladder drills\, steps\, hands\, and 
- more.\nBranch: Central Community Branch
-LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
- \, MA 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cycling @ Cycling
-DTSTART:20261201T110000Z
-DTEND:20261201T120000Z
-DTSTAMP:20261130T215803Z
-UID:central-tuesday-december-1-2026-600am-700am-cycling@ymcaofcm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Cycling\nA high-energy indoo
- r cycling class set to motivating music. Ride through intervals\, climbs\,
-  and sprints designed to build endurance\, strength\, and confidence\, no 
- experience needed.\nBranch: Central Community Branch
-LOCATION:Cycling\, Central Community Branch\, 766 Main St\, Worcester\, MA
-  01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mobility Training @ Studio A
-DTSTART:20261201T130000Z
-DTEND:20261201T140000Z
-DTSTAMP:20261130T215803Z
-UID:central-tuesday-december-1-2026-800am-900am-mobility-training@ymcaofcm
- -7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nMobility Training 
- is a low-impact class that helps you move with ease through dynamic stretc
- hes\, joint rotations\, and bodyweight exercises.\nBranch: Central Communi
- ty Branch
-LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Aqua Stretch and Flex @ Small Pool
-DTSTART:20261201T140000Z
-DTEND:20261201T144500Z
-DTSTAMP:20261130T215803Z
-UID:central-tuesday-december-1-2026-900am-945am-aqua-stretch-and-flex@ymca
- ofcm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nImprove your bal
- ance and flexibility in a supportive environment. Specifically designed fo
- r those with mobility challenges such as arthritis and bursitis\, this low
- -impact class aims to increase circulation and reduce inflammation.\nBranc
- h: Central Community Branch
-LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
-  MA 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Boxing Open Gym @ Boxing Room
-DTSTART:20261201T230000Z
-DTEND:20261202T013000Z
-DTSTAMP:20261130T215803Z
-UID:central-tuesday-december-1-2026-600pm-830pm-boxing-open-gym@ymcaofcm-7
- 022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nAdvanced traini
- ng for those familiar with boxing combinations and punches\, perfect for r
- efining skills and improving technique. Build a routine to work on your en
- durance\, speed\, agility\, balance\, ladder drills\, steps\, hands\, and 
- more.\nBranch: Central Community Branch
-LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
- \, MA 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cycling @ Studio C
-DTSTART:20261201T230000Z
-DTEND:20261202T000000Z
-DTSTAMP:20261130T215803Z
-UID:central-tuesday-december-1-2026-600pm-700pm-cycling@ymcaofcm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nA high-energy indo
- or cycling class set to motivating music. Ride through intervals\, climbs
- \, and sprints designed to build endurance\, strength\, and confidence\, n
- o experience needed.\nBranch: Central Community Branch
-LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Pilates @ Studio A
 DTSTART:20261202T130000Z
 DTEND:20261202T134500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-wednesday-december-2-2026-800am-845am-pilates@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nStrengthen your co
- re\, work on shoulder & hip mobility as well as balance & flexibility thro
- ugh sequences combining traditional and non-traditional Pilates moves. 60 
- minutes\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -190,12 +24,11 @@ BEGIN:VEVENT
 SUMMARY:Yoga @ Studio A
 DTSTART:20261202T134500Z
 DTEND:20261202T143000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-wednesday-december-2-2026-845am-930am-yoga@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nThis mixed-level c
- lass includes breathing\, centering\, sun salutations\, poses\, stretches 
- and a final relaxation/meditation.\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -204,15 +37,12 @@ BEGIN:VEVENT
 SUMMARY:Aqua Stretch and Flex @ Small Pool
 DTSTART:20261202T140000Z
 DTEND:20261202T144500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-wednesday-december-2-2026-900am-945am-aqua-stretch-and-flex@ym
  caofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nImprove your bal
- ance and flexibility in a supportive environment. Specifically designed fo
- r those with mobility challenges such as arthritis and bursitis\, this low
- -impact class aims to increase circulation and reduce inflammation.\nBranc
- h: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nBranch: Central 
+ Community Branch
 LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
   MA 01610
 STATUS:CONFIRMED
@@ -221,15 +51,11 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ Studio A
 DTSTART:20261202T220000Z
 DTEND:20261202T230000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-wednesday-december-2-2026-500pm-600pm-hiit@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nDive into a high-i
- ntensity interval training workout where you'll power through circuits of 
- 10-30 second intervals using dumbbells\, kettlebells\, resistance bands\, 
- and bodyweight exercises. This intense class is designed to boost your car
- diovascular health while dramatically increasing muscle strength.\nBranch:
-  Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -238,13 +64,11 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio A
 DTSTART:20261202T234500Z
 DTEND:20261203T004500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-wednesday-december-2-2026-645pm-745pm-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nLatin-inspired dan
- ce sure to get your heart pumping! This is a non-verbal form of group exer
- cise. Instructors demonstrate repetitive combinations along with inspiring
-  music choices.\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -253,15 +77,12 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20261203T000000Z
 DTEND:20261203T013000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-wednesday-december-2-2026-700pm-830pm-boxing-open-gym@ymcaofcm
  -7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nAdvanced traini
- ng for those familiar with boxing combinations and punches\, perfect for r
- efining skills and improving technique. Build a routine to work on your en
- durance\, speed\, agility\, balance\, ladder drills\, steps\, hands\, and 
- more.\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
+  Community Branch
 LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
  \, MA 01610
 STATUS:CONFIRMED
@@ -270,13 +91,11 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Studio C
 DTSTART:20261203T110000Z
 DTEND:20261203T113000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-thursday-december-3-2026-600am-630am-cycling@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nA high-energy indo
- or cycling class set to motivating music. Ride through intervals\, climbs
- \, and sprints designed to build endurance\, strength\, and confidence\, n
- o experience needed.\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -285,7 +104,7 @@ BEGIN:VEVENT
 SUMMARY:Sunrise Strength @ Studio A
 DTSTART:20261203T113000Z
 DTEND:20261203T120000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-thursday-december-3-2026-630am-700am-sunrise-strength@ymcaofcm
  -7022
 CATEGORIES:Group Exercise
@@ -299,14 +118,12 @@ BEGIN:VEVENT
 SUMMARY:Mobility Training @ Studio A
 DTSTART:20261203T130000Z
 DTEND:20261203T140000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-thursday-december-3-2026-800am-900am-mobility-training@ymcaofc
  m-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nMobility Training 
- is a low-impact class that helps you move with ease through dynamic stretc
- hes\, joint rotations\, and bodyweight exercises.\nBranch: Central Communi
- ty Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -315,14 +132,12 @@ BEGIN:VEVENT
 SUMMARY:Aqua Dance: Classics @ Small Pool
 DTSTART:20261203T140000Z
 DTEND:20261203T144500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-thursday-december-3-2026-900am-945am-aqua-dance-classics@ymcao
  fcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nDance party set 
- to hit music from the 60s\, 70&rsquo\;s and 80&rsquo\;s\, set in our 88 de
- gree pool. Join this high-energy yet low-impact super fun workout and sing
- -along!\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nBranch: Central 
+ Community Branch
 LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
   MA 01610
 STATUS:CONFIRMED
@@ -331,15 +146,12 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20261203T230000Z
 DTEND:20261204T013000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-thursday-december-3-2026-600pm-830pm-boxing-open-gym@ymcaofcm-
  7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nAdvanced traini
- ng for those familiar with boxing combinations and punches\, perfect for r
- efining skills and improving technique. Build a routine to work on your en
- durance\, speed\, agility\, balance\, ladder drills\, steps\, hands\, and 
- more.\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
+  Community Branch
 LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
  \, MA 01610
 STATUS:CONFIRMED
@@ -348,13 +160,11 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Studio C
 DTSTART:20261203T230000Z
 DTEND:20261204T000000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-thursday-december-3-2026-600pm-700pm-cycling@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nA high-energy indo
- or cycling class set to motivating music. Ride through intervals\, climbs
- \, and sprints designed to build endurance\, strength\, and confidence\, n
- o experience needed.\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -363,15 +173,11 @@ BEGIN:VEVENT
 SUMMARY:ZumbaSTRONG @ Studio A
 DTSTART:20261203T234500Z
 DTEND:20261204T004500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-thursday-december-3-2026-645pm-745pm-zumbastrong@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nZumbaSTRONG is a h
- igh-intensity\, music-driven workout that combines bodyweight strength tra
- ining with athletic movements. This class uses synced music to drive squat
- s\, lunges\, punches\, and plyometrics\, delivering a total-body workout t
- hat builds strength\, endurance\, and power.\nBranch: Central Community Br
- anch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -380,14 +186,11 @@ BEGIN:VEVENT
 SUMMARY:Aqua Zumba @ Small Pool
 DTSTART:20261204T140000Z
 DTEND:20261204T144500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-friday-december-4-2026-900am-945am-aqua-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nDive into Aqua Z
- umba\, where Zumba rhythm and dance meet the excitement of a pool party! T
- his invigorating workout blends fun dance moves with the resistance of wat
- er for a refreshing\, full-body experience. Get ready to splash\, dance\, 
- and energize your fitness routine!\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nBranch: Central 
+ Community Branch
 LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
   MA 01610
 STATUS:CONFIRMED
@@ -396,13 +199,11 @@ BEGIN:VEVENT
 SUMMARY:Pilates @ Studio A
 DTSTART:20261204T223000Z
 DTEND:20261204T231500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-friday-december-4-2026-530pm-615pm-pilates@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nStrengthen your co
- re\, work on shoulder & hip mobility as well as balance & flexibility thro
- ugh sequences combining traditional and non-traditional Pilates moves. 60 
- minutes\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -411,13 +212,11 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio A
 DTSTART:20261204T233000Z
 DTEND:20261205T003000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-friday-december-4-2026-630pm-730pm-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nLatin-inspired dan
- ce sure to get your heart pumping! This is a non-verbal form of group exer
- cise. Instructors demonstrate repetitive combinations along with inspiring
-  music choices.\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -426,14 +225,11 @@ BEGIN:VEVENT
 SUMMARY:Spin @ Studio C
 DTSTART:20261205T140000Z
 DTEND:20261205T150000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-saturday-december-5-2026-900am-1000am-spin@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nFind your own rhyt
- hm in a cycling workout that delivers maximum cardio results with minimum 
- impact on your joints! This class simulates riding on flat terrain or hill
- s while incorporating sprints\, jumps and leisure riding.\nBranch: Central
-  Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -442,15 +238,11 @@ BEGIN:VEVENT
 SUMMARY:Step @ Studio A
 DTSTART:20261205T150000Z
 DTEND:20261205T160000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-saturday-december-5-2026-1000am-1100am-step@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nGet moving and hav
- e fun in this high-energy step aerobics class! Using an adjustable step pl
- atform\, participants will follow upbeat choreography designed to improve 
- cardiovascular endurance\, coordination\, balance\, and lower-body strengt
- h. Modifications are available for different fitness levels\, making this 
- a fun and effective full-body workout!\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -459,14 +251,11 @@ BEGIN:VEVENT
 SUMMARY:Aqua Zumba @ Small Pool
 DTSTART:20261207T140000Z
 DTEND:20261207T144500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-monday-december-7-2026-900am-945am-aqua-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nDive into Aqua Z
- umba\, where Zumba rhythm and dance meet the excitement of a pool party! T
- his invigorating workout blends fun dance moves with the resistance of wat
- er for a refreshing\, full-body experience. Get ready to splash\, dance\, 
- and energize your fitness routine!\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nBranch: Central 
+ Community Branch
 LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
   MA 01610
 STATUS:CONFIRMED
@@ -475,15 +264,11 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ Studio A
 DTSTART:20261207T220000Z
 DTEND:20261207T230000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-monday-december-7-2026-500pm-600pm-hiit@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nDive into a high-i
- ntensity interval training workout where you'll power through circuits of 
- 10-30 second intervals using dumbbells\, kettlebells\, resistance bands\, 
- and bodyweight exercises. This intense class is designed to boost your car
- diovascular health while dramatically increasing muscle strength.\nBranch:
-  Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -492,16 +277,11 @@ BEGIN:VEVENT
 SUMMARY:Women's Boxing @ Boxing Room
 DTSTART:20261207T230000Z
 DTEND:20261208T000000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-monday-december-7-2026-600pm-700pm-womens-boxing@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nFitness\, boxin
- g\, and practical self-defense\, all in a small group environment. *Fee-ba
- sed class\, $80 per 8-week session. Pre-registration is required. Sign up 
- online through the YMCA enrollment platform\, at the front desk\, or throu
- gh the membership service center. Participants must bring their own hand w
- raps and gloves\, available at most sporting goods stores.\nBranch: Centra
- l Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
+  Community Branch
 LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
  \, MA 01610
 STATUS:CONFIRMED
@@ -510,13 +290,11 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio A
 DTSTART:20261207T234500Z
 DTEND:20261208T004500Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-monday-december-7-2026-645pm-745pm-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nLatin-inspired dan
- ce sure to get your heart pumping! This is a non-verbal form of group exer
- cise. Instructors demonstrate repetitive combinations along with inspiring
-  music choices.\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 STATUS:CONFIRMED
@@ -525,15 +303,173 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20261208T000000Z
 DTEND:20261208T013000Z
-DTSTAMP:20261130T215803Z
+DTSTAMP:20261202T063159Z
 UID:central-monday-december-7-2026-700pm-830pm-boxing-open-gym@ymcaofcm-70
  22
 CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nAdvanced traini
- ng for those familiar with boxing combinations and punches\, perfect for r
- efining skills and improving technique. Build a routine to work on your en
- durance\, speed\, agility\, balance\, ladder drills\, steps\, hands\, and 
- more.\nBranch: Central Community Branch
+DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
+  Community Branch
+LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
+ \, MA 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cycling @ Cycling
+DTSTART:20261208T110000Z
+DTEND:20261208T120000Z
+DTSTAMP:20261202T063159Z
+UID:central-tuesday-december-8-2026-600am-700am-cycling@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Cycling\nBranch: Central Com
+ munity Branch
+LOCATION:Cycling\, Central Community Branch\, 766 Main St\, Worcester\, MA
+  01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mobility Training @ Studio A
+DTSTART:20261208T130000Z
+DTEND:20261208T140000Z
+DTSTAMP:20261202T063159Z
+UID:central-tuesday-december-8-2026-800am-900am-mobility-training@ymcaofcm
+ -7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aqua Stretch and Flex @ Small Pool
+DTSTART:20261208T140000Z
+DTEND:20261208T144500Z
+DTSTAMP:20261202T063159Z
+UID:central-tuesday-december-8-2026-900am-945am-aqua-stretch-and-flex@ymca
+ ofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nBranch: Central 
+ Community Branch
+LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
+  MA 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boxing Open Gym @ Boxing Room
+DTSTART:20261208T230000Z
+DTEND:20261209T013000Z
+DTSTAMP:20261202T063159Z
+UID:central-tuesday-december-8-2026-600pm-830pm-boxing-open-gym@ymcaofcm-7
+ 022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
+  Community Branch
+LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
+ \, MA 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cycling @ Studio C
+DTSTART:20261208T230000Z
+DTEND:20261209T000000Z
+DTSTAMP:20261202T063159Z
+UID:central-tuesday-december-8-2026-600pm-700pm-cycling@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Line Dance! @ Studio A
+DTSTART:20261208T230000Z
+DTEND:20261209T003000Z
+DTSTAMP:20261202T063159Z
+UID:central-tuesday-december-8-2026-600pm-730pm-line-dance@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pilates @ Studio A
+DTSTART:20261209T130000Z
+DTEND:20261209T134500Z
+DTSTAMP:20261202T063159Z
+UID:central-wednesday-december-9-2026-800am-845am-pilates@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yoga @ Studio A
+DTSTART:20261209T134500Z
+DTEND:20261209T143000Z
+DTSTAMP:20261202T063159Z
+UID:central-wednesday-december-9-2026-845am-930am-yoga@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aqua Stretch and Flex @ Small Pool
+DTSTART:20261209T140000Z
+DTEND:20261209T144500Z
+DTSTAMP:20261202T063159Z
+UID:central-wednesday-december-9-2026-900am-945am-aqua-stretch-and-flex@ym
+ caofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nBranch: Central 
+ Community Branch
+LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
+  MA 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HIIT @ Studio A
+DTSTART:20261209T220000Z
+DTEND:20261209T230000Z
+DTSTAMP:20261202T063159Z
+UID:central-wednesday-december-9-2026-500pm-600pm-hiit@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zumba @ Studio A
+DTSTART:20261209T234500Z
+DTEND:20261210T004500Z
+DTSTAMP:20261202T063159Z
+UID:central-wednesday-december-9-2026-645pm-745pm-zumba@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boxing Open Gym @ Boxing Room
+DTSTART:20261210T000000Z
+DTEND:20261210T013000Z
+DTSTAMP:20261202T063159Z
+UID:central-wednesday-december-9-2026-700pm-830pm-boxing-open-gym@ymcaofcm
+ -7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
+  Community Branch
 LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
  \, MA 01610
 STATUS:CONFIRMED
