@@ -8,91 +8,10 @@ DESCRIPTION:Schedule for Leominster Community Branch - 108 Adams St\, Leom
 X-WR-CALNAME:YMCA - Leominster Community Branch
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:Early Bird Cycling @ Group Exercise Room
-DTSTART:20261202T101500Z
-DTEND:20261202T110000Z
-DTSTAMP:20261202T063159Z
-UID:leominster-wednesday-december-2-2026-515am-600am-early-bird-cycling@ym
- caofcm-7024
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
-  Leominster Community Branch
-LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
- \, Leominster\, MA 01453
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HIIT @ HIIT Deck
-DTSTART:20261202T120000Z
-DTEND:20261202T124500Z
-DTSTAMP:20261202T063159Z
-UID:leominster-wednesday-december-2-2026-700am-745am-hiit@ymcaofcm-7024
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
- r Community Branch
-LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
- er\, MA 01453
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HIIT @ HIIT Deck
-DTSTART:20261202T131500Z
-DTEND:20261202T140000Z
-DTSTAMP:20261202T063159Z
-UID:leominster-wednesday-december-2-2026-815am-900am-hiit@ymcaofcm-7024
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
- r Community Branch
-LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
- er\, MA 01453
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zumba Gold @ Group Exercise Room
-DTSTART:20261202T141500Z
-DTEND:20261202T151500Z
-DTSTAMP:20261202T063159Z
-UID:leominster-wednesday-december-2-2026-915am-1015am-zumba-gold@ymcaofcm-
- 7024
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
-  Leominster Community Branch
-LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
- \, Leominster\, MA 01453
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zumba Gold Chair @ Group Exercise Room
-DTSTART:20261202T153000Z
-DTEND:20261202T161500Z
-DTSTAMP:20261202T063159Z
-UID:leominster-wednesday-december-2-2026-1030am-1115am-zumba-gold-chair@ym
- caofcm-7024
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
-  Leominster Community Branch
-LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
- \, Leominster\, MA 01453
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HIIT @ HIIT Deck
-DTSTART:20261202T153000Z
-DTEND:20261202T161500Z
-DTSTAMP:20261202T063159Z
-UID:leominster-wednesday-december-2-2026-1030am-1115am-hiit@ymcaofcm-7024
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
- r Community Branch
-LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
- er\, MA 01453
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sunrise Strength @ Group Exercise Room
 DTSTART:20261203T101500Z
 DTEND:20261203T110000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-thursday-december-3-2026-515am-600am-sunrise-strength@ymcao
  fcm-7024
 CATEGORIES:Group Exercise
@@ -106,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga for All @ Group Exercise Room
 DTSTART:20261203T130000Z
 DTEND:20261203T140000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-thursday-december-3-2026-800am-900am-yoga-for-all@ymcaofcm-
  7024
 CATEGORIES:Group Exercise
@@ -120,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers @ Group Exercise Room
 DTSTART:20261203T141500Z
 DTEND:20261203T151500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-thursday-december-3-2026-915am-1015am-silversneakers@ymcaof
  cm-7024
 CATEGORIES:Group Exercise
@@ -134,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:Active Adults @ Group Exercise Room
 DTSTART:20261203T153000Z
 DTEND:20261203T161500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-thursday-december-3-2026-1030am-1115am-active-adults@ymcaof
  cm-7024
 CATEGORIES:Group Exercise
@@ -148,7 +67,7 @@ BEGIN:VEVENT
 SUMMARY:Scenic Cycling @ Group Exercise Room
 DTSTART:20261203T164500Z
 DTEND:20261203T173000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-thursday-december-3-2026-1145am-1230pm-scenic-cycling@ymcao
  fcm-7024
 CATEGORIES:Group Exercise
@@ -162,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Group Exercise Room
 DTSTART:20261203T213000Z
 DTEND:20261203T223000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-thursday-december-3-2026-430pm-530pm-zumba@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
@@ -175,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:Spin @ Group Exercise Room
 DTSTART:20261203T231500Z
 DTEND:20261204T000000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-thursday-december-3-2026-615pm-700pm-spin@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
@@ -188,7 +107,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261204T000000Z
 DTEND:20261204T004500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-thursday-december-3-2026-700pm-745pm-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -201,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:Early Bird Cycling @ Group Exercise Room
 DTSTART:20261204T101500Z
 DTEND:20261204T110000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-friday-december-4-2026-515am-600am-early-bird-cycling@ymcao
  fcm-7024
 CATEGORIES:Group Exercise
@@ -215,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261204T120000Z
 DTEND:20261204T124500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-friday-december-4-2026-700am-745am-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -228,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga for All @ Group Exercise Room
 DTSTART:20261204T130000Z
 DTEND:20261204T140000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-friday-december-4-2026-800am-900am-yoga-for-all@ymcaofcm-70
  24
 CATEGORIES:Group Exercise
@@ -242,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261204T131500Z
 DTEND:20261204T140000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-friday-december-4-2026-815am-900am-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -255,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:Active Chair Yoga @ Group Exercise Room
 DTSTART:20261204T141500Z
 DTEND:20261204T151500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-friday-december-4-2026-915am-1015am-active-chair-yoga@ymcao
  fcm-7024
 CATEGORIES:Group Exercise
@@ -269,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Active Adults @ Group Exercise Room
 DTSTART:20261204T153000Z
 DTEND:20261204T161500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-friday-december-4-2026-1030am-1115am-active-adults@ymcaofcm
  -7024
 CATEGORIES:Group Exercise
@@ -283,7 +202,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261204T153000Z
 DTEND:20261204T161500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-friday-december-4-2026-1030am-1115am-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -296,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:Gentle Yoga @ Group Exercise Room
 DTSTART:20261204T163000Z
 DTEND:20261204T173000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-friday-december-4-2026-1130am-1230pm-gentle-yoga@ymcaofcm-7
  024
 CATEGORIES:Group Exercise
@@ -310,7 +229,7 @@ BEGIN:VEVENT
 SUMMARY:Spin Fusion @ Group Exercise Room
 DTSTART:20261205T130000Z
 DTEND:20261205T140000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-saturday-december-5-2026-800am-900am-spin-fusion@ymcaofcm-7
  024
 CATEGORIES:Group Exercise
@@ -324,7 +243,7 @@ BEGIN:VEVENT
 SUMMARY:CANCELED: Yoga @ Group Exercise Room
 DTSTART:20261205T141500Z
 DTEND:20261205T151500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-saturday-december-5-2026-915am-1015am-canceled-yoga@ymcaofc
  m-7024
 CATEGORIES:Group Exercise
@@ -338,7 +257,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261205T153000Z
 DTEND:20261205T161500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-saturday-december-5-2026-1030am-1115am-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -351,7 +270,7 @@ BEGIN:VEVENT
 SUMMARY:Spin @ Group Exercise Room
 DTSTART:20261206T131500Z
 DTEND:20261206T141500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-sunday-december-6-2026-815am-915am-spin@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
@@ -364,7 +283,7 @@ BEGIN:VEVENT
 SUMMARY:Early Bird Cycling @ Group Exercise Room
 DTSTART:20261207T101500Z
 DTEND:20261207T110000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-monday-december-7-2026-515am-600am-early-bird-cycling@ymcao
  fcm-7024
 CATEGORIES:Group Exercise
@@ -378,7 +297,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261207T120000Z
 DTEND:20261207T124500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-monday-december-7-2026-700am-745am-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -391,7 +310,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261207T131500Z
 DTEND:20261207T140000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-monday-december-7-2026-815am-900am-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -404,7 +323,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba Gold @ Group Exercise Room
 DTSTART:20261207T141500Z
 DTEND:20261207T151500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-monday-december-7-2026-915am-1015am-zumba-gold@ymcaofcm-702
  4
 CATEGORIES:Group Exercise
@@ -418,7 +337,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261207T153000Z
 DTEND:20261207T161500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-monday-december-7-2026-1030am-1115am-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -431,7 +350,7 @@ BEGIN:VEVENT
 SUMMARY:LIVESTRONG @ Group Exercise Room
 DTSTART:20261207T220000Z
 DTEND:20261207T230000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-monday-december-7-2026-500pm-600pm-livestrong@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
@@ -444,7 +363,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ Group Exercise Room
 DTSTART:20261207T223000Z
 DTEND:20261207T231500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-monday-december-7-2026-530pm-615pm-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
@@ -457,7 +376,7 @@ BEGIN:VEVENT
 SUMMARY:Sunrise Strength @ Group Exercise Room
 DTSTART:20261208T101500Z
 DTEND:20261208T110000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-tuesday-december-8-2026-515am-600am-sunrise-strength@ymcaof
  cm-7024
 CATEGORIES:Group Exercise
@@ -471,7 +390,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga for All @ Group Exercise Room
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-tuesday-december-8-2026-800am-900am-yoga-for-all@ymcaofcm-7
  024
 CATEGORIES:Group Exercise
@@ -485,7 +404,7 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers @ Group Exercise Room
 DTSTART:20261208T141500Z
 DTEND:20261208T151500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-tuesday-december-8-2026-915am-1015am-silversneakers@ymcaofc
  m-7024
 CATEGORIES:Group Exercise
@@ -499,7 +418,7 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers @ Group Exercise Room
 DTSTART:20261208T153000Z
 DTEND:20261208T163000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-tuesday-december-8-2026-1030am-1130am-silversneakers@ymcaof
  cm-7024
 CATEGORIES:Group Exercise
@@ -513,7 +432,7 @@ BEGIN:VEVENT
 SUMMARY:Scenic Cycling @ Group Exercise Room
 DTSTART:20261208T174500Z
 DTEND:20261208T183000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-tuesday-december-8-2026-1245pm-130pm-scenic-cycling@ymcaofc
  m-7024
 CATEGORIES:Group Exercise
@@ -527,7 +446,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Group Exercise Room
 DTSTART:20261208T213000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-tuesday-december-8-2026-430pm-530pm-zumba@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
@@ -540,7 +459,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261209T000000Z
 DTEND:20261209T004500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-tuesday-december-8-2026-700pm-745pm-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -553,7 +472,7 @@ BEGIN:VEVENT
 SUMMARY:Early Bird Cycling @ Group Exercise Room
 DTSTART:20261209T101500Z
 DTEND:20261209T110000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-wednesday-december-9-2026-515am-600am-early-bird-cycling@ym
  caofcm-7024
 CATEGORIES:Group Exercise
@@ -567,7 +486,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261209T120000Z
 DTEND:20261209T124500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-wednesday-december-9-2026-700am-745am-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -580,7 +499,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261209T131500Z
 DTEND:20261209T140000Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-wednesday-december-9-2026-815am-900am-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
@@ -593,7 +512,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba Gold @ Group Exercise Room
 DTSTART:20261209T141500Z
 DTEND:20261209T151500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-wednesday-december-9-2026-915am-1015am-zumba-gold@ymcaofcm-
  7024
 CATEGORIES:Group Exercise
@@ -607,7 +526,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba Gold Chair @ Group Exercise Room
 DTSTART:20261209T153000Z
 DTEND:20261209T161500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-wednesday-december-9-2026-1030am-1115am-zumba-gold-chair@ym
  caofcm-7024
 CATEGORIES:Group Exercise
@@ -621,8 +540,117 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ HIIT Deck
 DTSTART:20261209T153000Z
 DTEND:20261209T161500Z
-DTSTAMP:20261202T063159Z
+DTSTAMP:20261203T105835Z
 UID:leominster-wednesday-december-9-2026-1030am-1115am-hiit@ymcaofcm-7024
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
+ r Community Branch
+LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
+ er\, MA 01453
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunrise Strength @ Group Exercise Room
+DTSTART:20261210T101500Z
+DTEND:20261210T110000Z
+DTSTAMP:20261203T105835Z
+UID:leominster-thursday-december-10-2026-515am-600am-sunrise-strength@ymca
+ ofcm-7024
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
+  Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CANCELED: Yoga for All @ Group Exercise Room
+DTSTART:20261210T130000Z
+DTEND:20261210T140000Z
+DTSTAMP:20261203T105835Z
+UID:leominster-thursday-december-10-2026-800am-900am-canceled-yoga-for-all
+ @ymcaofcm-7024
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
+  Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SilverSneakers @ Group Exercise Room
+DTSTART:20261210T141500Z
+DTEND:20261210T151500Z
+DTSTAMP:20261203T105835Z
+UID:leominster-thursday-december-10-2026-915am-1015am-silversneakers@ymcao
+ fcm-7024
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
+  Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Active Adults @ Group Exercise Room
+DTSTART:20261210T153000Z
+DTEND:20261210T161500Z
+DTSTAMP:20261203T105835Z
+UID:leominster-thursday-december-10-2026-1030am-1115am-active-adults@ymcao
+ fcm-7024
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
+  Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scenic Cycling @ Group Exercise Room
+DTSTART:20261210T164500Z
+DTEND:20261210T173000Z
+DTSTAMP:20261203T105835Z
+UID:leominster-thursday-december-10-2026-1145am-1230pm-scenic-cycling@ymca
+ ofcm-7024
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
+  Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zumba @ Group Exercise Room
+DTSTART:20261210T213000Z
+DTEND:20261210T223000Z
+DTSTAMP:20261203T105835Z
+UID:leominster-thursday-december-10-2026-430pm-530pm-zumba@ymcaofcm-7024
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
+  Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spin @ Group Exercise Room
+DTSTART:20261210T231500Z
+DTEND:20261211T000000Z
+DTSTAMP:20261203T105835Z
+UID:leominster-thursday-december-10-2026-615pm-700pm-spin@ymcaofcm-7024
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Group Exercise Room\nBranch:
+  Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HIIT @ HIIT Deck
+DTSTART:20261211T000000Z
+DTEND:20261211T004500Z
+DTSTAMP:20261203T105835Z
+UID:leominster-thursday-december-10-2026-700pm-745pm-hiit@ymcaofcm-7024
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: HIIT Deck\nBranch: Leominste
  r Community Branch
