@@ -1,11 +1,6 @@
-# Montachusett Community Branch - 55 Wallace Ave, Fitchburg, MA 01420 - 2026-12-03 to 2026-12-09
-# 22 events
+# Montachusett Community Branch - 55 Wallace Ave, Fitchburg, MA 01420 - 2026-12-04 to 2026-12-10
+# 18 events
 
-Thu 12/03 09:15AM - 10:15AM | Zumba Gold @ Upper Studio [Group Exercise]
-Thu 12/03 09:15AM - 10:15AM | SilverSneakers Stability @ Gymnasium [Group Exercise]
-Thu 12/03 10:30AM - 11:30AM | Water Fit @ Pool [Group Exercise]
-Thu 12/03 10:30AM - 11:30AM | LIVESTRONG @ Lower Studio [Group Exercise]
-Thu 12/03 10:45AM - 11:30AM | Water Fit @ Pool [Group Exercise]
 Fri 12/04 09:15AM - 10:15AM | SilverSneakers @ Gymnasium [Group Exercise]
 Mon 12/07 08:00AM - 09:00AM | Yoga @ Community Room [Group Exercise]
 Mon 12/07 09:15AM - 10:15AM | Chair Yoga @ Gymnasium [Group Exercise]
@@ -23,3 +18,4 @@ Thu 12/10 09:15AM - 10:15AM | SilverSneakers Stability @ Gymnasium [Group Exerci
 Thu 12/10 10:30AM - 11:30AM | Water Fit @ Pool [Group Exercise]
 Thu 12/10 10:30AM - 11:30AM | LIVESTRONG @ Lower Studio [Group Exercise]
 Thu 12/10 10:45AM - 11:30AM | Water Fit @ Pool [Group Exercise]
+Fri 12/11 09:15AM - 10:15AM | SilverSneakers @ Gymnasium [Group Exercise]

@@ -5,137 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:YMCA - All Branches
 BEGIN:VEVENT
-SUMMARY:[Boroughs] Body Dynamics @ Studio 1
-DTSTART:20261203T104500Z
-DTEND:20261203T113000Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-545am-630am-body-dynamics@ymcaofcm-7
- 021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] Pilates @ Studio 1
-DTSTART:20261203T130000Z
-DTEND:20261203T140000Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-800am-900am-pilates@ymcaofcm-7021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] Barbell Bootcamp @ Studio 1
-DTSTART:20261203T141500Z
-DTEND:20261203T151500Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-915am-1015am-barbell-bootcamp@ymcaof
- cm-7021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] Zumba @ Studio 2
-DTSTART:20261203T141500Z
-DTEND:20261203T151500Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-915am-1015am-zumba@ymcaofcm-7021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] Mobility and Stretching @ Studio 2
-DTSTART:20261203T152000Z
-DTEND:20261203T162000Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-1020am-1120am-mobility-and-stretchin
- g@ymcaofcm-7021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] SilverSneakers @ Studio 1
-DTSTART:20261203T153000Z
-DTEND:20261203T163000Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-1030am-1130am-silversneakers@ymcaofc
- m-7021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] Ageless: Strength and Cardio @ Studio 3
-DTSTART:20261203T153000Z
-DTEND:20261203T161500Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-1030am-1115am-ageless-strength-and-c
- ardio@ymcaofcm-7021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 3\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] Aqua Fit @ Indoor Pool
-DTSTART:20261203T163000Z
-DTEND:20261203T173000Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-1130am-1230pm-aqua-fit@ymcaofcm-7021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Indoor Pool\, Boroughs Family Branch\, 4 Valente Drive\, Westboro
- ugh\, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] Vinyasa Yoga @ Studio 2
-DTSTART:20261203T223500Z
-DTEND:20261203T233500Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-535pm-635pm-vinyasa-yoga@ymcaofcm-70
- 21
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] Tabata @ Studio 1
-DTSTART:20261203T223500Z
-DTEND:20261203T233500Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-535pm-635pm-tabata@ymcaofcm-7021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] Bollywood Dance @ Studio 1
-DTSTART:20261203T234500Z
-DTEND:20261204T004500Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-645pm-745pm-bollywood-dance@ymcaofcm
- -7021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Boroughs] Zumba @ Studio 2
-DTSTART:20261203T234500Z
-DTEND:20261204T004500Z
-DTSTAMP:20261203T105835Z
-UID:boroughs-thursday-december-3-2026-645pm-745pm-zumba@ymcaofcm-7021
-DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
-LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[Boroughs] Pilates @ Studio 1
 DTSTART:20261204T104500Z
 DTEND:20261204T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-friday-december-4-2026-545am-630am-pilates@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -145,7 +18,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Group Cycling @ Cycling Studio
 DTSTART:20261204T104500Z
 DTEND:20261204T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-friday-december-4-2026-545am-630am-group-cycling@ymcaofcm-702
  1
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -156,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Morning Muscle: LIIT @ Studio 1
 DTSTART:20261204T114500Z
 DTEND:20261204T121500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-friday-december-4-2026-645am-715am-morning-muscle-liit@ymcaof
  cm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -167,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Aqua Fit @ Indoor Pool
 DTSTART:20261204T130000Z
 DTEND:20261204T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-friday-december-4-2026-800am-900am-aqua-fit@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Indoor Pool\, Boroughs Family Branch\, 4 Valente Drive\, Westboro
@@ -177,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Power Vinyasa Yoga @ Studio 2
 DTSTART:20261204T130000Z
 DTEND:20261204T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-friday-december-4-2026-800am-900am-power-vinyasa-yoga@ymcaofc
  m-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -188,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Kick Bootcamp @ Studio 1
 DTSTART:20261204T141500Z
 DTEND:20261204T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-friday-december-4-2026-915am-1015am-kick-bootcamp@ymcaofcm-70
  21
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -199,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Kripalu Vinyasa Yoga @ Studio 2
 DTSTART:20261204T153000Z
 DTEND:20261204T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-friday-december-4-2026-1030am-1130am-kripalu-vinyasa-yoga@ymc
  aofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -210,7 +83,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] SilverSneakers @ Studio 1
 DTSTART:20261204T153000Z
 DTEND:20261204T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-friday-december-4-2026-1030am-1130am-silversneakers@ymcaofcm-
  7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -221,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Chair Assisted Yoga @ Studio 1
 DTSTART:20261204T163000Z
 DTEND:20261204T172500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-friday-december-4-2026-1130am-1225pm-chair-assisted-yoga@ymca
  ofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -232,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Zumba @ Studio 1
 DTSTART:20261204T234500Z
 DTEND:20261205T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-friday-december-4-2026-645pm-745pm-zumba@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -242,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Group Cycling @ Cycling Studio
 DTSTART:20261205T120000Z
 DTEND:20261205T130000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-saturday-december-5-2026-700am-800am-group-cycling@ymcaofcm-7
  021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -253,7 +126,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Yoga @ Studio 2
 DTSTART:20261205T131500Z
 DTEND:20261205T141500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-saturday-december-5-2026-815am-915am-yoga@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -263,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Group Cycling @ Cycling Studio
 DTSTART:20261205T133000Z
 DTEND:20261205T143000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-saturday-december-5-2026-830am-930am-group-cycling@ymcaofcm-7
  021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -274,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Mat PiYo Core @ Studio 1
 DTSTART:20261205T134500Z
 DTEND:20261205T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-saturday-december-5-2026-845am-945am-mat-piyo-core@ymcaofcm-7
  021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -285,7 +158,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Muscle Conditioning @ Studio 1
 DTSTART:20261205T150000Z
 DTEND:20261205T160000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-saturday-december-5-2026-1000am-1100am-muscle-conditioning@ym
  caofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -296,7 +169,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Zumba @ Studio 2
 DTSTART:20261205T150000Z
 DTEND:20261205T160000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-saturday-december-5-2026-1000am-1100am-zumba@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -306,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Pilates Barre @ Studio 1
 DTSTART:20261205T161500Z
 DTEND:20261205T174500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-saturday-december-5-2026-1115am-1245pm-pilates-barre@ymcaofcm
  -7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -317,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Vinyasa Yoga @ Studio 2
 DTSTART:20261206T133000Z
 DTEND:20261206T143000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-sunday-december-6-2026-830am-930am-vinyasa-yoga@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -327,7 +200,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Tabata @ Studio 1
 DTSTART:20261206T141500Z
 DTEND:20261206T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-sunday-december-6-2026-915am-1015am-tabata@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -337,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Zumba @ Studio 1
 DTSTART:20261206T160000Z
 DTEND:20261206T170000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-sunday-december-6-2026-1100am-1200pm-zumba@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -347,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Muscle Conditioning @ Studio 1
 DTSTART:20261207T104500Z
 DTEND:20261207T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-545am-630am-muscle-conditioning@ymcaof
  cm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -358,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Group Cycling @ Cycling Studio
 DTSTART:20261207T104500Z
 DTEND:20261207T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-545am-630am-group-cycling@ymcaofcm-702
  1
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -369,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Morning Muscle: LIIT @ Studio 1
 DTSTART:20261207T114500Z
 DTEND:20261207T121500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-645am-715am-morning-muscle-liit@ymcaof
  cm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -380,7 +253,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Aqua Fit @ Indoor Pool
 DTSTART:20261207T130000Z
 DTEND:20261207T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-800am-900am-aqua-fit@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Indoor Pool\, Boroughs Family Branch\, 4 Valente Drive\, Westboro
@@ -390,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Metabolic Conditioning @ Studio 1
 DTSTART:20261207T133000Z
 DTEND:20261207T141500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-830am-915am-metabolic-conditioning@ymc
  aofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -401,7 +274,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Slow Flow Yoga @ Studio 1
 DTSTART:20261207T141500Z
 DTEND:20261207T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-915am-1000am-slow-flow-yoga@ymcaofcm-7
  021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -412,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Group Cycling @ Cycling Studio
 DTSTART:20261207T141500Z
 DTEND:20261207T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-915am-1015am-group-cycling@ymcaofcm-70
  21
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -423,7 +296,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Core Fusion @ Studio 2
 DTSTART:20261207T152500Z
 DTEND:20261207T155500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-1025am-1055am-core-fusion@ymcaofcm-702
  1
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -434,7 +307,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] SilverSneakers @ Studio 1
 DTSTART:20261207T153000Z
 DTEND:20261207T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-1030am-1130am-silversneakers@ymcaofcm-
  7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -445,7 +318,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Adaptive Total Body Cond. @ Studio 1
 DTSTART:20261207T170000Z
 DTEND:20261207T180000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-1200pm-100pm-adaptive-total-body-cond@
  ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -456,7 +329,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Total Body Cond. @ Studio 1
 DTSTART:20261207T213000Z
 DTEND:20261207T221500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-430pm-515pm-total-body-cond@ymcaofcm-7
  021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -467,7 +340,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Restorative Yoga @ Studio 2
 DTSTART:20261207T223000Z
 DTEND:20261207T233000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-530pm-630pm-restorative-yoga@ymcaofcm-
  7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -478,7 +351,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Sports Cond. @ Studio 1
 DTSTART:20261207T223500Z
 DTEND:20261207T233500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-535pm-635pm-sports-cond@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -488,7 +361,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Bollywood Dance @ Studio 1
 DTSTART:20261207T234500Z
 DTEND:20261208T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-645pm-745pm-bollywood-dance@ymcaofcm-7
  021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -499,7 +372,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] High Intensity Zumba @ Studio 2
 DTSTART:20261207T234500Z
 DTEND:20261208T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-monday-december-7-2026-645pm-745pm-high-intensity-zumba@ymcao
  fcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -510,7 +383,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Yoga @ Studio 2
 DTSTART:20261208T104500Z
 DTEND:20261208T114500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-545am-645am-yoga@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -520,7 +393,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Group Cycling @ Cycling Studio
 DTSTART:20261208T104500Z
 DTEND:20261208T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-545am-630am-group-cycling@ymcaofcm-70
  21
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -531,7 +404,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] 20/20/20 @ Studio 1
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-800am-900am-202020@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -541,7 +414,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Yoga @ Studio 2
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-800am-900am-yoga@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -551,7 +424,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Barre @ Studio 2
 DTSTART:20261208T141500Z
 DTEND:20261208T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-915am-1015am-barre@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -561,7 +434,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Kickboxing @ Studio 1
 DTSTART:20261208T141500Z
 DTEND:20261208T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-915am-1015am-kickboxing@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -571,7 +444,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] SilverSneakers @ Studio 1
 DTSTART:20261208T153000Z
 DTEND:20261208T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-1030am-1130am-silversneakers@ymcaofcm
  -7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -582,7 +455,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Aqua Fit @ Indoor Pool
 DTSTART:20261208T163000Z
 DTEND:20261208T173000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-1130am-1230pm-aqua-fit@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Indoor Pool\, Boroughs Family Branch\, 4 Valente Drive\, Westboro
@@ -592,7 +465,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Tai Chi @ Studio 3
 DTSTART:20261208T223000Z
 DTEND:20261208T233000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-530pm-630pm-tai-chi@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 3\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -602,7 +475,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Pilates @ Studio 2
 DTSTART:20261208T223000Z
 DTEND:20261208T233000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-530pm-630pm-pilates@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -612,7 +485,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] 20/20/20 @ Studio 1
 DTSTART:20261208T223000Z
 DTEND:20261208T233000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-530pm-630pm-202020@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -622,7 +495,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Group Cycling @ Cycling Studio
 DTSTART:20261208T230000Z
 DTEND:20261209T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-600pm-700pm-group-cycling@ymcaofcm-70
  21
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -633,7 +506,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Zumba @ Studio 1
 DTSTART:20261208T234500Z
 DTEND:20261209T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-645pm-745pm-zumba@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -643,7 +516,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Yoga @ Studio 2
 DTSTART:20261208T234500Z
 DTEND:20261209T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-tuesday-december-8-2026-645pm-745pm-yoga@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -653,7 +526,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Muscle Conditioning @ Studio 1
 DTSTART:20261209T104500Z
 DTEND:20261209T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-545am-630am-muscle-conditioning@ymc
  aofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -664,7 +537,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Group Cycling @ Cycling Studio
 DTSTART:20261209T104500Z
 DTEND:20261209T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-545am-630am-group-cycling@ymcaofcm-
  7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -675,7 +548,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Morning Muscle: LIIT @ Studio 1
 DTSTART:20261209T114500Z
 DTEND:20261209T121500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-645am-715am-morning-muscle-liit@ymc
  aofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -686,7 +559,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Bootcamp @ Studio 1
 DTSTART:20261209T130000Z
 DTEND:20261209T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-800am-900am-bootcamp@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -696,7 +569,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Bootcamp @ Studio 1
 DTSTART:20261209T141500Z
 DTEND:20261209T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-915am-1015am-bootcamp@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -706,7 +579,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Yin Gold @ Studio 2
 DTSTART:20261209T141500Z
 DTEND:20261209T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-915am-1015am-yin-gold@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -716,7 +589,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] SilverSneakers @ Studio 1
 DTSTART:20261209T153000Z
 DTEND:20261209T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-1030am-1130am-silversneakers@ymcaof
  cm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -727,7 +600,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Kripalu Vinyasa Yoga @ Studio 2
 DTSTART:20261209T153000Z
 DTEND:20261209T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-1030am-1130am-kripalu-vinyasa-yoga@
  ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -738,7 +611,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Aqua Fit @ Indoor Pool
 DTSTART:20261209T163000Z
 DTEND:20261209T173000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-1130am-1230pm-aqua-fit@ymcaofcm-702
  1
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -749,7 +622,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Total Body Cond. @ Studio 1
 DTSTART:20261209T213000Z
 DTEND:20261209T221500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-430pm-515pm-total-body-cond@ymcaofc
  m-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -760,7 +633,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Bootcamp @ Studio 1
 DTSTART:20261209T223000Z
 DTEND:20261209T233000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-530pm-630pm-bootcamp@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -770,7 +643,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Yoga @ Studio 2
 DTSTART:20261209T234500Z
 DTEND:20261210T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-645pm-745pm-yoga@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -780,7 +653,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Zumba @ Studio 1
 DTSTART:20261209T234500Z
 DTEND:20261210T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-wednesday-december-9-2026-645pm-745pm-zumba@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -790,7 +663,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Body Dynamics @ Studio 1
 DTSTART:20261210T104500Z
 DTEND:20261210T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-545am-630am-body-dynamics@ymcaofcm-
  7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -801,7 +674,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Pilates @ Studio 1
 DTSTART:20261210T130000Z
 DTEND:20261210T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-800am-900am-pilates@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -811,7 +684,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Barbell Bootcamp @ Studio 1
 DTSTART:20261210T141500Z
 DTEND:20261210T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-915am-1015am-barbell-bootcamp@ymcao
  fcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -822,7 +695,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Zumba @ Studio 2
 DTSTART:20261210T141500Z
 DTEND:20261210T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-915am-1015am-zumba@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -832,7 +705,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Mobility and Stretching @ Studio 2
 DTSTART:20261210T152000Z
 DTEND:20261210T162000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-1020am-1120am-mobility-and-stretchi
  ng@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -843,7 +716,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] SilverSneakers @ Studio 1
 DTSTART:20261210T153000Z
 DTEND:20261210T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-1030am-1130am-silversneakers@ymcaof
  cm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -854,7 +727,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Ageless: Strength and Cardio @ Studio 3
 DTSTART:20261210T153000Z
 DTEND:20261210T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-1030am-1115am-ageless-strength-and-
  cardio@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -865,7 +738,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Aqua Fit @ Indoor Pool
 DTSTART:20261210T163000Z
 DTEND:20261210T173000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-1130am-1230pm-aqua-fit@ymcaofcm-702
  1
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -876,7 +749,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Vinyasa Yoga @ Studio 2
 DTSTART:20261210T223500Z
 DTEND:20261210T233500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-535pm-635pm-vinyasa-yoga@ymcaofcm-7
  021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -887,7 +760,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Tabata @ Studio 1
 DTSTART:20261210T223500Z
 DTEND:20261210T233500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-535pm-635pm-tabata@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
@@ -897,7 +770,7 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Bollywood Dance @ Studio 1
 DTSTART:20261210T234500Z
 DTEND:20261211T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-645pm-745pm-bollywood-dance@ymcaofc
  m-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
@@ -908,91 +781,124 @@ BEGIN:VEVENT
 SUMMARY:[Boroughs] Zumba @ Studio 2
 DTSTART:20261210T234500Z
 DTEND:20261211T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:boroughs-thursday-december-10-2026-645pm-745pm-zumba@ymcaofcm-7021
 DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
 LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
  \, MA 01581
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Central] Cycling @ Studio C
-DTSTART:20261203T110000Z
-DTEND:20261203T113000Z
-DTSTAMP:20261203T105835Z
-UID:central-thursday-december-3-2026-600am-630am-cycling@ymcaofcm-7022
-DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
-LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
+SUMMARY:[Boroughs] Pilates @ Studio 1
+DTSTART:20261211T104500Z
+DTEND:20261211T113000Z
+DTSTAMP:20261204T174245Z
+UID:boroughs-friday-december-11-2026-545am-630am-pilates@ymcaofcm-7021
+DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Central] Sunrise Strength @ Studio A
-DTSTART:20261203T113000Z
-DTEND:20261203T120000Z
-DTSTAMP:20261203T105835Z
-UID:central-thursday-december-3-2026-630am-700am-sunrise-strength@ymcaofcm
- -7022
-DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
-LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
+SUMMARY:[Boroughs] Group Cycling @ Cycling Studio
+DTSTART:20261211T104500Z
+DTEND:20261211T113000Z
+DTSTAMP:20261204T174245Z
+UID:boroughs-friday-december-11-2026-545am-630am-group-cycling@ymcaofcm-70
+ 21
+DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
+LOCATION:Cycling Studio\, Boroughs Family Branch\, 4 Valente Drive\, Westb
+ orough\, MA 01581
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Central] Mobility Training @ Studio A
-DTSTART:20261203T130000Z
-DTEND:20261203T140000Z
-DTSTAMP:20261203T105835Z
-UID:central-thursday-december-3-2026-800am-900am-mobility-training@ymcaofc
- m-7022
-DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
-LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
+SUMMARY:[Boroughs] Morning Muscle: LIIT @ Studio 1
+DTSTART:20261211T114500Z
+DTEND:20261211T121500Z
+DTSTAMP:20261204T174245Z
+UID:boroughs-friday-december-11-2026-645am-715am-morning-muscle-liit@ymcao
+ fcm-7021
+DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Central] Aqua Dance: Classics @ Small Pool
-DTSTART:20261203T140000Z
-DTEND:20261203T144500Z
-DTSTAMP:20261203T105835Z
-UID:central-thursday-december-3-2026-900am-945am-aqua-dance-classics@ymcao
- fcm-7022
-DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
-LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
-  MA 01610
+SUMMARY:[Boroughs] Aqua Fit @ Indoor Pool
+DTSTART:20261211T130000Z
+DTEND:20261211T140000Z
+DTSTAMP:20261204T174245Z
+UID:boroughs-friday-december-11-2026-800am-900am-aqua-fit@ymcaofcm-7021
+DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
+LOCATION:Indoor Pool\, Boroughs Family Branch\, 4 Valente Drive\, Westboro
+ ugh\, MA 01581
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Central] Boxing Open Gym @ Boxing Room
-DTSTART:20261203T230000Z
-DTEND:20261204T013000Z
-DTSTAMP:20261203T105835Z
-UID:central-thursday-december-3-2026-600pm-830pm-boxing-open-gym@ymcaofcm-
- 7022
-DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
-LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
- \, MA 01610
+SUMMARY:[Boroughs] Power Vinyasa Yoga @ Studio 2
+DTSTART:20261211T130000Z
+DTEND:20261211T140000Z
+DTSTAMP:20261204T174245Z
+UID:boroughs-friday-december-11-2026-800am-900am-power-vinyasa-yoga@ymcaof
+ cm-7021
+DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
+LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Central] Cycling @ Studio C
-DTSTART:20261203T230000Z
-DTEND:20261204T000000Z
-DTSTAMP:20261203T105835Z
-UID:central-thursday-december-3-2026-600pm-700pm-cycling@ymcaofcm-7022
-DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
-LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
+SUMMARY:[Boroughs] Kick Bootcamp @ Studio 1
+DTSTART:20261211T141500Z
+DTEND:20261211T151500Z
+DTSTAMP:20261204T174245Z
+UID:boroughs-friday-december-11-2026-915am-1015am-kick-bootcamp@ymcaofcm-7
+ 021
+DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Central] ZumbaSTRONG @ Studio A
-DTSTART:20261203T234500Z
-DTEND:20261204T004500Z
-DTSTAMP:20261203T105835Z
-UID:central-thursday-december-3-2026-645pm-745pm-zumbastrong@ymcaofcm-7022
-DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
-LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
+SUMMARY:[Boroughs] SilverSneakers @ Studio 1
+DTSTART:20261211T153000Z
+DTEND:20261211T163000Z
+DTSTAMP:20261204T174245Z
+UID:boroughs-friday-december-11-2026-1030am-1130am-silversneakers@ymcaofcm
+ -7021
+DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Boroughs] Kripalu Vinyasa Yoga @ Studio 2
+DTSTART:20261211T153000Z
+DTEND:20261211T163000Z
+DTSTAMP:20261204T174245Z
+UID:boroughs-friday-december-11-2026-1030am-1130am-kripalu-vinyasa-yoga@ym
+ caofcm-7021
+DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
+LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Boroughs] Chair Assisted Yoga @ Studio 1
+DTSTART:20261211T163000Z
+DTEND:20261211T172500Z
+DTSTAMP:20261204T174245Z
+UID:boroughs-friday-december-11-2026-1130am-1225pm-chair-assisted-yoga@ymc
+ aofcm-7021
+DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Boroughs] Zumba @ Studio 1
+DTSTART:20261211T234500Z
+DTEND:20261212T004500Z
+DTSTAMP:20261204T174245Z
+UID:boroughs-friday-december-11-2026-645pm-745pm-zumba@ymcaofcm-7021
+DESCRIPTION:Group Exercise\n\nBranch: Boroughs Family Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Central] Aqua Zumba @ Small Pool
 DTSTART:20261204T140000Z
 DTEND:20261204T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-friday-december-4-2026-900am-945am-aqua-zumba@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
@@ -1002,7 +908,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Pilates @ Studio A
 DTSTART:20261204T223000Z
 DTEND:20261204T231500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-friday-december-4-2026-530pm-615pm-pilates@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1012,7 +918,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Zumba @ Studio A
 DTSTART:20261204T233000Z
 DTEND:20261205T003000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-friday-december-4-2026-630pm-730pm-zumba@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1022,7 +928,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Spin @ Studio C
 DTSTART:20261205T140000Z
 DTEND:20261205T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-saturday-december-5-2026-900am-1000am-spin@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1032,7 +938,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Step @ Studio A
 DTSTART:20261205T150000Z
 DTEND:20261205T160000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-saturday-december-5-2026-1000am-1100am-step@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1042,7 +948,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Aqua Zumba @ Small Pool
 DTSTART:20261207T140000Z
 DTEND:20261207T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-monday-december-7-2026-900am-945am-aqua-zumba@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
@@ -1052,7 +958,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] HIIT @ Studio A
 DTSTART:20261207T220000Z
 DTEND:20261207T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-monday-december-7-2026-500pm-600pm-hiit@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1062,7 +968,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Women's Boxing @ Boxing Room
 DTSTART:20261207T230000Z
 DTEND:20261208T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-monday-december-7-2026-600pm-700pm-womens-boxing@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
@@ -1072,7 +978,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Zumba @ Studio A
 DTSTART:20261207T234500Z
 DTEND:20261208T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-monday-december-7-2026-645pm-745pm-zumba@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1082,7 +988,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Boxing Open Gym @ Boxing Room
 DTSTART:20261208T000000Z
 DTEND:20261208T013000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-monday-december-7-2026-700pm-830pm-boxing-open-gym@ymcaofcm-70
  22
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1093,7 +999,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Cycling @ Cycling
 DTSTART:20261208T110000Z
 DTEND:20261208T120000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-tuesday-december-8-2026-600am-700am-cycling@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Cycling\, Central Community Branch\, 766 Main St\, Worcester\, MA
@@ -1103,7 +1009,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Mobility Training @ Studio A
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-tuesday-december-8-2026-800am-900am-mobility-training@ymcaofcm
  -7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1114,7 +1020,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Aqua Stretch and Flex @ Small Pool
 DTSTART:20261208T140000Z
 DTEND:20261208T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-tuesday-december-8-2026-900am-945am-aqua-stretch-and-flex@ymca
  ofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1125,7 +1031,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Boxing Open Gym @ Boxing Room
 DTSTART:20261208T230000Z
 DTEND:20261209T013000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-tuesday-december-8-2026-600pm-830pm-boxing-open-gym@ymcaofcm-7
  022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1136,7 +1042,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Cycling @ Studio C
 DTSTART:20261208T230000Z
 DTEND:20261209T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-tuesday-december-8-2026-600pm-700pm-cycling@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1146,7 +1052,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Line Dance! @ Studio A
 DTSTART:20261208T230000Z
 DTEND:20261209T003000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-tuesday-december-8-2026-600pm-730pm-line-dance@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1156,7 +1062,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Pilates @ Studio A
 DTSTART:20261209T130000Z
 DTEND:20261209T134500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-wednesday-december-9-2026-800am-845am-pilates@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1166,7 +1072,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Yoga @ Studio A
 DTSTART:20261209T134500Z
 DTEND:20261209T143000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-wednesday-december-9-2026-845am-930am-yoga@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1176,7 +1082,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Aqua Stretch and Flex @ Small Pool
 DTSTART:20261209T140000Z
 DTEND:20261209T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-wednesday-december-9-2026-900am-945am-aqua-stretch-and-flex@ym
  caofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1187,7 +1093,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] HIIT @ Studio A
 DTSTART:20261209T220000Z
 DTEND:20261209T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-wednesday-december-9-2026-500pm-600pm-hiit@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1197,7 +1103,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Zumba @ Studio A
 DTSTART:20261209T234500Z
 DTEND:20261210T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-wednesday-december-9-2026-645pm-745pm-zumba@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1207,7 +1113,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Boxing Open Gym @ Boxing Room
 DTSTART:20261210T000000Z
 DTEND:20261210T013000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-wednesday-december-9-2026-700pm-830pm-boxing-open-gym@ymcaofcm
  -7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1218,7 +1124,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Cycling @ Studio C
 DTSTART:20261210T110000Z
 DTEND:20261210T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-thursday-december-10-2026-600am-630am-cycling@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1228,7 +1134,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Sunrise Strength @ Studio A
 DTSTART:20261210T113000Z
 DTEND:20261210T120000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-thursday-december-10-2026-630am-700am-sunrise-strength@ymcaofc
  m-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1239,7 +1145,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Mobility Training @ Studio A
 DTSTART:20261210T130000Z
 DTEND:20261210T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-thursday-december-10-2026-800am-900am-mobility-training@ymcaof
  cm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1250,7 +1156,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Aqua Dance: Classics @ Small Pool
 DTSTART:20261210T140000Z
 DTEND:20261210T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-thursday-december-10-2026-900am-945am-aqua-dance-classics@ymca
  ofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1261,7 +1167,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Boxing Open Gym @ Boxing Room
 DTSTART:20261210T230000Z
 DTEND:20261211T013000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-thursday-december-10-2026-600pm-830pm-boxing-open-gym@ymcaofcm
  -7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1272,7 +1178,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] Cycling @ Studio C
 DTSTART:20261210T230000Z
 DTEND:20261211T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-thursday-december-10-2026-600pm-700pm-cycling@ymcaofcm-7022
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
 LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
@@ -1282,7 +1188,7 @@ BEGIN:VEVENT
 SUMMARY:[Central] ZumbaSTRONG @ Studio A
 DTSTART:20261210T234500Z
 DTEND:20261211T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:central-thursday-december-10-2026-645pm-745pm-zumbastrong@ymcaofcm-702
  2
 DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
@@ -1290,155 +1196,40 @@ LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
  A 01610
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Greendale] Cycling with John B @ Spin Studio (Lower Level)
-DTSTART:20261203T103000Z
-DTEND:20261203T111500Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-530am-615am-cycling-with-john-b@ymc
- aofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:Spin Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
+SUMMARY:[Central] Aqua Zumba @ Small Pool
+DTSTART:20261211T140000Z
+DTEND:20261211T144500Z
+DTSTAMP:20261204T174245Z
+UID:central-friday-december-11-2026-900am-945am-aqua-zumba@ymcaofcm-7022
+DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
+LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
+  MA 01610
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Greendale] RowFit w/ Jill W @ HIIT DECK (Wellness Center)
-DTSTART:20261203T131500Z
-DTEND:20261203T140000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-815am-900am-rowfit-w-jill-w@ymcaofc
- m-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:HIIT DECK (Wellness Center)\, Greendale Family Branch\, 75 Shore 
- Dr\, Worcester\, MA 01605
+SUMMARY:[Central] Pilates @ Studio A
+DTSTART:20261211T223000Z
+DTEND:20261211T231500Z
+DTSTAMP:20261204T174245Z
+UID:central-friday-december-11-2026-530pm-615pm-pilates@ymcaofcm-7022
+DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Greendale] Dance and Tone w/ Sue @ Main Studio (Lower Level)
-DTSTART:20261203T133000Z
-DTEND:20261203T143000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-830am-930am-dance-and-tone-w-sue@ym
- caofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Greendale] Cuts and Curves w/ Linda @ SMB Studio (Main Level)
-DTSTART:20261203T141500Z
-DTEND:20261203T150000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-915am-1000am-cuts-and-curves-w-lind
- a@ymcaofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
-  Worcester\, MA 01605
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Greendale] Triple Fusion with Betsy @ Main Studio (Lower Level)
-DTSTART:20261203T143000Z
-DTEND:20261203T151500Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-930am-1015am-triple-fusion-with-bet
- sy@ymcaofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Greendale] Strict Strength w/Jill Andros @ HIIT DECK (Wellness Ce
- nter)
-DTSTART:20261203T151500Z
-DTEND:20261203T160000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-1015am-1100am-strict-strength-wjill
- -andros@ymcaofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:HIIT DECK (Wellness Center)\, Greendale Family Branch\, 75 Shore 
- Dr\, Worcester\, MA 01605
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Greendale] Yoga Meditation w/ Ellery @ SMB Studio (Main Level)
-DTSTART:20261203T153000Z
-DTEND:20261203T163000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-1030am-1130am-yoga-meditation-w-ell
- ery@ymcaofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
-  Worcester\, MA 01605
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Greendale] Silver Sneakers Circuit @ Main Studio (Lower Level)
-DTSTART:20261203T153000Z
-DTEND:20261203T161500Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-1030am-1115am-silver-sneakers-circu
- it@ymcaofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Greendale] FIrst Step Fitness w/Geoff @ Wellness Center
-DTSTART:20261203T211500Z
-DTEND:20261203T220000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-415pm-500pm-first-step-fitness-wgeo
- ff@ymcaofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:Wellness Center\, Greendale Family Branch\, 75 Shore Dr\, Worcest
- er\, MA 01605
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Greendale] Deep Water Moves W/Bernadette @ Woodbury Pool (3ft-10f
- t)
-DTSTART:20261203T221000Z
-DTEND:20261203T225500Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-510pm-555pm-deep-water-moves-wberna
- dette@ymcaofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:Woodbury Pool (3ft-10ft)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Greendale] Cardio Combat w/ Pat @ Main Studio (Lower Level)
-DTSTART:20261203T221500Z
-DTEND:20261203T230000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-515pm-600pm-cardio-combat-w-pat@ymc
- aofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Greendale] Zumba @ Main Studio (Lower Level)
-DTSTART:20261203T231500Z
-DTEND:20261204T000000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-615pm-700pm-zumba@ymcaofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Greendale] Pilates &amp\; Strength w/Francesca @ SMB Studio (Main
-  Level)
-DTSTART:20261203T231500Z
-DTEND:20261204T001500Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-615pm-715pm-pilates-amp-strength-wf
- rancesca@ymcaofcm-7023
-DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
-LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
-  Worcester\, MA 01605
+SUMMARY:[Central] Zumba @ Studio A
+DTSTART:20261211T233000Z
+DTEND:20261212T003000Z
+DTSTAMP:20261204T174245Z
+UID:central-friday-december-11-2026-630pm-730pm-zumba@ymcaofcm-7022
+DESCRIPTION:Group Exercise\n\nBranch: Central Community Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Greendale] Les Mills Body Pump/Core @ Main Studio (Lower Level)
 DTSTART:20261204T103000Z
 DTEND:20261204T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-530am-630am-les-mills-body-pumpcore@y
  mcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1449,7 +1240,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Spin Revolution w/ Jill W @ Spin Studio (Lower Level)
 DTSTART:20261204T131500Z
 DTEND:20261204T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-815am-900am-spin-revolution-w-jill-w@
  ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1460,7 +1251,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Pilates with Lisa @ SMB Studio (Main Level)
 DTSTART:20261204T131500Z
 DTEND:20261204T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-815am-900am-pilates-with-lisa@ymcaofc
  m-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1472,7 +1263,7 @@ SUMMARY:[Greendale] Deep Water Burdenko - 6 Lanes @ Woodbury Pool (3ft-10f
  t)
 DTSTART:20261204T140000Z
 DTEND:20261204T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-900am-945am-deep-water-burdenko---6-l
  anes@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1483,7 +1274,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Zumba @ Main Studio (Lower Level)
 DTSTART:20261204T141500Z
 DTEND:20261204T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-915am-1000am-zumba@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
 LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
@@ -1493,7 +1284,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Back2Hips with Geoff @ SMB Studio (Main Level)
 DTSTART:20261204T141500Z
 DTEND:20261204T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-915am-1000am-back2hips-with-geoff@ymc
  aofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1504,7 +1295,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Body Burn HIIT w/ Tarsha @ HIIT DECK (Wellness Center)
 DTSTART:20261204T143000Z
 DTEND:20261204T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-930am-1015am-body-burn-hiit-w-tarsha@
  ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1516,7 +1307,7 @@ SUMMARY:[Greendale] Rise &amp\; Align Yoga with Walter @ SMB Studio (Main
  Level)
 DTSTART:20261204T153000Z
 DTEND:20261204T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-1030am-1115am-rise-amp-align-yoga-wit
  h-walter@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1528,7 +1319,7 @@ SUMMARY:[Greendale] Paula&#039\;s Deep Water Class @ Woodbury Pool (3ft-10
  ft)
 DTSTART:20261204T221500Z
 DTEND:20261204T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-515pm-600pm-paula039s-deep-water-clas
  s@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1539,7 +1330,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Rhythm Ride w/ Francesca @ Spin Studio (Lower Level)
 DTSTART:20261204T223000Z
 DTEND:20261204T231500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-530pm-615pm-rhythm-ride-w-francesca@y
  mcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1550,7 +1341,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Yin Yoga w/Paula @ SMB Studio (Main Level)
 DTSTART:20261204T231500Z
 DTEND:20261205T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-615pm-700pm-yin-yoga-wpaula@ymcaofcm-
  7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1562,7 +1353,7 @@ SUMMARY:[Greendale] Les Mills Body Combat Rotation @ Main Studio (Lower Le
  vel)
 DTSTART:20261205T131500Z
 DTEND:20261205T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-saturday-december-5-2026-815am-900am-les-mills-body-combat-r
  otation@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1574,7 +1365,7 @@ SUMMARY:[Greendale] Cycling /Rotating Instructors @ Spin Studio (Lower Lev
  el)
 DTSTART:20261205T133000Z
 DTEND:20261205T141500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-saturday-december-5-2026-830am-915am-cycling-rotating-instru
  ctors@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1585,7 +1376,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Power PiYo with Pat D @ SMB Studio (Main Level)
 DTSTART:20261205T141500Z
 DTEND:20261205T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-saturday-december-5-2026-915am-1015am-power-piyo-with-pat-d@
  ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1597,7 +1388,7 @@ SUMMARY:[Greendale] Gladiator Fitness HIIT w/Geoff @ HIIT DECK (Wellness C
  enter)
 DTSTART:20261205T143000Z
 DTEND:20261205T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-saturday-december-5-2026-930am-1015am-gladiator-fitness-hiit
  -wgeoff@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1609,7 +1400,7 @@ SUMMARY:[Greendale] Les Mills BodyPump w/Francesca @ Main Studio (Lower Le
  vel)
 DTSTART:20261205T143000Z
 DTEND:20261205T153000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-saturday-december-5-2026-930am-1030am-les-mills-bodypump-wfr
  ancesca@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1621,7 +1412,7 @@ SUMMARY:[Greendale] Stretch\, Flex\, &amp\; Reset w/Jacob @ SMB Studio (Ma
  in Level)
 DTSTART:20261206T131500Z
 DTEND:20261206T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-sunday-december-6-2026-815am-900am-stretch-flex-amp-reset-wj
  acob@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1629,10 +1420,21 @@ LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
   Worcester\, MA 01605
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[Greendale] Zumba Master Class @ Main Studio (Lower Level)
+DTSTART:20261206T141500Z
+DTEND:20261206T151500Z
+DTSTAMP:20261204T174245Z
+UID:greendale-sunday-december-6-2026-915am-1015am-zumba-master-class@ymcao
+ fcm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Greendale] Pilates with Pat D. @ SMB Studio (Main Level)
 DTSTART:20261206T143000Z
 DTEND:20261206T153000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-sunday-december-6-2026-930am-1030am-pilates-with-pat-d@ymcao
  fcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1644,7 +1446,7 @@ SUMMARY:[Greendale] Les Mills Body Pump w/Theresa @ Main Studio (Lower Lev
  el)
 DTSTART:20261207T103000Z
 DTEND:20261207T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-530am-630am-les-mills-body-pump-wther
  esa@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1655,7 +1457,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Spin Revolution w/ Jill W @ Spin Studio (Lower Level)
 DTSTART:20261207T131500Z
 DTEND:20261207T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-815am-900am-spin-revolution-w-jill-w@
  ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1666,7 +1468,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Morning Movement and Flow @ SMB Studio (Main Level)
 DTSTART:20261207T131500Z
 DTEND:20261207T141500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-815am-915am-morning-movement-and-flow
  @ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1678,7 +1480,7 @@ SUMMARY:[Greendale] Deep Water Burdenko - 6 Lanes @ Woodbury Pool (3ft-10f
  t)
 DTSTART:20261207T140000Z
 DTEND:20261207T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-900am-945am-deep-water-burdenko---6-l
  anes@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1690,7 +1492,7 @@ SUMMARY:[Greendale] Les Mills Body Pump w/ Tori @ Main Studio (Lower Level
  )
 DTSTART:20261207T141500Z
 DTEND:20261207T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-915am-1000am-les-mills-body-pump-w-to
  ri@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1701,7 +1503,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Body Burn HIIT w/ Tarsha @ HIIT DECK (Wellness Center)
 DTSTART:20261207T143000Z
 DTEND:20261207T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-930am-1015am-body-burn-hiit-w-tarsha@
  ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1712,7 +1514,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Aqua Flow @ Alden Pool (4ft)
 DTSTART:20261207T144500Z
 DTEND:20261207T153000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-945am-1030am-aqua-flow@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
 LOCATION:Alden Pool (4ft)\, Greendale Family Branch\, 75 Shore Dr\, Worces
@@ -1722,7 +1524,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Now and Zen w/ Tarsha @ SMB Studio (Main Level)
 DTSTART:20261207T153000Z
 DTEND:20261207T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-1030am-1115am-now-and-zen-w-tarsha@ym
  caofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1733,7 +1535,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Cycling with Paul @ Spin Studio (Lower Level)
 DTSTART:20261207T221500Z
 DTEND:20261207T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-515pm-600pm-cycling-with-paul@ymcaofc
  m-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1745,7 +1547,7 @@ SUMMARY:[Greendale] Les Mills Body Pump w/Victoria @ Main Studio (Lower Le
  vel)
 DTSTART:20261207T231500Z
 DTEND:20261208T001500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-615pm-715pm-les-mills-body-pump-wvict
  oria@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1756,7 +1558,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Hatha Flow w/Paula @ SMB Studio (Main Level)
 DTSTART:20261207T231500Z
 DTEND:20261208T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-615pm-700pm-hatha-flow-wpaula@ymcaofc
  m-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1768,7 +1570,7 @@ SUMMARY:[Greendale] Cycling /Rotating Instructors @ Spin Studio (Lower Lev
  el)
 DTSTART:20261208T103000Z
 DTEND:20261208T111500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-530am-615am-cycling-rotating-instruc
  tors@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1779,7 +1581,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] RowFit w/ Jill W @ HIIT DECK (Wellness Center)
 DTSTART:20261208T131500Z
 DTEND:20261208T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-815am-900am-rowfit-w-jill-w@ymcaofcm
  -7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1790,7 +1592,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Dance and Tone w/ Sue @ Main Studio (Lower Level)
 DTSTART:20261208T133000Z
 DTEND:20261208T143000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-830am-930am-dance-and-tone-w-sue@ymc
  aofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1802,7 +1604,7 @@ SUMMARY:[Greendale] Mobility with Jill Andros @ HIIT DECK (Wellness Center
  )
 DTSTART:20261208T141500Z
 DTEND:20261208T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-915am-1000am-mobility-with-jill-andr
  os@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1813,7 +1615,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Triple Fusion with Betsy @ Main Studio (Lower Level)
 DTSTART:20261208T143000Z
 DTEND:20261208T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-930am-1015am-triple-fusion-with-bets
  y@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1824,7 +1626,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Pilates with Alisha @ SMB Studio (Main Level)
 DTSTART:20261208T143000Z
 DTEND:20261208T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-930am-1015am-pilates-with-alisha@ymc
  aofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1836,7 +1638,7 @@ SUMMARY:[Greendale] Strict Strength w/Jill Andros @ HIIT DECK (Wellness Ce
  nter)
 DTSTART:20261208T151500Z
 DTEND:20261208T160000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-1015am-1100am-strict-strength-wjill-
  andros@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1847,7 +1649,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Pilates with Lisa @ SMB Studio (Main Level)
 DTSTART:20261208T153000Z
 DTEND:20261208T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-1030am-1130am-pilates-with-lisa@ymca
  ofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1858,7 +1660,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Silver Sneakers Circuit @ Main Studio (Lower Level)
 DTSTART:20261208T153000Z
 DTEND:20261208T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-1030am-1115am-silver-sneakers-circui
  t@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1869,7 +1671,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] FIrst Step Fitness w/Geoff @ Wellness Center
 DTSTART:20261208T211500Z
 DTEND:20261208T220000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-415pm-500pm-first-step-fitness-wgeof
  f@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1881,7 +1683,7 @@ SUMMARY:[Greendale] Deep Water Moves W/Bernadette @ Woodbury Pool (3ft-10f
  t)
 DTSTART:20261208T221000Z
 DTEND:20261208T225500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-510pm-555pm-deep-water-moves-wbernad
  ette@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1892,7 +1694,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Cardio Combat w/ Pat @ Main Studio (Lower Level)
 DTSTART:20261208T221500Z
 DTEND:20261208T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-515pm-600pm-cardio-combat-w-pat@ymca
  ofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1903,7 +1705,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Sculpt with Pat D @ Main Studio (Lower Level)
 DTSTART:20261208T231500Z
 DTEND:20261209T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-615pm-700pm-sculpt-with-pat-d@ymcaof
  cm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1915,7 +1717,7 @@ SUMMARY:[Greendale] Stretch\, Flex\, &amp\; Reset w/Jacob @ SMB Studio (Ma
  in Level)
 DTSTART:20261209T001500Z
 DTEND:20261209T010000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-715pm-800pm-stretch-flex-amp-reset-w
  jacob@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1927,7 +1729,7 @@ SUMMARY:[Greendale] Gladiator Fitness HIIT w/Geoff @ HIIT DECK (Wellness C
  enter)
 DTSTART:20261209T103000Z
 DTEND:20261209T111500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-530am-615am-gladiator-fitness-hiit
  -wgeoff@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1938,7 +1740,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Wake Up Yoga w/ Walter @ SMB Studio (Main Level)
 DTSTART:20261209T103000Z
 DTEND:20261209T111500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-530am-615am-wake-up-yoga-w-walter@
  ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1950,7 +1752,7 @@ SUMMARY:[Greendale] Les Mills Body Pump w/ Tori @ Main Studio (Lower Level
  )
 DTSTART:20261209T131500Z
 DTEND:20261209T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-815am-900am-les-mills-body-pump-w-
  tori@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1961,7 +1763,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Aqua Fit @ Alden Pool (4ft)
 DTSTART:20261209T140000Z
 DTEND:20261209T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-900am-945am-aqua-fit@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
 LOCATION:Alden Pool (4ft)\, Greendale Family Branch\, 75 Shore Dr\, Worces
@@ -1971,7 +1773,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Advanced Burdenko @ Woodbury Pool (3ft-10ft)
 DTSTART:20261209T140000Z
 DTEND:20261209T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-900am-945am-advanced-burdenko@ymca
  ofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1982,7 +1784,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Step by Step with Linda K @ Main Studio (Lower Level)
 DTSTART:20261209T141500Z
 DTEND:20261209T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-915am-1000am-step-by-step-with-lin
  da-k@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -1993,7 +1795,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Cycle Fusion w/Tarsha @ Spin Studio (Lower Level)
 DTSTART:20261209T143000Z
 DTEND:20261209T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-930am-1015am-cycle-fusion-wtarsha@
  ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2004,7 +1806,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Water Walking @ Alden Pool (4ft)
 DTSTART:20261209T144500Z
 DTEND:20261209T153000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-945am-1030am-water-walking@ymcaofc
  m-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2015,7 +1817,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Mindful Flow w/ Ellery @ SMB Studio (Main Level)
 DTSTART:20261209T153000Z
 DTEND:20261209T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-1030am-1130am-mindful-flow-w-eller
  y@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2027,7 +1829,7 @@ SUMMARY:[Greendale] Sit &amp\; Stand Chair Yoga/Betsy @ SMB Studio (Main L
  evel)
 DTSTART:20261209T164500Z
 DTEND:20261209T174500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-1145am-1245pm-sit-amp-stand-chair-
  yogabetsy@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2038,7 +1840,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Cycling w/ Betsy @ Spin Studio (Lower Level)
 DTSTART:20261209T221500Z
 DTEND:20261209T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-515pm-600pm-cycling-w-betsy@ymcaof
  cm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2050,7 +1852,7 @@ SUMMARY:[Greendale] Les Mills Body Pump w/ Yesi @ Main Studio (Lower Level
  )
 DTSTART:20261209T233000Z
 DTEND:20261210T001500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-630pm-715pm-les-mills-body-pump-w-
  yesi@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2061,7 +1863,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Cycling with John B @ Spin Studio (Lower Level)
 DTSTART:20261210T103000Z
 DTEND:20261210T111500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-530am-615am-cycling-with-john-b@ym
  caofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2072,7 +1874,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] RowFit w/ Jill W @ HIIT DECK (Wellness Center)
 DTSTART:20261210T131500Z
 DTEND:20261210T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-815am-900am-rowfit-w-jill-w@ymcaof
  cm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2083,7 +1885,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Dance and Tone w/ Sue @ Main Studio (Lower Level)
 DTSTART:20261210T133000Z
 DTEND:20261210T143000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-830am-930am-dance-and-tone-w-sue@y
  mcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2094,7 +1896,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Cuts and Curves w/ Linda @ SMB Studio (Main Level)
 DTSTART:20261210T141500Z
 DTEND:20261210T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-915am-1000am-cuts-and-curves-w-lin
  da@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2105,7 +1907,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Triple Fusion with Betsy @ Main Studio (Lower Level)
 DTSTART:20261210T143000Z
 DTEND:20261210T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-930am-1015am-triple-fusion-with-be
  tsy@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2117,7 +1919,7 @@ SUMMARY:[Greendale] Strict Strength w/Jill Andros @ HIIT DECK (Wellness Ce
  nter)
 DTSTART:20261210T151500Z
 DTEND:20261210T160000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-1015am-1100am-strict-strength-wjil
  l-andros@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2128,7 +1930,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Yoga Meditation w/ Ellery @ SMB Studio (Main Level)
 DTSTART:20261210T153000Z
 DTEND:20261210T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-1030am-1130am-yoga-meditation-w-el
  lery@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2139,7 +1941,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Silver Sneakers Circuit @ Main Studio (Lower Level)
 DTSTART:20261210T153000Z
 DTEND:20261210T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-1030am-1115am-silver-sneakers-circ
  uit@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2150,7 +1952,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] FIrst Step Fitness w/Geoff @ Wellness Center
 DTSTART:20261210T211500Z
 DTEND:20261210T220000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-415pm-500pm-first-step-fitness-wge
  off@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2162,7 +1964,7 @@ SUMMARY:[Greendale] Deep Water Moves W/Bernadette @ Woodbury Pool (3ft-10f
  t)
 DTSTART:20261210T221000Z
 DTEND:20261210T225500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-510pm-555pm-deep-water-moves-wbern
  adette@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2173,7 +1975,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Cardio Combat w/ Pat @ Main Studio (Lower Level)
 DTSTART:20261210T221500Z
 DTEND:20261210T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-515pm-600pm-cardio-combat-w-pat@ym
  caofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2184,7 +1986,7 @@ BEGIN:VEVENT
 SUMMARY:[Greendale] Zumba @ Main Studio (Lower Level)
 DTSTART:20261210T231500Z
 DTEND:20261211T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-615pm-700pm-zumba@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
 LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
@@ -2195,7 +1997,7 @@ SUMMARY:[Greendale] Pilates &amp\; Strength w/Francesca @ SMB Studio (Main
   Level)
 DTSTART:20261210T231500Z
 DTEND:20261211T001500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-615pm-715pm-pilates-amp-strength-w
  francesca@ymcaofcm-7023
 DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
@@ -2203,95 +2005,133 @@ LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
   Worcester\, MA 01605
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Leominster] Sunrise Strength @ Group Exercise Room
-DTSTART:20261203T101500Z
-DTEND:20261203T110000Z
-DTSTAMP:20261203T105835Z
-UID:leominster-thursday-december-3-2026-515am-600am-sunrise-strength@ymcao
- fcm-7024
-DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
-LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
- \, Leominster\, MA 01453
+SUMMARY:[Greendale] Les Mills Body Pump/Core @ Main Studio (Lower Level)
+DTSTART:20261211T103000Z
+DTEND:20261211T113000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-530am-630am-les-mills-body-pumpcore@
+ ymcaofcm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Leominster] Yoga for All @ Group Exercise Room
-DTSTART:20261203T130000Z
-DTEND:20261203T140000Z
-DTSTAMP:20261203T105835Z
-UID:leominster-thursday-december-3-2026-800am-900am-yoga-for-all@ymcaofcm-
- 7024
-DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
-LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
- \, Leominster\, MA 01453
+SUMMARY:[Greendale] Spin Revolution w/ Jill W @ Spin Studio (Lower Level)
+DTSTART:20261211T131500Z
+DTEND:20261211T140000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-815am-900am-spin-revolution-w-jill-w
+ @ymcaofcm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:Spin Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Leominster] SilverSneakers @ Group Exercise Room
-DTSTART:20261203T141500Z
-DTEND:20261203T151500Z
-DTSTAMP:20261203T105835Z
-UID:leominster-thursday-december-3-2026-915am-1015am-silversneakers@ymcaof
- cm-7024
-DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
-LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
- \, Leominster\, MA 01453
+SUMMARY:[Greendale] Pilates with Lisa @ SMB Studio (Main Level)
+DTSTART:20261211T131500Z
+DTEND:20261211T140000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-815am-900am-pilates-with-lisa@ymcaof
+ cm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
+  Worcester\, MA 01605
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Leominster] Active Adults @ Group Exercise Room
-DTSTART:20261203T153000Z
-DTEND:20261203T161500Z
-DTSTAMP:20261203T105835Z
-UID:leominster-thursday-december-3-2026-1030am-1115am-active-adults@ymcaof
- cm-7024
-DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
-LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
- \, Leominster\, MA 01453
+SUMMARY:[Greendale] Deep Water Burdenko - 6 Lanes @ Woodbury Pool (3ft-10f
+ t)
+DTSTART:20261211T140000Z
+DTEND:20261211T144500Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-900am-945am-deep-water-burdenko---6-
+ lanes@ymcaofcm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:Woodbury Pool (3ft-10ft)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Leominster] Scenic Cycling @ Group Exercise Room
-DTSTART:20261203T164500Z
-DTEND:20261203T173000Z
-DTSTAMP:20261203T105835Z
-UID:leominster-thursday-december-3-2026-1145am-1230pm-scenic-cycling@ymcao
- fcm-7024
-DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
-LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
- \, Leominster\, MA 01453
+SUMMARY:[Greendale] Zumba @ Main Studio (Lower Level)
+DTSTART:20261211T141500Z
+DTEND:20261211T150000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-915am-1000am-zumba@ymcaofcm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Leominster] Zumba @ Group Exercise Room
-DTSTART:20261203T213000Z
-DTEND:20261203T223000Z
-DTSTAMP:20261203T105835Z
-UID:leominster-thursday-december-3-2026-430pm-530pm-zumba@ymcaofcm-7024
-DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
-LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
- \, Leominster\, MA 01453
+SUMMARY:[Greendale] Back2Hips with Geoff @ SMB Studio (Main Level)
+DTSTART:20261211T141500Z
+DTEND:20261211T150000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-915am-1000am-back2hips-with-geoff@ym
+ caofcm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
+  Worcester\, MA 01605
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Leominster] Spin @ Group Exercise Room
-DTSTART:20261203T231500Z
-DTEND:20261204T000000Z
-DTSTAMP:20261203T105835Z
-UID:leominster-thursday-december-3-2026-615pm-700pm-spin@ymcaofcm-7024
-DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
-LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
- \, Leominster\, MA 01453
+SUMMARY:[Greendale] Body Burn HIIT w/ Tarsha @ HIIT DECK (Wellness Center)
+DTSTART:20261211T143000Z
+DTEND:20261211T151500Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-930am-1015am-body-burn-hiit-w-tarsha
+ @ymcaofcm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:HIIT DECK (Wellness Center)\, Greendale Family Branch\, 75 Shore 
+ Dr\, Worcester\, MA 01605
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Leominster] HIIT @ HIIT Deck
-DTSTART:20261204T000000Z
-DTEND:20261204T004500Z
-DTSTAMP:20261203T105835Z
-UID:leominster-thursday-december-3-2026-700pm-745pm-hiit@ymcaofcm-7024
-DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
-LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
- er\, MA 01453
+SUMMARY:[Greendale] Rise &amp\; Align Yoga with Walter @ SMB Studio (Main 
+ Level)
+DTSTART:20261211T153000Z
+DTEND:20261211T161500Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-1030am-1115am-rise-amp-align-yoga-wi
+ th-walter@ymcaofcm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
+  Worcester\, MA 01605
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Greendale] Paula&#039\;s Deep Water Class @ Woodbury Pool (3ft-10
+ ft)
+DTSTART:20261211T221500Z
+DTEND:20261211T230000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-515pm-600pm-paula039s-deep-water-cla
+ ss@ymcaofcm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:Woodbury Pool (3ft-10ft)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Greendale] Rhythm Ride w/ Francesca @ Spin Studio (Lower Level)
+DTSTART:20261211T223000Z
+DTEND:20261211T231500Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-530pm-615pm-rhythm-ride-w-francesca@
+ ymcaofcm-7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:Spin Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Greendale] Yin Yoga w/Paula @ SMB Studio (Main Level)
+DTSTART:20261211T231500Z
+DTEND:20261212T000000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-615pm-700pm-yin-yoga-wpaula@ymcaofcm
+ -7023
+DESCRIPTION:Group Exercise\n\nBranch: Greendale Family Branch
+LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
+  Worcester\, MA 01605
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Leominster] Early Bird Cycling @ Group Exercise Room
 DTSTART:20261204T101500Z
 DTEND:20261204T110000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-friday-december-4-2026-515am-600am-early-bird-cycling@ymcao
  fcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2302,7 +2142,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261204T120000Z
 DTEND:20261204T124500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-friday-december-4-2026-700am-745am-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2312,7 +2152,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Yoga for All @ Group Exercise Room
 DTSTART:20261204T130000Z
 DTEND:20261204T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-friday-december-4-2026-800am-900am-yoga-for-all@ymcaofcm-70
  24
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2323,7 +2163,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261204T131500Z
 DTEND:20261204T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-friday-december-4-2026-815am-900am-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2333,7 +2173,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Active Chair Yoga @ Group Exercise Room
 DTSTART:20261204T141500Z
 DTEND:20261204T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-friday-december-4-2026-915am-1015am-active-chair-yoga@ymcao
  fcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2344,7 +2184,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Active Adults @ Group Exercise Room
 DTSTART:20261204T153000Z
 DTEND:20261204T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-friday-december-4-2026-1030am-1115am-active-adults@ymcaofcm
  -7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2355,7 +2195,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261204T153000Z
 DTEND:20261204T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-friday-december-4-2026-1030am-1115am-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2365,7 +2205,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Gentle Yoga @ Group Exercise Room
 DTSTART:20261204T163000Z
 DTEND:20261204T173000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-friday-december-4-2026-1130am-1230pm-gentle-yoga@ymcaofcm-7
  024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2376,7 +2216,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Spin Fusion @ Group Exercise Room
 DTSTART:20261205T130000Z
 DTEND:20261205T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-saturday-december-5-2026-800am-900am-spin-fusion@ymcaofcm-7
  024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2387,7 +2227,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] CANCELED: Yoga @ Group Exercise Room
 DTSTART:20261205T141500Z
 DTEND:20261205T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-saturday-december-5-2026-915am-1015am-canceled-yoga@ymcaofc
  m-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2398,7 +2238,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261205T153000Z
 DTEND:20261205T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-saturday-december-5-2026-1030am-1115am-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2408,7 +2248,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Spin @ Group Exercise Room
 DTSTART:20261206T131500Z
 DTEND:20261206T141500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-sunday-december-6-2026-815am-915am-spin@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
@@ -2418,7 +2258,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Early Bird Cycling @ Group Exercise Room
 DTSTART:20261207T101500Z
 DTEND:20261207T110000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-monday-december-7-2026-515am-600am-early-bird-cycling@ymcao
  fcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2429,7 +2269,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261207T120000Z
 DTEND:20261207T124500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-monday-december-7-2026-700am-745am-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2439,7 +2279,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261207T131500Z
 DTEND:20261207T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-monday-december-7-2026-815am-900am-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2449,7 +2289,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Zumba Gold @ Group Exercise Room
 DTSTART:20261207T141500Z
 DTEND:20261207T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-monday-december-7-2026-915am-1015am-zumba-gold@ymcaofcm-702
  4
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2460,7 +2300,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261207T153000Z
 DTEND:20261207T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-monday-december-7-2026-1030am-1115am-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2470,7 +2310,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] LIVESTRONG @ Group Exercise Room
 DTSTART:20261207T220000Z
 DTEND:20261207T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-monday-december-7-2026-500pm-600pm-livestrong@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
@@ -2480,7 +2320,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ Group Exercise Room
 DTSTART:20261207T223000Z
 DTEND:20261207T231500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-monday-december-7-2026-530pm-615pm-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
@@ -2490,7 +2330,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Sunrise Strength @ Group Exercise Room
 DTSTART:20261208T101500Z
 DTEND:20261208T110000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-tuesday-december-8-2026-515am-600am-sunrise-strength@ymcaof
  cm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2501,7 +2341,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Yoga for All @ Group Exercise Room
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-tuesday-december-8-2026-800am-900am-yoga-for-all@ymcaofcm-7
  024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2512,7 +2352,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] SilverSneakers @ Group Exercise Room
 DTSTART:20261208T141500Z
 DTEND:20261208T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-tuesday-december-8-2026-915am-1015am-silversneakers@ymcaofc
  m-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2523,7 +2363,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] SilverSneakers @ Group Exercise Room
 DTSTART:20261208T153000Z
 DTEND:20261208T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-tuesday-december-8-2026-1030am-1130am-silversneakers@ymcaof
  cm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2534,7 +2374,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Scenic Cycling @ Group Exercise Room
 DTSTART:20261208T174500Z
 DTEND:20261208T183000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-tuesday-december-8-2026-1245pm-130pm-scenic-cycling@ymcaofc
  m-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2545,7 +2385,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Zumba @ Group Exercise Room
 DTSTART:20261208T213000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-tuesday-december-8-2026-430pm-530pm-zumba@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
@@ -2555,7 +2395,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261209T000000Z
 DTEND:20261209T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-tuesday-december-8-2026-700pm-745pm-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2565,7 +2405,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Early Bird Cycling @ Group Exercise Room
 DTSTART:20261209T101500Z
 DTEND:20261209T110000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-wednesday-december-9-2026-515am-600am-early-bird-cycling@ym
  caofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2576,7 +2416,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261209T120000Z
 DTEND:20261209T124500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-wednesday-december-9-2026-700am-745am-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2586,7 +2426,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261209T131500Z
 DTEND:20261209T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-wednesday-december-9-2026-815am-900am-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2596,7 +2436,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Zumba Gold @ Group Exercise Room
 DTSTART:20261209T141500Z
 DTEND:20261209T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-wednesday-december-9-2026-915am-1015am-zumba-gold@ymcaofcm-
  7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2607,7 +2447,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Zumba Gold Chair @ Group Exercise Room
 DTSTART:20261209T153000Z
 DTEND:20261209T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-wednesday-december-9-2026-1030am-1115am-zumba-gold-chair@ym
  caofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2618,7 +2458,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261209T153000Z
 DTEND:20261209T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-wednesday-december-9-2026-1030am-1115am-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
@@ -2628,7 +2468,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Sunrise Strength @ Group Exercise Room
 DTSTART:20261210T101500Z
 DTEND:20261210T110000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-thursday-december-10-2026-515am-600am-sunrise-strength@ymca
  ofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2639,7 +2479,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] CANCELED: Yoga for All @ Group Exercise Room
 DTSTART:20261210T130000Z
 DTEND:20261210T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-thursday-december-10-2026-800am-900am-canceled-yoga-for-all
  @ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2650,7 +2490,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] SilverSneakers @ Group Exercise Room
 DTSTART:20261210T141500Z
 DTEND:20261210T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-thursday-december-10-2026-915am-1015am-silversneakers@ymcao
  fcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2661,7 +2501,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Active Adults @ Group Exercise Room
 DTSTART:20261210T153000Z
 DTEND:20261210T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-thursday-december-10-2026-1030am-1115am-active-adults@ymcao
  fcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2672,7 +2512,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Scenic Cycling @ Group Exercise Room
 DTSTART:20261210T164500Z
 DTEND:20261210T173000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-thursday-december-10-2026-1145am-1230pm-scenic-cycling@ymca
  ofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
@@ -2683,7 +2523,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Zumba @ Group Exercise Room
 DTSTART:20261210T213000Z
 DTEND:20261210T223000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-thursday-december-10-2026-430pm-530pm-zumba@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
@@ -2693,7 +2533,7 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] Spin @ Group Exercise Room
 DTSTART:20261210T231500Z
 DTEND:20261211T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-thursday-december-10-2026-615pm-700pm-spin@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
@@ -2703,72 +2543,102 @@ BEGIN:VEVENT
 SUMMARY:[Leominster] HIIT @ HIIT Deck
 DTSTART:20261211T000000Z
 DTEND:20261211T004500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:leominster-thursday-december-10-2026-700pm-745pm-hiit@ymcaofcm-7024
 DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
 LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
  er\, MA 01453
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Montachusett] Zumba Gold @ Upper Studio
-DTSTART:20261203T141500Z
-DTEND:20261203T151500Z
-DTSTAMP:20261203T105835Z
-UID:montachusett-thursday-december-3-2026-915am-1015am-zumba-gold@ymcaofcm
- -7025
-DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
-LOCATION:Upper Studio\, Montachusett Community Branch\, 55 Wallace Ave\, F
- itchburg\, MA 01420
+SUMMARY:[Leominster] Early Bird Cycling @ Group Exercise Room
+DTSTART:20261211T101500Z
+DTEND:20261211T110000Z
+DTSTAMP:20261204T174245Z
+UID:leominster-friday-december-11-2026-515am-600am-early-bird-cycling@ymca
+ ofcm-7024
+DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Montachusett] SilverSneakers Stability @ Gymnasium
-DTSTART:20261203T141500Z
-DTEND:20261203T151500Z
-DTSTAMP:20261203T105835Z
-UID:montachusett-thursday-december-3-2026-915am-1015am-silversneakers-stab
- ility@ymcaofcm-7025
-DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
-LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
- hburg\, MA 01420
+SUMMARY:[Leominster] HIIT @ HIIT Deck
+DTSTART:20261211T120000Z
+DTEND:20261211T124500Z
+DTSTAMP:20261204T174245Z
+UID:leominster-friday-december-11-2026-700am-745am-hiit@ymcaofcm-7024
+DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
+LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
+ er\, MA 01453
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Montachusett] Water Fit @ Pool
-DTSTART:20261203T153000Z
-DTEND:20261203T163000Z
-DTSTAMP:20261203T105835Z
-UID:montachusett-thursday-december-3-2026-1030am-1130am-water-fit@ymcaofcm
- -7025
-DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
-LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
- \, MA 01420
+SUMMARY:[Leominster] Yoga for All @ Group Exercise Room
+DTSTART:20261211T130000Z
+DTEND:20261211T140000Z
+DTSTAMP:20261204T174245Z
+UID:leominster-friday-december-11-2026-800am-900am-yoga-for-all@ymcaofcm-7
+ 024
+DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Montachusett] LIVESTRONG @ Lower Studio
-DTSTART:20261203T153000Z
-DTEND:20261203T163000Z
-DTSTAMP:20261203T105835Z
-UID:montachusett-thursday-december-3-2026-1030am-1130am-livestrong@ymcaofc
- m-7025
-DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
-LOCATION:Lower Studio\, Montachusett Community Branch\, 55 Wallace Ave\, F
- itchburg\, MA 01420
+SUMMARY:[Leominster] HIIT @ HIIT Deck
+DTSTART:20261211T131500Z
+DTEND:20261211T140000Z
+DTSTAMP:20261204T174245Z
+UID:leominster-friday-december-11-2026-815am-900am-hiit@ymcaofcm-7024
+DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
+LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
+ er\, MA 01453
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Montachusett] Water Fit @ Pool
-DTSTART:20261203T154500Z
-DTEND:20261203T163000Z
-DTSTAMP:20261203T105835Z
-UID:montachusett-thursday-december-3-2026-1045am-1130am-water-fit@ymcaofcm
- -7025
-DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
-LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
- \, MA 01420
+SUMMARY:[Leominster] Active Chair Yoga @ Group Exercise Room
+DTSTART:20261211T141500Z
+DTEND:20261211T151500Z
+DTSTAMP:20261204T174245Z
+UID:leominster-friday-december-11-2026-915am-1015am-active-chair-yoga@ymca
+ ofcm-7024
+DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Leominster] Active Adults @ Group Exercise Room
+DTSTART:20261211T153000Z
+DTEND:20261211T161500Z
+DTSTAMP:20261204T174245Z
+UID:leominster-friday-december-11-2026-1030am-1115am-active-adults@ymcaofc
+ m-7024
+DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Leominster] HIIT @ HIIT Deck
+DTSTART:20261211T153000Z
+DTEND:20261211T161500Z
+DTSTAMP:20261204T174245Z
+UID:leominster-friday-december-11-2026-1030am-1115am-hiit@ymcaofcm-7024
+DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
+LOCATION:HIIT Deck\, Leominster Community Branch\, 108 Adams St\, Leominst
+ er\, MA 01453
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Leominster] Gentle Yoga @ Group Exercise Room
+DTSTART:20261211T163000Z
+DTEND:20261211T173000Z
+DTSTAMP:20261204T174245Z
+UID:leominster-friday-december-11-2026-1130am-1230pm-gentle-yoga@ymcaofcm-
+ 7024
+DESCRIPTION:Group Exercise\n\nBranch: Leominster Community Branch
+LOCATION:Group Exercise Room\, Leominster Community Branch\, 108 Adams St
+ \, Leominster\, MA 01453
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Montachusett] SilverSneakers @ Gymnasium
 DTSTART:20261204T141500Z
 DTEND:20261204T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-friday-december-4-2026-915am-1015am-silversneakers@ymcaof
  cm-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2779,7 +2649,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Yoga @ Community Room
 DTSTART:20261207T130000Z
 DTEND:20261207T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-monday-december-7-2026-800am-900am-yoga@ymcaofcm-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
 LOCATION:Community Room\, Montachusett Community Branch\, 55 Wallace Ave\,
@@ -2789,7 +2659,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Chair Yoga @ Gymnasium
 DTSTART:20261207T141500Z
 DTEND:20261207T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-monday-december-7-2026-915am-1015am-chair-yoga@ymcaofcm-7
  025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2800,7 +2670,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Water Fit @ Pool
 DTSTART:20261207T153000Z
 DTEND:20261207T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-monday-december-7-2026-1030am-1130am-water-fit@ymcaofcm-7
  025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2811,7 +2681,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Total Strength @ Lower Studio
 DTSTART:20261207T230000Z
 DTEND:20261208T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-monday-december-7-2026-600pm-700pm-total-strength@ymcaofc
  m-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2822,7 +2692,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] A.Y.A. @ Gymnasium
 DTSTART:20261208T141500Z
 DTEND:20261208T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-tuesday-december-8-2026-915am-1015am-aya@ymcaofcm-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
 LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
@@ -2832,7 +2702,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Water Fit @ Pool
 DTSTART:20261208T153000Z
 DTEND:20261208T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-tuesday-december-8-2026-1030am-1130am-water-fit@ymcaofcm-
  7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2843,7 +2713,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Sculpt with Pat D @ Upper Studio
 DTSTART:20261208T223000Z
 DTEND:20261208T233000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-tuesday-december-8-2026-530pm-630pm-sculpt-with-pat-d@ymc
  aofcm-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2854,7 +2724,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Yoga @ Community Room
 DTSTART:20261209T130000Z
 DTEND:20261209T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-wednesday-december-9-2026-800am-900am-yoga@ymcaofcm-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
 LOCATION:Community Room\, Montachusett Community Branch\, 55 Wallace Ave\,
@@ -2864,7 +2734,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] SilverSneakers @ Gymnasium
 DTSTART:20261209T141500Z
 DTEND:20261209T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-wednesday-december-9-2026-915am-1015am-silversneakers@ymc
  aofcm-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2875,7 +2745,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Water Fit @ Pool
 DTSTART:20261209T153000Z
 DTEND:20261209T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-wednesday-december-9-2026-1030am-1130am-water-fit@ymcaofc
  m-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2886,7 +2756,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] POUND @ Community Room
 DTSTART:20261209T230000Z
 DTEND:20261209T234500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-wednesday-december-9-2026-600pm-645pm-pound@ymcaofcm-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
 LOCATION:Community Room\, Montachusett Community Branch\, 55 Wallace Ave\,
@@ -2896,7 +2766,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Zumba Gold @ Upper Studio
 DTSTART:20261210T141500Z
 DTEND:20261210T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-thursday-december-10-2026-915am-1015am-zumba-gold@ymcaofc
  m-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2907,7 +2777,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] SilverSneakers Stability @ Gymnasium
 DTSTART:20261210T141500Z
 DTEND:20261210T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-thursday-december-10-2026-915am-1015am-silversneakers-sta
  bility@ymcaofcm-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2918,7 +2788,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Water Fit @ Pool
 DTSTART:20261210T153000Z
 DTEND:20261210T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-thursday-december-10-2026-1030am-1130am-water-fit@ymcaofc
  m-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2929,7 +2799,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] LIVESTRONG @ Lower Studio
 DTSTART:20261210T153000Z
 DTEND:20261210T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-thursday-december-10-2026-1030am-1130am-livestrong@ymcaof
  cm-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2940,7 +2810,7 @@ BEGIN:VEVENT
 SUMMARY:[Montachusett] Water Fit @ Pool
 DTSTART:20261210T154500Z
 DTEND:20261210T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:montachusett-thursday-december-10-2026-1045am-1130am-water-fit@ymcaofc
  m-7025
 DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
@@ -2948,98 +2818,21 @@ LOCATION:Pool\, Montachusett Community Branch\, 55 Wallace Ave\, Fitchburg
  \, MA 01420
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[Tri-Community] Power Pulse @ Studio 2
-DTSTART:20261203T110000Z
-DTEND:20261203T114500Z
-DTSTAMP:20261203T105835Z
-UID:tricommunity-thursday-december-3-2026-600am-645am-power-pulse@ymcaofcm
- -7026
-DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
-LOCATION:Studio 2\, Tri-Community Family Branch\, 43 Everett St\, Southbri
- dge\, MA 01550
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Tri-Community] Cycling @ Lower Level
-DTSTART:20261203T111500Z
-DTEND:20261203T120000Z
-DTSTAMP:20261203T105835Z
-UID:tricommunity-thursday-december-3-2026-615am-700am-cycling@ymcaofcm-702
- 6
-DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
-LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
- bridge\, MA 01550
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Tri-Community] Group Exercise @ Gym
-DTSTART:20261203T130000Z
-DTEND:20261203T163000Z
-DTSTAMP:20261203T105835Z
-UID:tricommunity-thursday-december-3-2026-800am-1130am-group-exercise@ymca
- ofcm-7026
-DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
-LOCATION:Gym\, Tri-Community Family Branch\, 43 Everett St\, Southbridge\,
-  MA 01550
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Tri-Community] Yoga for All @ Lower Level
-DTSTART:20261203T133000Z
-DTEND:20261203T143000Z
-DTSTAMP:20261203T105835Z
-UID:tricommunity-thursday-december-3-2026-830am-930am-yoga-for-all@ymcaofc
- m-7026
-DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
-LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
- bridge\, MA 01550
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Tri-Community] Water Volleyball @ Pool
-DTSTART:20261203T140000Z
-DTEND:20261203T150000Z
-DTSTAMP:20261203T105835Z
-UID:tricommunity-thursday-december-3-2026-900am-1000am-water-volleyball@ym
- caofcm-7026
-DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
-LOCATION:Pool\, Tri-Community Family Branch\, 43 Everett St\, Southbridge
- \, MA 01550
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Tri-Community] Strength Training Circuit @ Fitness Center
-DTSTART:20261203T150000Z
-DTEND:20261203T161500Z
-DTSTAMP:20261203T105835Z
-UID:tricommunity-thursday-december-3-2026-1000am-1115am-strength-training-
- circuit@ymcaofcm-7026
-DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
-LOCATION:Fitness Center\, Tri-Community Family Branch\, 43 Everett St\, So
- uthbridge\, MA 01550
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Tri-Community] Circuits &amp\; More @ Lower Level
-DTSTART:20261203T220000Z
-DTEND:20261203T230000Z
-DTSTAMP:20261203T105835Z
-UID:tricommunity-thursday-december-3-2026-500pm-600pm-circuits-amp-more@ym
- caofcm-7026
-DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
-LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
- bridge\, MA 01550
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Tri-Community] Power Yoga @ Lower Level
-DTSTART:20261203T231500Z
-DTEND:20261204T001500Z
-DTSTAMP:20261203T105835Z
-UID:tricommunity-thursday-december-3-2026-615pm-715pm-power-yoga@ymcaofcm-
- 7026
-DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
-LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
- bridge\, MA 01550
+SUMMARY:[Montachusett] SilverSneakers @ Gymnasium
+DTSTART:20261211T141500Z
+DTEND:20261211T151500Z
+DTSTAMP:20261204T174245Z
+UID:montachusett-friday-december-11-2026-915am-1015am-silversneakers@ymcao
+ fcm-7025
+DESCRIPTION:Group Exercise\n\nBranch: Montachusett Community Branch
+LOCATION:Gymnasium\, Montachusett Community Branch\, 55 Wallace Ave\, Fitc
+ hburg\, MA 01420
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Tri-Community] Water Fitness @ Pool
 DTSTART:20261204T121500Z
 DTEND:20261204T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-friday-december-4-2026-715am-900am-water-fitness@ymcaofcm
  -7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3050,7 +2843,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Group Exercise @ Gym
 DTSTART:20261204T140000Z
 DTEND:20261204T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-friday-december-4-2026-900am-1130am-group-exercise@ymcaof
  cm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3061,7 +2854,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Fitball @ Lower Level
 DTSTART:20261204T140000Z
 DTEND:20261204T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-friday-december-4-2026-900am-945am-fitball@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
 LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
@@ -3071,7 +2864,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Progressive Hatha @ Lower Level
 DTSTART:20261204T150000Z
 DTEND:20261204T160000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-friday-december-4-2026-1000am-1100am-progressive-hatha@ym
  caofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3082,7 +2875,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Mindfulness Meditation @ Studio 2
 DTSTART:20261204T161500Z
 DTEND:20261204T170000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-friday-december-4-2026-1115am-1200pm-mindfulness-meditati
  on@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3093,7 +2886,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Cycle Fusion @ Lower Level
 DTSTART:20261205T130000Z
 DTEND:20261205T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-saturday-december-5-2026-800am-900am-cycle-fusion@ymcaofc
  m-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3104,7 +2897,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Yoga for All @ Lower Level
 DTSTART:20261205T141500Z
 DTEND:20261205T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-saturday-december-5-2026-915am-1015am-yoga-for-all@ymcaof
  cm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3115,7 +2908,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Water Fitness @ Pool
 DTSTART:20261207T131500Z
 DTEND:20261207T134500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-monday-december-7-2026-815am-845am-water-fitness@ymcaofcm
  -7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3126,7 +2919,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Group Exercise @ Gym
 DTSTART:20261207T140000Z
 DTEND:20261207T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-monday-december-7-2026-900am-1130am-group-exercise@ymcaof
  cm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3137,7 +2930,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Fit After 50 @ Gym
 DTSTART:20261207T140000Z
 DTEND:20261207T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-monday-december-7-2026-900am-945am-fit-after-50@ymcaofcm-
  7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3148,7 +2941,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Progressive Hatha @ Lower Level
 DTSTART:20261207T150000Z
 DTEND:20261207T160000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-monday-december-7-2026-1000am-1100am-progressive-hatha@ym
  caofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3159,7 +2952,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Toy Box @ Lower Level
 DTSTART:20261207T223000Z
 DTEND:20261207T231500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-monday-december-7-2026-530pm-615pm-toy-box@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
 LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
@@ -3169,7 +2962,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Power Pulse @ Studio 2
 DTSTART:20261208T110000Z
 DTEND:20261208T114500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-600am-645am-power-pulse@ymcaofcm-
  7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3180,7 +2973,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Cycling @ Lower Level
 DTSTART:20261208T111500Z
 DTEND:20261208T120000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-615am-700am-cycling@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
 LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
@@ -3190,7 +2983,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Pool Tabata @ Pool
 DTSTART:20261208T121500Z
 DTEND:20261208T130000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-715am-800am-pool-tabata@ymcaofcm-
  7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3201,7 +2994,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Group Exercise @ Gym
 DTSTART:20261208T130000Z
 DTEND:20261208T153000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-800am-1030am-group-exercise@ymcao
  fcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3212,7 +3005,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Yoga for All @ Lower Level
 DTSTART:20261208T133000Z
 DTEND:20261208T143000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-830am-930am-yoga-for-all@ymcaofcm
  -7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3223,7 +3016,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Zumba Fusion @ Gym
 DTSTART:20261208T140000Z
 DTEND:20261208T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-900am-1000am-zumba-fusion@ymcaofc
  m-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3234,7 +3027,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Water Volleyball @ Pool
 DTSTART:20261208T140000Z
 DTEND:20261208T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-900am-1000am-water-volleyball@ymc
  aofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3245,7 +3038,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Strength Training Circuit @ Fitness Center
 DTSTART:20261208T150000Z
 DTEND:20261208T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-1000am-1115am-strength-training-c
  ircuit@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3256,7 +3049,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Cycling @ Lower Level
 DTSTART:20261208T214500Z
 DTEND:20261208T223000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-445pm-530pm-cycling@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
 LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
@@ -3266,7 +3059,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Fitball @ Lower Level
 DTSTART:20261208T224500Z
 DTEND:20261208T234500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-545pm-645pm-fitball@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
 LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
@@ -3276,7 +3069,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Gentle Yoga @ Studio 2
 DTSTART:20261208T230000Z
 DTEND:20261209T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-tuesday-december-8-2026-600pm-700pm-gentle-yoga@ymcaofcm-
  7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3287,7 +3080,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Cycling @ Lower Level
 DTSTART:20261209T110000Z
 DTEND:20261209T114500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-wednesday-december-9-2026-600am-645am-cycling@ymcaofcm-70
  26
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3298,7 +3091,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Water Fitness @ Pool
 DTSTART:20261209T131500Z
 DTEND:20261209T134500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-wednesday-december-9-2026-815am-845am-water-fitness@ymcao
  fcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3309,7 +3102,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Zumba @ Gym
 DTSTART:20261209T140000Z
 DTEND:20261209T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-wednesday-december-9-2026-900am-945am-zumba@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
 LOCATION:Gym\, Tri-Community Family Branch\, 43 Everett St\, Southbridge\,
@@ -3319,7 +3112,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Group Exercise @ Gym
 DTSTART:20261209T140000Z
 DTEND:20261209T160000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-wednesday-december-9-2026-900am-1100am-group-exercise@ymc
  aofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3330,7 +3123,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] POUND @ Lower Level
 DTSTART:20261209T140000Z
 DTEND:20261209T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-wednesday-december-9-2026-900am-945am-pound@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
 LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
@@ -3340,7 +3133,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Fit After 50 @ Gym
 DTSTART:20261209T150000Z
 DTEND:20261209T154500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-wednesday-december-9-2026-1000am-1045am-fit-after-50@ymca
  ofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3351,7 +3144,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Cycle Fusion @ Lower Level
 DTSTART:20261209T190000Z
 DTEND:20261209T200000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-wednesday-december-9-2026-200pm-300pm-cycle-fusion@ymcaof
  cm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3362,7 +3155,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Yoga @ Lower Level
 DTSTART:20261209T230000Z
 DTEND:20261210T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-wednesday-december-9-2026-600pm-700pm-yoga@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
 LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
@@ -3372,7 +3165,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Power Pulse @ Studio 2
 DTSTART:20261210T110000Z
 DTEND:20261210T114500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-thursday-december-10-2026-600am-645am-power-pulse@ymcaofc
  m-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3383,7 +3176,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Cycling @ Lower Level
 DTSTART:20261210T111500Z
 DTEND:20261210T120000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-thursday-december-10-2026-615am-700am-cycling@ymcaofcm-70
  26
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3394,7 +3187,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Group Exercise @ Gym
 DTSTART:20261210T130000Z
 DTEND:20261210T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-thursday-december-10-2026-800am-1130am-group-exercise@ymc
  aofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3405,7 +3198,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Yoga for All @ Lower Level
 DTSTART:20261210T133000Z
 DTEND:20261210T143000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-thursday-december-10-2026-830am-930am-yoga-for-all@ymcaof
  cm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3416,7 +3209,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Water Volleyball @ Pool
 DTSTART:20261210T140000Z
 DTEND:20261210T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-thursday-december-10-2026-900am-1000am-water-volleyball@y
  mcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3427,7 +3220,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Water Fitness @ Pool
 DTSTART:20261210T140000Z
 DTEND:20261210T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-thursday-december-10-2026-900am-1000am-water-fitness@ymca
  ofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3438,7 +3231,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Strength Training Circuit @ Fitness Center
 DTSTART:20261210T150000Z
 DTEND:20261210T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-thursday-december-10-2026-1000am-1115am-strength-training
  -circuit@ymcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3449,7 +3242,7 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Circuits &amp\; More @ Lower Level
 DTSTART:20261210T220000Z
 DTEND:20261210T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-thursday-december-10-2026-500pm-600pm-circuits-amp-more@y
  mcaofcm-7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
@@ -3460,11 +3253,76 @@ BEGIN:VEVENT
 SUMMARY:[Tri-Community] Power Yoga @ Lower Level
 DTSTART:20261210T231500Z
 DTEND:20261211T001500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:tricommunity-thursday-december-10-2026-615pm-715pm-power-yoga@ymcaofcm
  -7026
 DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
 LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
  bridge\, MA 01550
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Tri-Community] Gentle Yoga @ Lower Level
+DTSTART:20261211T120000Z
+DTEND:20261211T130000Z
+DTSTAMP:20261204T174245Z
+UID:tricommunity-friday-december-11-2026-700am-800am-gentle-yoga@ymcaofcm-
+ 7026
+DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
+LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
+ bridge\, MA 01550
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Tri-Community] Water Fitness @ Pool
+DTSTART:20261211T121500Z
+DTEND:20261211T140000Z
+DTSTAMP:20261204T174245Z
+UID:tricommunity-friday-december-11-2026-715am-900am-water-fitness@ymcaofc
+ m-7026
+DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
+LOCATION:Pool\, Tri-Community Family Branch\, 43 Everett St\, Southbridge
+ \, MA 01550
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Tri-Community] Group Exercise @ Gym
+DTSTART:20261211T140000Z
+DTEND:20261211T163000Z
+DTSTAMP:20261204T174245Z
+UID:tricommunity-friday-december-11-2026-900am-1130am-group-exercise@ymcao
+ fcm-7026
+DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
+LOCATION:Gym\, Tri-Community Family Branch\, 43 Everett St\, Southbridge\,
+  MA 01550
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Tri-Community] Fitball @ Lower Level
+DTSTART:20261211T140000Z
+DTEND:20261211T144500Z
+DTSTAMP:20261204T174245Z
+UID:tricommunity-friday-december-11-2026-900am-945am-fitball@ymcaofcm-7026
+DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
+LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
+ bridge\, MA 01550
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Tri-Community] Progressive Hatha @ Lower Level
+DTSTART:20261211T150000Z
+DTEND:20261211T160000Z
+DTSTAMP:20261204T174245Z
+UID:tricommunity-friday-december-11-2026-1000am-1100am-progressive-hatha@y
+ mcaofcm-7026
+DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
+LOCATION:Lower Level\, Tri-Community Family Branch\, 43 Everett St\, South
+ bridge\, MA 01550
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Tri-Community] Mindfulness Meditation @ Studio 2
+DTSTART:20261211T161500Z
+DTEND:20261211T170000Z
+DTSTAMP:20261204T174245Z
+UID:tricommunity-friday-december-11-2026-1115am-1200pm-mindfulness-meditat
+ ion@ymcaofcm-7026
+DESCRIPTION:Group Exercise\n\nBranch: Tri-Community Family Branch
+LOCATION:Studio 2\, Tri-Community Family Branch\, 43 Everett St\, Southbri
+ dge\, MA 01550
 END:VEVENT
 END:VCALENDAR

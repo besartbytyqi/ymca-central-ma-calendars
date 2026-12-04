@@ -1,14 +1,6 @@
-# Tri-Community Family Branch - 43 Everett St, Southbridge, MA 01550 - 2026-12-03 to 2026-12-09
-# 48 events
+# Tri-Community Family Branch - 43 Everett St, Southbridge, MA 01550 - 2026-12-04 to 2026-12-10
+# 46 events
 
-Thu 12/03 06:00AM - 06:45AM | Power Pulse @ Studio 2 [Group Exercise]
-Thu 12/03 06:15AM - 07:00AM | Cycling @ Lower Level [Group Exercise]
-Thu 12/03 08:00AM - 11:30AM | Group Exercise @ Gym [Group Exercise]
-Thu 12/03 08:30AM - 09:30AM | Yoga for All @ Lower Level [Group Exercise]
-Thu 12/03 09:00AM - 10:00AM | Water Volleyball @ Pool [Group Exercise]
-Thu 12/03 10:00AM - 11:15AM | Strength Training Circuit @ Fitness Center [Group Exercise]
-Thu 12/03 05:00PM - 06:00PM | Circuits &amp; More @ Lower Level [Group Exercise]
-Thu 12/03 06:15PM - 07:15PM | Power Yoga @ Lower Level [Group Exercise]
 Fri 12/04 07:15AM - 09:00AM | Water Fitness @ Pool [Group Exercise]
 Fri 12/04 09:00AM - 11:30AM | Group Exercise @ Gym [Group Exercise]
 Fri 12/04 09:00AM - 09:45AM | Fitball @ Lower Level [Group Exercise]
@@ -49,3 +41,9 @@ Thu 12/10 09:00AM - 10:00AM | Water Fitness @ Pool [Group Exercise]
 Thu 12/10 10:00AM - 11:15AM | Strength Training Circuit @ Fitness Center [Group Exercise]
 Thu 12/10 05:00PM - 06:00PM | Circuits &amp; More @ Lower Level [Group Exercise]
 Thu 12/10 06:15PM - 07:15PM | Power Yoga @ Lower Level [Group Exercise]
+Fri 12/11 07:00AM - 08:00AM | Gentle Yoga @ Lower Level [Group Exercise]
+Fri 12/11 07:15AM - 09:00AM | Water Fitness @ Pool [Group Exercise]
+Fri 12/11 09:00AM - 11:30AM | Group Exercise @ Gym [Group Exercise]
+Fri 12/11 09:00AM - 09:45AM | Fitball @ Lower Level [Group Exercise]
+Fri 12/11 10:00AM - 11:00AM | Progressive Hatha @ Lower Level [Group Exercise]
+Fri 12/11 11:15AM - 12:00PM | Mindfulness Meditation @ Studio 2 [Group Exercise]

@@ -8,191 +8,10 @@ DESCRIPTION:Schedule for Greendale Family Branch - 75 Shore Dr\, Worcester
 X-WR-CALNAME:YMCA - Greendale Family Branch
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:Cycling with John B @ Spin Studio (Lower Level)
-DTSTART:20261203T103000Z
-DTEND:20261203T111500Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-530am-615am-cycling-with-john-b@ymc
- aofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Spin Studio (Lower Level)\nB
- ranch: Greendale Family Branch
-LOCATION:Spin Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:RowFit w/ Jill W @ HIIT DECK (Wellness Center)
-DTSTART:20261203T131500Z
-DTEND:20261203T140000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-815am-900am-rowfit-w-jill-w@ymcaofc
- m-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: HIIT DECK (Wellness Center)
- \nBranch: Greendale Family Branch
-LOCATION:HIIT DECK (Wellness Center)\, Greendale Family Branch\, 75 Shore 
- Dr\, Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dance and Tone w/ Sue @ Main Studio (Lower Level)
-DTSTART:20261203T133000Z
-DTEND:20261203T143000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-830am-930am-dance-and-tone-w-sue@ym
- caofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Main Studio (Lower Level)\nB
- ranch: Greendale Family Branch
-LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cuts and Curves w/ Linda @ SMB Studio (Main Level)
-DTSTART:20261203T141500Z
-DTEND:20261203T150000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-915am-1000am-cuts-and-curves-w-lind
- a@ymcaofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: SMB Studio (Main Level)\nBra
- nch: Greendale Family Branch
-LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
-  Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Triple Fusion with Betsy @ Main Studio (Lower Level)
-DTSTART:20261203T143000Z
-DTEND:20261203T151500Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-930am-1015am-triple-fusion-with-bet
- sy@ymcaofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Main Studio (Lower Level)\nB
- ranch: Greendale Family Branch
-LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Strict Strength w/Jill Andros @ HIIT DECK (Wellness Center)
-DTSTART:20261203T151500Z
-DTEND:20261203T160000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-1015am-1100am-strict-strength-wjill
- -andros@ymcaofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: HIIT DECK (Wellness Center)
- \nBranch: Greendale Family Branch
-LOCATION:HIIT DECK (Wellness Center)\, Greendale Family Branch\, 75 Shore 
- Dr\, Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yoga Meditation w/ Ellery @ SMB Studio (Main Level)
-DTSTART:20261203T153000Z
-DTEND:20261203T163000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-1030am-1130am-yoga-meditation-w-ell
- ery@ymcaofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: SMB Studio (Main Level)\nBra
- nch: Greendale Family Branch
-LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
-  Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Silver Sneakers Circuit @ Main Studio (Lower Level)
-DTSTART:20261203T153000Z
-DTEND:20261203T161500Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-1030am-1115am-silver-sneakers-circu
- it@ymcaofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Main Studio (Lower Level)\nB
- ranch: Greendale Family Branch
-LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FIrst Step Fitness w/Geoff @ Wellness Center
-DTSTART:20261203T211500Z
-DTEND:20261203T220000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-415pm-500pm-first-step-fitness-wgeo
- ff@ymcaofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Wellness Center\nBranch: Gre
- endale Family Branch
-LOCATION:Wellness Center\, Greendale Family Branch\, 75 Shore Dr\, Worcest
- er\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Deep Water Moves W/Bernadette @ Woodbury Pool (3ft-10ft)
-DTSTART:20261203T221000Z
-DTEND:20261203T225500Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-510pm-555pm-deep-water-moves-wberna
- dette@ymcaofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Woodbury Pool (3ft-10ft)\nBr
- anch: Greendale Family Branch
-LOCATION:Woodbury Pool (3ft-10ft)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cardio Combat w/ Pat @ Main Studio (Lower Level)
-DTSTART:20261203T221500Z
-DTEND:20261203T230000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-515pm-600pm-cardio-combat-w-pat@ymc
- aofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Main Studio (Lower Level)\nB
- ranch: Greendale Family Branch
-LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zumba @ Main Studio (Lower Level)
-DTSTART:20261203T231500Z
-DTEND:20261204T000000Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-615pm-700pm-zumba@ymcaofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Main Studio (Lower Level)\nB
- ranch: Greendale Family Branch
-LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
- \, Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pilates &amp\; Strength w/Francesca @ SMB Studio (Main Level)
-DTSTART:20261203T231500Z
-DTEND:20261204T001500Z
-DTSTAMP:20261203T105835Z
-UID:greendale-thursday-december-3-2026-615pm-715pm-pilates-amp-strength-wf
- rancesca@ymcaofcm-7023
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: SMB Studio (Main Level)\nBra
- nch: Greendale Family Branch
-LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
-  Worcester\, MA 01605
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Les Mills Body Pump/Core @ Main Studio (Lower Level)
 DTSTART:20261204T103000Z
 DTEND:20261204T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-530am-630am-les-mills-body-pumpcore@y
  mcaofcm-7023
 CATEGORIES:Group Exercise
@@ -206,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Spin Revolution w/ Jill W @ Spin Studio (Lower Level)
 DTSTART:20261204T131500Z
 DTEND:20261204T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-815am-900am-spin-revolution-w-jill-w@
  ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -220,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates with Lisa @ SMB Studio (Main Level)
 DTSTART:20261204T131500Z
 DTEND:20261204T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-815am-900am-pilates-with-lisa@ymcaofc
  m-7023
 CATEGORIES:Group Exercise
@@ -234,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:Deep Water Burdenko - 6 Lanes @ Woodbury Pool (3ft-10ft)
 DTSTART:20261204T140000Z
 DTEND:20261204T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-900am-945am-deep-water-burdenko---6-l
  anes@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -248,7 +67,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Main Studio (Lower Level)
 DTSTART:20261204T141500Z
 DTEND:20261204T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-915am-1000am-zumba@ymcaofcm-7023
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Main Studio (Lower Level)\nB
@@ -261,7 +80,7 @@ BEGIN:VEVENT
 SUMMARY:Back2Hips with Geoff @ SMB Studio (Main Level)
 DTSTART:20261204T141500Z
 DTEND:20261204T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-915am-1000am-back2hips-with-geoff@ymc
  aofcm-7023
 CATEGORIES:Group Exercise
@@ -275,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:Body Burn HIIT w/ Tarsha @ HIIT DECK (Wellness Center)
 DTSTART:20261204T143000Z
 DTEND:20261204T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-930am-1015am-body-burn-hiit-w-tarsha@
  ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -289,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:Rise &amp\; Align Yoga with Walter @ SMB Studio (Main Level)
 DTSTART:20261204T153000Z
 DTEND:20261204T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-1030am-1115am-rise-amp-align-yoga-wit
  h-walter@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -303,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:Paula&#039\;s Deep Water Class @ Woodbury Pool (3ft-10ft)
 DTSTART:20261204T221500Z
 DTEND:20261204T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-515pm-600pm-paula039s-deep-water-clas
  s@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -317,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:Rhythm Ride w/ Francesca @ Spin Studio (Lower Level)
 DTSTART:20261204T223000Z
 DTEND:20261204T231500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-530pm-615pm-rhythm-ride-w-francesca@y
  mcaofcm-7023
 CATEGORIES:Group Exercise
@@ -331,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:Yin Yoga w/Paula @ SMB Studio (Main Level)
 DTSTART:20261204T231500Z
 DTEND:20261205T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-friday-december-4-2026-615pm-700pm-yin-yoga-wpaula@ymcaofcm-
  7023
 CATEGORIES:Group Exercise
@@ -345,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:Les Mills Body Combat Rotation @ Main Studio (Lower Level)
 DTSTART:20261205T131500Z
 DTEND:20261205T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-saturday-december-5-2026-815am-900am-les-mills-body-combat-r
  otation@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -359,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling /Rotating Instructors @ Spin Studio (Lower Level)
 DTSTART:20261205T133000Z
 DTEND:20261205T141500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-saturday-december-5-2026-830am-915am-cycling-rotating-instru
  ctors@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -373,7 +192,7 @@ BEGIN:VEVENT
 SUMMARY:Power PiYo with Pat D @ SMB Studio (Main Level)
 DTSTART:20261205T141500Z
 DTEND:20261205T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-saturday-december-5-2026-915am-1015am-power-piyo-with-pat-d@
  ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -387,7 +206,7 @@ BEGIN:VEVENT
 SUMMARY:Gladiator Fitness HIIT w/Geoff @ HIIT DECK (Wellness Center)
 DTSTART:20261205T143000Z
 DTEND:20261205T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-saturday-december-5-2026-930am-1015am-gladiator-fitness-hiit
  -wgeoff@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -401,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Les Mills BodyPump w/Francesca @ Main Studio (Lower Level)
 DTSTART:20261205T143000Z
 DTEND:20261205T153000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-saturday-december-5-2026-930am-1030am-les-mills-bodypump-wfr
  ancesca@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -415,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:Stretch\, Flex\, &amp\; Reset w/Jacob @ SMB Studio (Main Level)
 DTSTART:20261206T131500Z
 DTEND:20261206T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-sunday-december-6-2026-815am-900am-stretch-flex-amp-reset-wj
  acob@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -426,10 +245,24 @@ LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Zumba Master Class @ Main Studio (Lower Level)
+DTSTART:20261206T141500Z
+DTEND:20261206T151500Z
+DTSTAMP:20261204T174245Z
+UID:greendale-sunday-december-6-2026-915am-1015am-zumba-master-class@ymcao
+ fcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Main Studio (Lower Level)\nB
+ ranch: Greendale Family Branch
+LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pilates with Pat D. @ SMB Studio (Main Level)
 DTSTART:20261206T143000Z
 DTEND:20261206T153000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-sunday-december-6-2026-930am-1030am-pilates-with-pat-d@ymcao
  fcm-7023
 CATEGORIES:Group Exercise
@@ -443,7 +276,7 @@ BEGIN:VEVENT
 SUMMARY:Les Mills Body Pump w/Theresa @ Main Studio (Lower Level)
 DTSTART:20261207T103000Z
 DTEND:20261207T113000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-530am-630am-les-mills-body-pump-wther
  esa@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -457,7 +290,7 @@ BEGIN:VEVENT
 SUMMARY:Spin Revolution w/ Jill W @ Spin Studio (Lower Level)
 DTSTART:20261207T131500Z
 DTEND:20261207T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-815am-900am-spin-revolution-w-jill-w@
  ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -471,7 +304,7 @@ BEGIN:VEVENT
 SUMMARY:Morning Movement and Flow @ SMB Studio (Main Level)
 DTSTART:20261207T131500Z
 DTEND:20261207T141500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-815am-915am-morning-movement-and-flow
  @ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -485,7 +318,7 @@ BEGIN:VEVENT
 SUMMARY:Deep Water Burdenko - 6 Lanes @ Woodbury Pool (3ft-10ft)
 DTSTART:20261207T140000Z
 DTEND:20261207T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-900am-945am-deep-water-burdenko---6-l
  anes@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -499,7 +332,7 @@ BEGIN:VEVENT
 SUMMARY:Les Mills Body Pump w/ Tori @ Main Studio (Lower Level)
 DTSTART:20261207T141500Z
 DTEND:20261207T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-915am-1000am-les-mills-body-pump-w-to
  ri@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -513,7 +346,7 @@ BEGIN:VEVENT
 SUMMARY:Body Burn HIIT w/ Tarsha @ HIIT DECK (Wellness Center)
 DTSTART:20261207T143000Z
 DTEND:20261207T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-930am-1015am-body-burn-hiit-w-tarsha@
  ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -527,7 +360,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Flow @ Alden Pool (4ft)
 DTSTART:20261207T144500Z
 DTEND:20261207T153000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-945am-1030am-aqua-flow@ymcaofcm-7023
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Alden Pool (4ft)\nBranch: Gr
@@ -540,7 +373,7 @@ BEGIN:VEVENT
 SUMMARY:Now and Zen w/ Tarsha @ SMB Studio (Main Level)
 DTSTART:20261207T153000Z
 DTEND:20261207T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-1030am-1115am-now-and-zen-w-tarsha@ym
  caofcm-7023
 CATEGORIES:Group Exercise
@@ -554,7 +387,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling with Paul @ Spin Studio (Lower Level)
 DTSTART:20261207T221500Z
 DTEND:20261207T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-515pm-600pm-cycling-with-paul@ymcaofc
  m-7023
 CATEGORIES:Group Exercise
@@ -568,7 +401,7 @@ BEGIN:VEVENT
 SUMMARY:Les Mills Body Pump w/Victoria @ Main Studio (Lower Level)
 DTSTART:20261207T231500Z
 DTEND:20261208T001500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-615pm-715pm-les-mills-body-pump-wvict
  oria@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -582,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:Hatha Flow w/Paula @ SMB Studio (Main Level)
 DTSTART:20261207T231500Z
 DTEND:20261208T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-monday-december-7-2026-615pm-700pm-hatha-flow-wpaula@ymcaofc
  m-7023
 CATEGORIES:Group Exercise
@@ -596,7 +429,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling /Rotating Instructors @ Spin Studio (Lower Level)
 DTSTART:20261208T103000Z
 DTEND:20261208T111500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-530am-615am-cycling-rotating-instruc
  tors@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -610,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:RowFit w/ Jill W @ HIIT DECK (Wellness Center)
 DTSTART:20261208T131500Z
 DTEND:20261208T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-815am-900am-rowfit-w-jill-w@ymcaofcm
  -7023
 CATEGORIES:Group Exercise
@@ -624,7 +457,7 @@ BEGIN:VEVENT
 SUMMARY:Dance and Tone w/ Sue @ Main Studio (Lower Level)
 DTSTART:20261208T133000Z
 DTEND:20261208T143000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-830am-930am-dance-and-tone-w-sue@ymc
  aofcm-7023
 CATEGORIES:Group Exercise
@@ -638,7 +471,7 @@ BEGIN:VEVENT
 SUMMARY:Mobility with Jill Andros @ HIIT DECK (Wellness Center)
 DTSTART:20261208T141500Z
 DTEND:20261208T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-915am-1000am-mobility-with-jill-andr
  os@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -652,7 +485,7 @@ BEGIN:VEVENT
 SUMMARY:Triple Fusion with Betsy @ Main Studio (Lower Level)
 DTSTART:20261208T143000Z
 DTEND:20261208T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-930am-1015am-triple-fusion-with-bets
  y@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -666,7 +499,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates with Alisha @ SMB Studio (Main Level)
 DTSTART:20261208T143000Z
 DTEND:20261208T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-930am-1015am-pilates-with-alisha@ymc
  aofcm-7023
 CATEGORIES:Group Exercise
@@ -680,7 +513,7 @@ BEGIN:VEVENT
 SUMMARY:Strict Strength w/Jill Andros @ HIIT DECK (Wellness Center)
 DTSTART:20261208T151500Z
 DTEND:20261208T160000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-1015am-1100am-strict-strength-wjill-
  andros@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -694,7 +527,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates with Lisa @ SMB Studio (Main Level)
 DTSTART:20261208T153000Z
 DTEND:20261208T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-1030am-1130am-pilates-with-lisa@ymca
  ofcm-7023
 CATEGORIES:Group Exercise
@@ -708,7 +541,7 @@ BEGIN:VEVENT
 SUMMARY:Silver Sneakers Circuit @ Main Studio (Lower Level)
 DTSTART:20261208T153000Z
 DTEND:20261208T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-1030am-1115am-silver-sneakers-circui
  t@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -722,7 +555,7 @@ BEGIN:VEVENT
 SUMMARY:FIrst Step Fitness w/Geoff @ Wellness Center
 DTSTART:20261208T211500Z
 DTEND:20261208T220000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-415pm-500pm-first-step-fitness-wgeof
  f@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -736,7 +569,7 @@ BEGIN:VEVENT
 SUMMARY:Deep Water Moves W/Bernadette @ Woodbury Pool (3ft-10ft)
 DTSTART:20261208T221000Z
 DTEND:20261208T225500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-510pm-555pm-deep-water-moves-wbernad
  ette@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -750,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:Cardio Combat w/ Pat @ Main Studio (Lower Level)
 DTSTART:20261208T221500Z
 DTEND:20261208T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-515pm-600pm-cardio-combat-w-pat@ymca
  ofcm-7023
 CATEGORIES:Group Exercise
@@ -764,7 +597,7 @@ BEGIN:VEVENT
 SUMMARY:Sculpt with Pat D @ Main Studio (Lower Level)
 DTSTART:20261208T231500Z
 DTEND:20261209T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-615pm-700pm-sculpt-with-pat-d@ymcaof
  cm-7023
 CATEGORIES:Group Exercise
@@ -778,7 +611,7 @@ BEGIN:VEVENT
 SUMMARY:Stretch\, Flex\, &amp\; Reset w/Jacob @ SMB Studio (Main Level)
 DTSTART:20261209T001500Z
 DTEND:20261209T010000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-tuesday-december-8-2026-715pm-800pm-stretch-flex-amp-reset-w
  jacob@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -792,7 +625,7 @@ BEGIN:VEVENT
 SUMMARY:Gladiator Fitness HIIT w/Geoff @ HIIT DECK (Wellness Center)
 DTSTART:20261209T103000Z
 DTEND:20261209T111500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-530am-615am-gladiator-fitness-hiit
  -wgeoff@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -806,7 +639,7 @@ BEGIN:VEVENT
 SUMMARY:Wake Up Yoga w/ Walter @ SMB Studio (Main Level)
 DTSTART:20261209T103000Z
 DTEND:20261209T111500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-530am-615am-wake-up-yoga-w-walter@
  ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -820,7 +653,7 @@ BEGIN:VEVENT
 SUMMARY:Les Mills Body Pump w/ Tori @ Main Studio (Lower Level)
 DTSTART:20261209T131500Z
 DTEND:20261209T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-815am-900am-les-mills-body-pump-w-
  tori@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -834,7 +667,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Fit @ Alden Pool (4ft)
 DTSTART:20261209T140000Z
 DTEND:20261209T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-900am-945am-aqua-fit@ymcaofcm-7023
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Alden Pool (4ft)\nBranch: Gr
@@ -847,7 +680,7 @@ BEGIN:VEVENT
 SUMMARY:Advanced Burdenko @ Woodbury Pool (3ft-10ft)
 DTSTART:20261209T140000Z
 DTEND:20261209T144500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-900am-945am-advanced-burdenko@ymca
  ofcm-7023
 CATEGORIES:Group Exercise
@@ -861,7 +694,7 @@ BEGIN:VEVENT
 SUMMARY:Step by Step with Linda K @ Main Studio (Lower Level)
 DTSTART:20261209T141500Z
 DTEND:20261209T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-915am-1000am-step-by-step-with-lin
  da-k@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -875,7 +708,7 @@ BEGIN:VEVENT
 SUMMARY:Cycle Fusion w/Tarsha @ Spin Studio (Lower Level)
 DTSTART:20261209T143000Z
 DTEND:20261209T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-930am-1015am-cycle-fusion-wtarsha@
  ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -889,7 +722,7 @@ BEGIN:VEVENT
 SUMMARY:Water Walking @ Alden Pool (4ft)
 DTSTART:20261209T144500Z
 DTEND:20261209T153000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-945am-1030am-water-walking@ymcaofc
  m-7023
 CATEGORIES:Group Exercise
@@ -903,7 +736,7 @@ BEGIN:VEVENT
 SUMMARY:Mindful Flow w/ Ellery @ SMB Studio (Main Level)
 DTSTART:20261209T153000Z
 DTEND:20261209T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-1030am-1130am-mindful-flow-w-eller
  y@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -917,7 +750,7 @@ BEGIN:VEVENT
 SUMMARY:Sit &amp\; Stand Chair Yoga/Betsy @ SMB Studio (Main Level)
 DTSTART:20261209T164500Z
 DTEND:20261209T174500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-1145am-1245pm-sit-amp-stand-chair-
  yogabetsy@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -931,7 +764,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling w/ Betsy @ Spin Studio (Lower Level)
 DTSTART:20261209T221500Z
 DTEND:20261209T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-515pm-600pm-cycling-w-betsy@ymcaof
  cm-7023
 CATEGORIES:Group Exercise
@@ -945,7 +778,7 @@ BEGIN:VEVENT
 SUMMARY:Les Mills Body Pump w/ Yesi @ Main Studio (Lower Level)
 DTSTART:20261209T233000Z
 DTEND:20261210T001500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-wednesday-december-9-2026-630pm-715pm-les-mills-body-pump-w-
  yesi@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -959,7 +792,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling with John B @ Spin Studio (Lower Level)
 DTSTART:20261210T103000Z
 DTEND:20261210T111500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-530am-615am-cycling-with-john-b@ym
  caofcm-7023
 CATEGORIES:Group Exercise
@@ -973,7 +806,7 @@ BEGIN:VEVENT
 SUMMARY:RowFit w/ Jill W @ HIIT DECK (Wellness Center)
 DTSTART:20261210T131500Z
 DTEND:20261210T140000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-815am-900am-rowfit-w-jill-w@ymcaof
  cm-7023
 CATEGORIES:Group Exercise
@@ -987,7 +820,7 @@ BEGIN:VEVENT
 SUMMARY:Dance and Tone w/ Sue @ Main Studio (Lower Level)
 DTSTART:20261210T133000Z
 DTEND:20261210T143000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-830am-930am-dance-and-tone-w-sue@y
  mcaofcm-7023
 CATEGORIES:Group Exercise
@@ -1001,7 +834,7 @@ BEGIN:VEVENT
 SUMMARY:Cuts and Curves w/ Linda @ SMB Studio (Main Level)
 DTSTART:20261210T141500Z
 DTEND:20261210T150000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-915am-1000am-cuts-and-curves-w-lin
  da@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -1015,7 +848,7 @@ BEGIN:VEVENT
 SUMMARY:Triple Fusion with Betsy @ Main Studio (Lower Level)
 DTSTART:20261210T143000Z
 DTEND:20261210T151500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-930am-1015am-triple-fusion-with-be
  tsy@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -1029,7 +862,7 @@ BEGIN:VEVENT
 SUMMARY:Strict Strength w/Jill Andros @ HIIT DECK (Wellness Center)
 DTSTART:20261210T151500Z
 DTEND:20261210T160000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-1015am-1100am-strict-strength-wjil
  l-andros@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -1043,7 +876,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga Meditation w/ Ellery @ SMB Studio (Main Level)
 DTSTART:20261210T153000Z
 DTEND:20261210T163000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-1030am-1130am-yoga-meditation-w-el
  lery@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -1057,7 +890,7 @@ BEGIN:VEVENT
 SUMMARY:Silver Sneakers Circuit @ Main Studio (Lower Level)
 DTSTART:20261210T153000Z
 DTEND:20261210T161500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-1030am-1115am-silver-sneakers-circ
  uit@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -1071,7 +904,7 @@ BEGIN:VEVENT
 SUMMARY:FIrst Step Fitness w/Geoff @ Wellness Center
 DTSTART:20261210T211500Z
 DTEND:20261210T220000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-415pm-500pm-first-step-fitness-wge
  off@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -1085,7 +918,7 @@ BEGIN:VEVENT
 SUMMARY:Deep Water Moves W/Bernadette @ Woodbury Pool (3ft-10ft)
 DTSTART:20261210T221000Z
 DTEND:20261210T225500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-510pm-555pm-deep-water-moves-wbern
  adette@ymcaofcm-7023
 CATEGORIES:Group Exercise
@@ -1099,7 +932,7 @@ BEGIN:VEVENT
 SUMMARY:Cardio Combat w/ Pat @ Main Studio (Lower Level)
 DTSTART:20261210T221500Z
 DTEND:20261210T230000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-515pm-600pm-cardio-combat-w-pat@ym
  caofcm-7023
 CATEGORIES:Group Exercise
@@ -1113,7 +946,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Main Studio (Lower Level)
 DTSTART:20261210T231500Z
 DTEND:20261211T000000Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-615pm-700pm-zumba@ymcaofcm-7023
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Main Studio (Lower Level)\nB
@@ -1126,9 +959,162 @@ BEGIN:VEVENT
 SUMMARY:Pilates &amp\; Strength w/Francesca @ SMB Studio (Main Level)
 DTSTART:20261210T231500Z
 DTEND:20261211T001500Z
-DTSTAMP:20261203T105835Z
+DTSTAMP:20261204T174245Z
 UID:greendale-thursday-december-10-2026-615pm-715pm-pilates-amp-strength-w
  francesca@ymcaofcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: SMB Studio (Main Level)\nBra
+ nch: Greendale Family Branch
+LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
+  Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les Mills Body Pump/Core @ Main Studio (Lower Level)
+DTSTART:20261211T103000Z
+DTEND:20261211T113000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-530am-630am-les-mills-body-pumpcore@
+ ymcaofcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Main Studio (Lower Level)\nB
+ ranch: Greendale Family Branch
+LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spin Revolution w/ Jill W @ Spin Studio (Lower Level)
+DTSTART:20261211T131500Z
+DTEND:20261211T140000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-815am-900am-spin-revolution-w-jill-w
+ @ymcaofcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Spin Studio (Lower Level)\nB
+ ranch: Greendale Family Branch
+LOCATION:Spin Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pilates with Lisa @ SMB Studio (Main Level)
+DTSTART:20261211T131500Z
+DTEND:20261211T140000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-815am-900am-pilates-with-lisa@ymcaof
+ cm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: SMB Studio (Main Level)\nBra
+ nch: Greendale Family Branch
+LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
+  Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deep Water Burdenko - 6 Lanes @ Woodbury Pool (3ft-10ft)
+DTSTART:20261211T140000Z
+DTEND:20261211T144500Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-900am-945am-deep-water-burdenko---6-
+ lanes@ymcaofcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Woodbury Pool (3ft-10ft)\nBr
+ anch: Greendale Family Branch
+LOCATION:Woodbury Pool (3ft-10ft)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zumba @ Main Studio (Lower Level)
+DTSTART:20261211T141500Z
+DTEND:20261211T150000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-915am-1000am-zumba@ymcaofcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Main Studio (Lower Level)\nB
+ ranch: Greendale Family Branch
+LOCATION:Main Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Back2Hips with Geoff @ SMB Studio (Main Level)
+DTSTART:20261211T141500Z
+DTEND:20261211T150000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-915am-1000am-back2hips-with-geoff@ym
+ caofcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: SMB Studio (Main Level)\nBra
+ nch: Greendale Family Branch
+LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
+  Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Body Burn HIIT w/ Tarsha @ HIIT DECK (Wellness Center)
+DTSTART:20261211T143000Z
+DTEND:20261211T151500Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-930am-1015am-body-burn-hiit-w-tarsha
+ @ymcaofcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: HIIT DECK (Wellness Center)
+ \nBranch: Greendale Family Branch
+LOCATION:HIIT DECK (Wellness Center)\, Greendale Family Branch\, 75 Shore 
+ Dr\, Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rise &amp\; Align Yoga with Walter @ SMB Studio (Main Level)
+DTSTART:20261211T153000Z
+DTEND:20261211T161500Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-1030am-1115am-rise-amp-align-yoga-wi
+ th-walter@ymcaofcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: SMB Studio (Main Level)\nBra
+ nch: Greendale Family Branch
+LOCATION:SMB Studio (Main Level)\, Greendale Family Branch\, 75 Shore Dr\,
+  Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Paula&#039\;s Deep Water Class @ Woodbury Pool (3ft-10ft)
+DTSTART:20261211T221500Z
+DTEND:20261211T230000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-515pm-600pm-paula039s-deep-water-cla
+ ss@ymcaofcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Woodbury Pool (3ft-10ft)\nBr
+ anch: Greendale Family Branch
+LOCATION:Woodbury Pool (3ft-10ft)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rhythm Ride w/ Francesca @ Spin Studio (Lower Level)
+DTSTART:20261211T223000Z
+DTEND:20261211T231500Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-530pm-615pm-rhythm-ride-w-francesca@
+ ymcaofcm-7023
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Spin Studio (Lower Level)\nB
+ ranch: Greendale Family Branch
+LOCATION:Spin Studio (Lower Level)\, Greendale Family Branch\, 75 Shore Dr
+ \, Worcester\, MA 01605
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yin Yoga w/Paula @ SMB Studio (Main Level)
+DTSTART:20261211T231500Z
+DTEND:20261212T000000Z
+DTSTAMP:20261204T174245Z
+UID:greendale-friday-december-11-2026-615pm-700pm-yin-yoga-wpaula@ymcaofcm
+ -7023
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: SMB Studio (Main Level)\nBra
  nch: Greendale Family Branch
