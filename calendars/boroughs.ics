@@ -8,49 +8,10 @@ DESCRIPTION:Schedule for Boroughs Family Branch - 4 Valente Drive\, Westbo
 X-WR-CALNAME:YMCA - Boroughs Family Branch
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:Vinyasa Yoga @ Studio 2
-DTSTART:20261206T133000Z
-DTEND:20261206T143000Z
-DTSTAMP:20261206T173921Z
-UID:boroughs-sunday-december-6-2026-830am-930am-vinyasa-yoga@ymcaofcm-7021
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
- amily Branch
-LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tabata @ Studio 1
-DTSTART:20261206T141500Z
-DTEND:20261206T151500Z
-DTSTAMP:20261206T173921Z
-UID:boroughs-sunday-december-6-2026-915am-1015am-tabata@ymcaofcm-7021
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
- amily Branch
-LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zumba @ Studio 1
-DTSTART:20261206T160000Z
-DTEND:20261206T170000Z
-DTSTAMP:20261206T173921Z
-UID:boroughs-sunday-december-6-2026-1100am-1200pm-zumba@ymcaofcm-7021
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
- amily Branch
-LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
- \, MA 01581
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Muscle Conditioning @ Studio 1
 DTSTART:20261207T104500Z
 DTEND:20261207T113000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-545am-630am-muscle-conditioning@ymcaof
  cm-7021
 CATEGORIES:Group Exercise
@@ -64,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Group Cycling @ Cycling Studio
 DTSTART:20261207T104500Z
 DTEND:20261207T113000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-545am-630am-group-cycling@ymcaofcm-702
  1
 CATEGORIES:Group Exercise
@@ -78,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:Morning Muscle: LIIT @ Studio 1
 DTSTART:20261207T114500Z
 DTEND:20261207T121500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-645am-715am-morning-muscle-liit@ymcaof
  cm-7021
 CATEGORIES:Group Exercise
@@ -92,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Fit @ Indoor Pool
 DTSTART:20261207T130000Z
 DTEND:20261207T140000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-800am-900am-aqua-fit@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Indoor Pool\nBranch: Borough
@@ -105,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:Metabolic Conditioning @ Studio 1
 DTSTART:20261207T133000Z
 DTEND:20261207T141500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-830am-915am-metabolic-conditioning@ymc
  aofcm-7021
 CATEGORIES:Group Exercise
@@ -119,7 +80,7 @@ BEGIN:VEVENT
 SUMMARY:Slow Flow Yoga @ Studio 1
 DTSTART:20261207T141500Z
 DTEND:20261207T150000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-915am-1000am-slow-flow-yoga@ymcaofcm-7
  021
 CATEGORIES:Group Exercise
@@ -133,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:Group Cycling @ Cycling Studio
 DTSTART:20261207T141500Z
 DTEND:20261207T151500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-915am-1015am-group-cycling@ymcaofcm-70
  21
 CATEGORIES:Group Exercise
@@ -147,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:Core Fusion @ Studio 2
 DTSTART:20261207T152500Z
 DTEND:20261207T155500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-1025am-1055am-core-fusion@ymcaofcm-702
  1
 CATEGORIES:Group Exercise
@@ -161,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers @ Studio 1
 DTSTART:20261207T153000Z
 DTEND:20261207T163000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-1030am-1130am-silversneakers@ymcaofcm-
  7021
 CATEGORIES:Group Exercise
@@ -175,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:Adaptive Total Body Cond. @ Studio 1
 DTSTART:20261207T170000Z
 DTEND:20261207T180000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-1200pm-100pm-adaptive-total-body-cond@
  ymcaofcm-7021
 CATEGORIES:Group Exercise
@@ -189,7 +150,7 @@ BEGIN:VEVENT
 SUMMARY:Total Body Cond. @ Studio 1
 DTSTART:20261207T213000Z
 DTEND:20261207T221500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-430pm-515pm-total-body-cond@ymcaofcm-7
  021
 CATEGORIES:Group Exercise
@@ -203,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:Restorative Yoga @ Studio 2
 DTSTART:20261207T223000Z
 DTEND:20261207T233000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-530pm-630pm-restorative-yoga@ymcaofcm-
  7021
 CATEGORIES:Group Exercise
@@ -217,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:Sports Cond. @ Studio 1
 DTSTART:20261207T223500Z
 DTEND:20261207T233500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-535pm-635pm-sports-cond@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -230,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:Bollywood Dance @ Studio 1
 DTSTART:20261207T234500Z
 DTEND:20261208T004500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-645pm-745pm-bollywood-dance@ymcaofcm-7
  021
 CATEGORIES:Group Exercise
@@ -244,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:High Intensity Zumba @ Studio 2
 DTSTART:20261207T234500Z
 DTEND:20261208T004500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-monday-december-7-2026-645pm-745pm-high-intensity-zumba@ymcao
  fcm-7021
 CATEGORIES:Group Exercise
@@ -258,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga @ Studio 2
 DTSTART:20261208T104500Z
 DTEND:20261208T114500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-545am-645am-yoga@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -271,7 +232,7 @@ BEGIN:VEVENT
 SUMMARY:Group Cycling @ Cycling Studio
 DTSTART:20261208T104500Z
 DTEND:20261208T113000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-545am-630am-group-cycling@ymcaofcm-70
  21
 CATEGORIES:Group Exercise
@@ -285,7 +246,7 @@ BEGIN:VEVENT
 SUMMARY:20/20/20 @ Studio 1
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-800am-900am-202020@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -298,7 +259,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga @ Studio 2
 DTSTART:20261208T130000Z
 DTEND:20261208T140000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-800am-900am-yoga@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -311,7 +272,7 @@ BEGIN:VEVENT
 SUMMARY:Barre @ Studio 2
 DTSTART:20261208T141500Z
 DTEND:20261208T151500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-915am-1015am-barre@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -324,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:Kickboxing @ Studio 1
 DTSTART:20261208T141500Z
 DTEND:20261208T151500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-915am-1015am-kickboxing@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -337,7 +298,7 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers @ Studio 1
 DTSTART:20261208T153000Z
 DTEND:20261208T163000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-1030am-1130am-silversneakers@ymcaofcm
  -7021
 CATEGORIES:Group Exercise
@@ -351,7 +312,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Fit @ Indoor Pool
 DTSTART:20261208T163000Z
 DTEND:20261208T173000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-1130am-1230pm-aqua-fit@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Indoor Pool\nBranch: Borough
@@ -364,7 +325,7 @@ BEGIN:VEVENT
 SUMMARY:Tai Chi @ Studio 3
 DTSTART:20261208T223000Z
 DTEND:20261208T233000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-530pm-630pm-tai-chi@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 3\nBranch: Boroughs F
@@ -377,7 +338,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates @ Studio 2
 DTSTART:20261208T223000Z
 DTEND:20261208T233000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-530pm-630pm-pilates@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -390,7 +351,7 @@ BEGIN:VEVENT
 SUMMARY:20/20/20 @ Studio 1
 DTSTART:20261208T223000Z
 DTEND:20261208T233000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-530pm-630pm-202020@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -403,7 +364,7 @@ BEGIN:VEVENT
 SUMMARY:Group Cycling @ Cycling Studio
 DTSTART:20261208T230000Z
 DTEND:20261209T000000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-600pm-700pm-group-cycling@ymcaofcm-70
  21
 CATEGORIES:Group Exercise
@@ -417,7 +378,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio 1
 DTSTART:20261208T234500Z
 DTEND:20261209T004500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-645pm-745pm-zumba@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -430,7 +391,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga @ Studio 2
 DTSTART:20261208T234500Z
 DTEND:20261209T004500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-tuesday-december-8-2026-645pm-745pm-yoga@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -443,7 +404,7 @@ BEGIN:VEVENT
 SUMMARY:Muscle Conditioning @ Studio 1
 DTSTART:20261209T104500Z
 DTEND:20261209T113000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-545am-630am-muscle-conditioning@ymc
  aofcm-7021
 CATEGORIES:Group Exercise
@@ -457,7 +418,7 @@ BEGIN:VEVENT
 SUMMARY:Group Cycling @ Cycling Studio
 DTSTART:20261209T104500Z
 DTEND:20261209T113000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-545am-630am-group-cycling@ymcaofcm-
  7021
 CATEGORIES:Group Exercise
@@ -471,7 +432,7 @@ BEGIN:VEVENT
 SUMMARY:Morning Muscle: LIIT @ Studio 1
 DTSTART:20261209T114500Z
 DTEND:20261209T121500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-645am-715am-morning-muscle-liit@ymc
  aofcm-7021
 CATEGORIES:Group Exercise
@@ -485,7 +446,7 @@ BEGIN:VEVENT
 SUMMARY:Bootcamp @ Studio 1
 DTSTART:20261209T130000Z
 DTEND:20261209T140000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-800am-900am-bootcamp@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -498,7 +459,7 @@ BEGIN:VEVENT
 SUMMARY:Bootcamp @ Studio 1
 DTSTART:20261209T141500Z
 DTEND:20261209T151500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-915am-1015am-bootcamp@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -511,7 +472,7 @@ BEGIN:VEVENT
 SUMMARY:Yin Gold @ Studio 2
 DTSTART:20261209T141500Z
 DTEND:20261209T151500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-915am-1015am-yin-gold@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -524,7 +485,7 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers @ Studio 1
 DTSTART:20261209T153000Z
 DTEND:20261209T163000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-1030am-1130am-silversneakers@ymcaof
  cm-7021
 CATEGORIES:Group Exercise
@@ -538,7 +499,7 @@ BEGIN:VEVENT
 SUMMARY:Kripalu Vinyasa Yoga @ Studio 2
 DTSTART:20261209T153000Z
 DTEND:20261209T163000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-1030am-1130am-kripalu-vinyasa-yoga@
  ymcaofcm-7021
 CATEGORIES:Group Exercise
@@ -552,7 +513,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Fit @ Indoor Pool
 DTSTART:20261209T163000Z
 DTEND:20261209T173000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-1130am-1230pm-aqua-fit@ymcaofcm-702
  1
 CATEGORIES:Group Exercise
@@ -566,7 +527,7 @@ BEGIN:VEVENT
 SUMMARY:Total Body Cond. @ Studio 1
 DTSTART:20261209T213000Z
 DTEND:20261209T221500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-430pm-515pm-total-body-cond@ymcaofc
  m-7021
 CATEGORIES:Group Exercise
@@ -580,7 +541,7 @@ BEGIN:VEVENT
 SUMMARY:Bootcamp @ Studio 1
 DTSTART:20261209T223000Z
 DTEND:20261209T233000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-530pm-630pm-bootcamp@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -593,7 +554,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga @ Studio 2
 DTSTART:20261209T234500Z
 DTEND:20261210T004500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-645pm-745pm-yoga@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -606,7 +567,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio 1
 DTSTART:20261209T234500Z
 DTEND:20261210T004500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-wednesday-december-9-2026-645pm-745pm-zumba@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -619,7 +580,7 @@ BEGIN:VEVENT
 SUMMARY:Body Dynamics @ Studio 1
 DTSTART:20261210T104500Z
 DTEND:20261210T113000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-545am-630am-body-dynamics@ymcaofcm-
  7021
 CATEGORIES:Group Exercise
@@ -633,7 +594,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates @ Studio 1
 DTSTART:20261210T130000Z
 DTEND:20261210T140000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-800am-900am-pilates@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -646,7 +607,7 @@ BEGIN:VEVENT
 SUMMARY:Barbell Bootcamp @ Studio 1
 DTSTART:20261210T141500Z
 DTEND:20261210T151500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-915am-1015am-barbell-bootcamp@ymcao
  fcm-7021
 CATEGORIES:Group Exercise
@@ -660,7 +621,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio 2
 DTSTART:20261210T141500Z
 DTEND:20261210T151500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-915am-1015am-zumba@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -673,7 +634,7 @@ BEGIN:VEVENT
 SUMMARY:Mobility and Stretching @ Studio 2
 DTSTART:20261210T152000Z
 DTEND:20261210T162000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-1020am-1120am-mobility-and-stretchi
  ng@ymcaofcm-7021
 CATEGORIES:Group Exercise
@@ -687,7 +648,7 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers @ Studio 1
 DTSTART:20261210T153000Z
 DTEND:20261210T163000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-1030am-1130am-silversneakers@ymcaof
  cm-7021
 CATEGORIES:Group Exercise
@@ -701,7 +662,7 @@ BEGIN:VEVENT
 SUMMARY:Ageless: Strength and Cardio @ Studio 3
 DTSTART:20261210T153000Z
 DTEND:20261210T161500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-1030am-1115am-ageless-strength-and-
  cardio@ymcaofcm-7021
 CATEGORIES:Group Exercise
@@ -715,7 +676,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Fit @ Indoor Pool
 DTSTART:20261210T163000Z
 DTEND:20261210T173000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-1130am-1230pm-aqua-fit@ymcaofcm-702
  1
 CATEGORIES:Group Exercise
@@ -729,7 +690,7 @@ BEGIN:VEVENT
 SUMMARY:Vinyasa Yoga @ Studio 2
 DTSTART:20261210T223500Z
 DTEND:20261210T233500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-535pm-635pm-vinyasa-yoga@ymcaofcm-7
  021
 CATEGORIES:Group Exercise
@@ -743,7 +704,7 @@ BEGIN:VEVENT
 SUMMARY:Tabata @ Studio 1
 DTSTART:20261210T223500Z
 DTEND:20261210T233500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-535pm-635pm-tabata@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -756,7 +717,7 @@ BEGIN:VEVENT
 SUMMARY:Bollywood Dance @ Studio 1
 DTSTART:20261210T234500Z
 DTEND:20261211T004500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-645pm-745pm-bollywood-dance@ymcaofc
  m-7021
 CATEGORIES:Group Exercise
@@ -770,7 +731,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio 2
 DTSTART:20261210T234500Z
 DTEND:20261211T004500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-thursday-december-10-2026-645pm-745pm-zumba@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -783,7 +744,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates @ Studio 1
 DTSTART:20261211T104500Z
 DTEND:20261211T113000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-friday-december-11-2026-545am-630am-pilates@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -796,7 +757,7 @@ BEGIN:VEVENT
 SUMMARY:Group Cycling @ Cycling Studio
 DTSTART:20261211T104500Z
 DTEND:20261211T113000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-friday-december-11-2026-545am-630am-group-cycling@ymcaofcm-70
  21
 CATEGORIES:Group Exercise
@@ -810,7 +771,7 @@ BEGIN:VEVENT
 SUMMARY:Morning Muscle: LIIT @ Studio 1
 DTSTART:20261211T114500Z
 DTEND:20261211T121500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-friday-december-11-2026-645am-715am-morning-muscle-liit@ymcao
  fcm-7021
 CATEGORIES:Group Exercise
@@ -824,7 +785,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Fit @ Indoor Pool
 DTSTART:20261211T130000Z
 DTEND:20261211T140000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-friday-december-11-2026-800am-900am-aqua-fit@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Indoor Pool\nBranch: Borough
@@ -837,7 +798,7 @@ BEGIN:VEVENT
 SUMMARY:Power Vinyasa Yoga @ Studio 2
 DTSTART:20261211T130000Z
 DTEND:20261211T140000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-friday-december-11-2026-800am-900am-power-vinyasa-yoga@ymcaof
  cm-7021
 CATEGORIES:Group Exercise
@@ -851,7 +812,7 @@ BEGIN:VEVENT
 SUMMARY:Kick Bootcamp @ Studio 1
 DTSTART:20261211T141500Z
 DTEND:20261211T151500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-friday-december-11-2026-915am-1015am-kick-bootcamp@ymcaofcm-7
  021
 CATEGORIES:Group Exercise
@@ -865,7 +826,7 @@ BEGIN:VEVENT
 SUMMARY:SilverSneakers @ Studio 1
 DTSTART:20261211T153000Z
 DTEND:20261211T163000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-friday-december-11-2026-1030am-1130am-silversneakers@ymcaofcm
  -7021
 CATEGORIES:Group Exercise
@@ -879,7 +840,7 @@ BEGIN:VEVENT
 SUMMARY:Kripalu Vinyasa Yoga @ Studio 2
 DTSTART:20261211T153000Z
 DTEND:20261211T163000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-friday-december-11-2026-1030am-1130am-kripalu-vinyasa-yoga@ym
  caofcm-7021
 CATEGORIES:Group Exercise
@@ -893,7 +854,7 @@ BEGIN:VEVENT
 SUMMARY:Chair Assisted Yoga @ Studio 1
 DTSTART:20261211T163000Z
 DTEND:20261211T172500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-friday-december-11-2026-1130am-1225pm-chair-assisted-yoga@ymc
  aofcm-7021
 CATEGORIES:Group Exercise
@@ -907,7 +868,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio 1
 DTSTART:20261211T234500Z
 DTEND:20261212T004500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-friday-december-11-2026-645pm-745pm-zumba@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -920,7 +881,7 @@ BEGIN:VEVENT
 SUMMARY:Group Cycling @ Cycling Studio
 DTSTART:20261212T120000Z
 DTEND:20261212T130000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-saturday-december-12-2026-700am-800am-group-cycling@ymcaofcm-
  7021
 CATEGORIES:Group Exercise
@@ -934,7 +895,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga @ Studio 2
 DTSTART:20261212T131500Z
 DTEND:20261212T141500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-saturday-december-12-2026-815am-915am-yoga@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -947,7 +908,7 @@ BEGIN:VEVENT
 SUMMARY:Group Cycling @ Cycling Studio
 DTSTART:20261212T133000Z
 DTEND:20261212T143000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-saturday-december-12-2026-830am-930am-group-cycling@ymcaofcm-
  7021
 CATEGORIES:Group Exercise
@@ -961,7 +922,7 @@ BEGIN:VEVENT
 SUMMARY:Mat PiYo Core @ Studio 1
 DTSTART:20261212T134500Z
 DTEND:20261212T144500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-saturday-december-12-2026-845am-945am-mat-piyo-core@ymcaofcm-
  7021
 CATEGORIES:Group Exercise
@@ -975,7 +936,7 @@ BEGIN:VEVENT
 SUMMARY:Muscle Conditioning @ Studio 1
 DTSTART:20261212T150000Z
 DTEND:20261212T160000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-saturday-december-12-2026-1000am-1100am-muscle-conditioning@y
  mcaofcm-7021
 CATEGORIES:Group Exercise
@@ -989,7 +950,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio 2
 DTSTART:20261212T150000Z
 DTEND:20261212T160000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-saturday-december-12-2026-1000am-1100am-zumba@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
@@ -1002,7 +963,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates Barre @ Studio 1
 DTSTART:20261212T161500Z
 DTEND:20261212T174500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-saturday-december-12-2026-1115am-1245pm-pilates-barre@ymcaofc
  m-7021
 CATEGORIES:Group Exercise
@@ -1016,7 +977,7 @@ BEGIN:VEVENT
 SUMMARY:Vinyasa Yoga @ Studio 2
 DTSTART:20261213T133000Z
 DTEND:20261213T143000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-sunday-december-13-2026-830am-930am-vinyasa-yoga@ymcaofcm-702
  1
 CATEGORIES:Group Exercise
@@ -1030,7 +991,7 @@ BEGIN:VEVENT
 SUMMARY:Tabata @ Studio 1
 DTSTART:20261213T141500Z
 DTEND:20261213T151500Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-sunday-december-13-2026-915am-1015am-tabata@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
@@ -1043,12 +1004,220 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio 1
 DTSTART:20261213T160000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261206T173921Z
+DTSTAMP:20261207T222933Z
 UID:boroughs-sunday-december-13-2026-1100am-1200pm-zumba@ymcaofcm-7021
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
  amily Branch
 LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Muscle Conditioning @ Studio 1
+DTSTART:20261214T104500Z
+DTEND:20261214T113000Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-545am-630am-muscle-conditioning@ymcao
+ fcm-7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Group Cycling @ Cycling Studio
+DTSTART:20261214T104500Z
+DTEND:20261214T113000Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-545am-630am-group-cycling@ymcaofcm-70
+ 21
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Cycling Studio\nBranch: Boro
+ ughs Family Branch
+LOCATION:Cycling Studio\, Boroughs Family Branch\, 4 Valente Drive\, Westb
+ orough\, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Morning Muscle: LIIT @ Studio 1
+DTSTART:20261214T114500Z
+DTEND:20261214T121500Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-645am-715am-morning-muscle-liit@ymcao
+ fcm-7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aqua Fit @ Indoor Pool
+DTSTART:20261214T130000Z
+DTEND:20261214T140000Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-800am-900am-aqua-fit@ymcaofcm-7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Indoor Pool\nBranch: Borough
+ s Family Branch
+LOCATION:Indoor Pool\, Boroughs Family Branch\, 4 Valente Drive\, Westboro
+ ugh\, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Metabolic Conditioning @ Studio 1
+DTSTART:20261214T133000Z
+DTEND:20261214T141500Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-830am-915am-metabolic-conditioning@ym
+ caofcm-7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Slow Flow Yoga @ Studio 1
+DTSTART:20261214T141500Z
+DTEND:20261214T150000Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-915am-1000am-slow-flow-yoga@ymcaofcm-
+ 7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Group Cycling @ Cycling Studio
+DTSTART:20261214T141500Z
+DTEND:20261214T151500Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-915am-1015am-group-cycling@ymcaofcm-7
+ 021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Cycling Studio\nBranch: Boro
+ ughs Family Branch
+LOCATION:Cycling Studio\, Boroughs Family Branch\, 4 Valente Drive\, Westb
+ orough\, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Core Fusion @ Studio 2
+DTSTART:20261214T152500Z
+DTEND:20261214T155500Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-1025am-1055am-core-fusion@ymcaofcm-70
+ 21
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SilverSneakers @ Studio 1
+DTSTART:20261214T153000Z
+DTEND:20261214T163000Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-1030am-1130am-silversneakers@ymcaofcm
+ -7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Adaptive Total Body Cond. @ Studio 1
+DTSTART:20261214T170000Z
+DTEND:20261214T180000Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-1200pm-100pm-adaptive-total-body-cond
+ @ymcaofcm-7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Total Body Cond. @ Studio 1
+DTSTART:20261214T213000Z
+DTEND:20261214T221500Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-430pm-515pm-total-body-cond@ymcaofcm-
+ 7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Restorative Yoga @ Studio 2
+DTSTART:20261214T223000Z
+DTEND:20261214T233000Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-530pm-630pm-restorative-yoga@ymcaofcm
+ -7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sports Cond. @ Studio 1
+DTSTART:20261214T223500Z
+DTEND:20261214T233500Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-535pm-635pm-sports-cond@ymcaofcm-7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bollywood Dance @ Studio 1
+DTSTART:20261214T234500Z
+DTEND:20261215T004500Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-645pm-745pm-bollywood-dance@ymcaofcm-
+ 7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 1\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 1\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
+ \, MA 01581
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:High Intensity Zumba @ Studio 2
+DTSTART:20261214T234500Z
+DTEND:20261215T004500Z
+DTSTAMP:20261207T222933Z
+UID:boroughs-monday-december-14-2026-645pm-745pm-high-intensity-zumba@ymca
+ ofcm-7021
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio 2\nBranch: Boroughs F
+ amily Branch
+LOCATION:Studio 2\, Boroughs Family Branch\, 4 Valente Drive\, Westborough
  \, MA 01581
 STATUS:CONFIRMED
 END:VEVENT
