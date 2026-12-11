@@ -1,15 +1,6 @@
-# Montachusett Community Branch - 55 Wallace Ave, Fitchburg, MA 01420 - 2026-12-09 to 2026-12-15
-# 21 events
+# Montachusett Community Branch - 55 Wallace Ave, Fitchburg, MA 01420 - 2026-12-11 to 2026-12-17
+# 18 events
 
-Wed 12/09 08:00AM - 09:00AM | Yoga @ Community Room [Group Exercise]
-Wed 12/09 09:15AM - 10:15AM | SilverSneakers @ Gymnasium [Group Exercise]
-Wed 12/09 10:30AM - 11:30AM | Water Fit @ Pool [Group Exercise]
-Wed 12/09 06:00PM - 06:45PM | POUND @ Community Room [Group Exercise]
-Thu 12/10 09:15AM - 10:15AM | Zumba Gold @ Upper Studio [Group Exercise]
-Thu 12/10 09:15AM - 10:15AM | SilverSneakers Stability @ Gymnasium [Group Exercise]
-Thu 12/10 10:30AM - 11:30AM | Water Fit @ Pool [Group Exercise]
-Thu 12/10 10:30AM - 11:30AM | LIVESTRONG @ Lower Studio [Group Exercise]
-Thu 12/10 10:45AM - 11:30AM | Water Fit @ Pool [Group Exercise]
 Fri 12/11 09:15AM - 10:15AM | SilverSneakers @ Gymnasium [Group Exercise]
 Mon 12/14 08:00AM - 09:00AM | Yoga @ Community Room [Group Exercise]
 Mon 12/14 09:15AM - 10:15AM | Chair Yoga @ Gymnasium [Group Exercise]
@@ -22,3 +13,9 @@ Wed 12/16 08:00AM - 09:00AM | Yoga @ Community Room [Group Exercise]
 Wed 12/16 09:15AM - 10:15AM | SilverSneakers @ Gymnasium [Group Exercise]
 Wed 12/16 10:30AM - 11:30AM | Water Fit @ Pool [Group Exercise]
 Wed 12/16 06:00PM - 06:45PM | POUND @ Community Room [Group Exercise]
+Thu 12/17 09:15AM - 10:15AM | Zumba Gold @ Upper Studio [Group Exercise]
+Thu 12/17 09:15AM - 10:15AM | SilverSneakers Stability @ Gymnasium [Group Exercise]
+Thu 12/17 10:30AM - 11:30AM | Water Fit @ Pool [Group Exercise]
+Thu 12/17 10:30AM - 11:30AM | LIVESTRONG @ Lower Studio [Group Exercise]
+Thu 12/17 10:45AM - 11:30AM | Water Fit @ Pool [Group Exercise]
+Fri 12/18 09:15AM - 10:15AM | SilverSneakers @ Gymnasium [Group Exercise]
