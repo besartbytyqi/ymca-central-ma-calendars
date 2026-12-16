@@ -1,11 +1,6 @@
-# Central Community Branch - 766 Main St, Worcester, MA 01610 - 2026-12-15 to 2026-12-21
-# 34 events
+# Central Community Branch - 766 Main St, Worcester, MA 01610 - 2026-12-16 to 2026-12-22
+# 35 events
 
-Tue 12/15 06:00AM - 07:00AM | Cycling @ Cycling [Group Exercise]
-Tue 12/15 08:00AM - 09:00AM | Mobility Training @ Studio A [Group Exercise]
-Tue 12/15 09:00AM - 09:45AM | Aqua Stretch and Flex @ Small Pool [Group Exercise]
-Tue 12/15 06:00PM - 08:30PM | Boxing Open Gym @ Boxing Room [Group Exercise]
-Tue 12/15 06:00PM - 07:00PM | Cycling @ Studio C [Group Exercise]
 Wed 12/16 08:00AM - 08:45AM | Pilates @ Studio A [Group Exercise]
 Wed 12/16 08:45AM - 09:30AM | Yoga @ Studio A [Group Exercise]
 Wed 12/16 09:00AM - 09:45AM | Aqua Stretch and Flex @ Small Pool [Group Exercise]
@@ -35,3 +30,9 @@ Tue 12/22 09:00AM - 09:45AM | Aqua Stretch and Flex @ Small Pool [Group Exercise
 Tue 12/22 06:00PM - 08:30PM | Boxing Open Gym @ Boxing Room [Group Exercise]
 Tue 12/22 06:00PM - 07:00PM | Cycling @ Studio C [Group Exercise]
 Tue 12/22 06:00PM - 07:30PM | Line Dance! @ Studio A [Group Exercise]
+Wed 12/23 08:00AM - 08:45AM | Pilates @ Studio A [Group Exercise]
+Wed 12/23 08:45AM - 09:30AM | Yoga @ Studio A [Group Exercise]
+Wed 12/23 09:00AM - 09:45AM | Aqua Stretch and Flex @ Small Pool [Group Exercise]
+Wed 12/23 05:00PM - 06:00PM | HIIT @ Studio A [Group Exercise]
+Wed 12/23 06:45PM - 07:45PM | Zumba @ Studio A [Group Exercise]
+Wed 12/23 07:00PM - 08:30PM | Boxing Open Gym @ Boxing Room [Group Exercise]
