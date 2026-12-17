@@ -1,19 +1,7 @@
-# Greendale Family Branch - 75 Shore Dr, Worcester, MA 01605 - 2026-12-16 to 2026-12-22
-# 80 events
+# Greendale Family Branch - 75 Shore Dr, Worcester, MA 01605 - 2026-12-17 to 2026-12-23
+# 75 events
 
-Wed 12/16 05:30AM - 06:15AM | Gladiator Fitness HIIT w/Geoff @ HIIT DECK (Wellness Center) [Group Exercise]
-Wed 12/16 05:30AM - 06:15AM | Wake Up Yoga w/ Walter @ SMB Studio (Main Level) [Group Exercise]
-Wed 12/16 08:15AM - 09:00AM | Les Mills Body Pump w/ Tori @ Main Studio (Lower Level) [Group Exercise]
-Wed 12/16 09:00AM - 09:45AM | Aqua Fit @ Alden Pool (4ft) [Group Exercise]
-Wed 12/16 09:00AM - 09:45AM | Advanced Burdenko @ Woodbury Pool (3ft-10ft) [Group Exercise]
-Wed 12/16 09:15AM - 10:00AM | Step by Step with Linda K @ Main Studio (Lower Level) [Group Exercise]
-Wed 12/16 09:30AM - 10:15AM | Cycle Fusion w/Tarsha @ Spin Studio (Lower Level) [Group Exercise]
-Wed 12/16 09:45AM - 10:30AM | Water Walking @ Alden Pool (4ft) [Group Exercise]
-Wed 12/16 10:30AM - 11:30AM | Mindful Flow w/ Ellery @ SMB Studio (Main Level) [Group Exercise]
-Wed 12/16 11:45AM - 12:45PM | Sit &amp; Stand Chair Yoga/Betsy @ SMB Studio (Main Level) [Group Exercise]
-Wed 12/16 05:15PM - 06:00PM | Cycling w/ Betsy @ Spin Studio (Lower Level) [Group Exercise]
-Wed 12/16 06:30PM - 07:15PM | Les Mills Body Pump w/ Yesi @ Main Studio (Lower Level) [Group Exercise]
-Thu 12/17 05:30AM - 06:15AM | Cycling with John B @ Spin Studio (Lower Level) [Group Exercise]
+Thu 12/17 05:30AM - 06:15AM | Cycling w/Sue S. @ Spin Studio (Lower Level) [Group Exercise]
 Thu 12/17 08:15AM - 09:00AM | RowFit w/ Jill W @ HIIT DECK (Wellness Center) [Group Exercise]
 Thu 12/17 08:30AM - 09:30AM | Dance and Tone w/ Sue @ Main Studio (Lower Level) [Group Exercise]
 Thu 12/17 09:15AM - 10:00AM | Cuts and Curves w/ Linda @ SMB Studio (Main Level) [Group Exercise]
@@ -81,3 +69,10 @@ Wed 12/23 10:30AM - 11:30AM | Mindful Flow w/ Ellery @ SMB Studio (Main Level) [
 Wed 12/23 11:45AM - 12:45PM | Sit &amp; Stand Chair Yoga/Betsy @ SMB Studio (Main Level) [Group Exercise]
 Wed 12/23 05:15PM - 06:00PM | Cycling w/ Betsy @ Spin Studio (Lower Level) [Group Exercise]
 Wed 12/23 06:30PM - 07:15PM | Les Mills Body Pump w/ Yesi @ Main Studio (Lower Level) [Group Exercise]
+Thu 12/24 05:30AM - 06:15AM | Cycling w/Sue S. @ Spin Studio (Lower Level) [Group Exercise]
+Thu 12/24 08:15AM - 09:00AM | RowFit w/ Jill W @ HIIT DECK (Wellness Center) [Group Exercise]
+Thu 12/24 08:30AM - 09:30AM | Dance and Tone w/ Sue @ Main Studio (Lower Level) [Group Exercise]
+Thu 12/24 09:15AM - 10:00AM | Cuts and Curves w/ Linda @ SMB Studio (Main Level) [Group Exercise]
+Thu 12/24 10:30AM - 11:30AM | Yoga Meditation w/ Ellery @ SMB Studio (Main Level) [Group Exercise]
+Thu 12/24 12:00PM - 09:30PM | CLOSED for Holiday @ Wellness Center [Group Exercise]
+Thu 12/24 05:10PM - 05:55PM | Deep Water Moves W/Bernadette @ Woodbury Pool (3ft-10ft) [Group Exercise]
