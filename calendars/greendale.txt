@@ -1,20 +1,9 @@
-# Greendale Family Branch - 75 Shore Dr, Worcester, MA 01605 - 2026-12-18 to 2026-12-24
-# 64 events
+# Greendale Family Branch - 75 Shore Dr, Worcester, MA 01605 - 2026-12-19 to 2026-12-25
+# 58 events
 
-Fri 12/18 05:30AM - 06:30AM | Les Mills Body Pump/Core @ Main Studio (Lower Level) [Group Exercise]
-Fri 12/18 08:15AM - 09:00AM | Spin Revolution w/ Jill W @ Spin Studio (Lower Level) [Group Exercise]
-Fri 12/18 08:15AM - 09:00AM | Pilates with Lisa @ SMB Studio (Main Level) [Group Exercise]
-Fri 12/18 09:00AM - 09:45AM | Deep Water Burdenko - 6 Lanes @ Woodbury Pool (3ft-10ft) [Group Exercise]
-Fri 12/18 09:15AM - 10:00AM | Zumba @ Main Studio (Lower Level) [Group Exercise]
-Fri 12/18 09:15AM - 10:00AM | Back2Hips with Geoff @ SMB Studio (Main Level) [Group Exercise]
-Fri 12/18 09:30AM - 10:15AM | Body Burn HIIT w/ Tarsha @ HIIT DECK (Wellness Center) [Group Exercise]
-Fri 12/18 10:30AM - 11:15AM | Rise &amp; Align Yoga with Walter @ SMB Studio (Main Level) [Group Exercise]
-Fri 12/18 05:15PM - 06:00PM | Paula&#039;s Deep Water Class @ Woodbury Pool (3ft-10ft) [Group Exercise]
-Fri 12/18 05:30PM - 06:15PM | Rhythm Ride w/ Francesca @ Spin Studio (Lower Level) [Group Exercise]
-Fri 12/18 06:15PM - 07:00PM | Yin Yoga w/Paula @ SMB Studio (Main Level) [Group Exercise]
 Sat 12/19 08:15AM - 09:00AM | Les Mills Body Combat Rotation @ Main Studio (Lower Level) [Group Exercise]
 Sat 12/19 08:30AM - 09:15AM | Cycling /Rotating Instructors @ Spin Studio (Lower Level) [Group Exercise]
-Sat 12/19 09:15AM - 10:15AM | Power PiYo with Pat D @ SMB Studio (Main Level) [Group Exercise]
+Sat 12/19 09:15AM - 10:00AM | Power PiYo with Pat D @ SMB Studio (Main Level) [Group Exercise]
 Sat 12/19 09:30AM - 10:15AM | Gladiator Fitness HIIT w/Geoff @ HIIT DECK (Wellness Center) [Group Exercise]
 Sat 12/19 09:30AM - 10:30AM | Les Mills BodyPump w/Francesca @ Main Studio (Lower Level) [Group Exercise]
 Sun 12/20 08:15AM - 09:00AM | Stretch, Flex, &amp; Reset w/Jacob @ SMB Studio (Main Level) [Group Exercise]
@@ -65,3 +54,8 @@ Thu 12/24 05:10PM - 05:55PM | Deep Water Moves W/Bernadette @ Woodbury Pool (3ft
 Fri 12/25 05:00AM - 09:30PM | CLOSED for Holiday @ Hot Tub (Alden Pool) [Group Exercise]
 Fri 12/25 09:00AM - 09:45AM | Deep Water Burdenko - 6 Lanes @ Woodbury Pool (3ft-10ft) [Group Exercise]
 Fri 12/25 05:15PM - 06:00PM | Paula&#039;s Deep Water Class @ Woodbury Pool (3ft-10ft) [Group Exercise]
+Sat 12/26 08:15AM - 09:00AM | Les Mills Body Combat Rotation @ Main Studio (Lower Level) [Group Exercise]
+Sat 12/26 08:30AM - 09:15AM | Cycling /Rotating Instructors @ Spin Studio (Lower Level) [Group Exercise]
+Sat 12/26 09:15AM - 10:00AM | Power PiYo with Pat D @ SMB Studio (Main Level) [Group Exercise]
+Sat 12/26 09:30AM - 10:15AM | Gladiator Fitness HIIT w/Geoff @ HIIT DECK (Wellness Center) [Group Exercise]
+Sat 12/26 09:30AM - 10:30AM | Les Mills BodyPump w/Francesca @ Main Studio (Lower Level) [Group Exercise]
