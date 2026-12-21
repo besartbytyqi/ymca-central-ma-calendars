@@ -1,5 +1,5 @@
-# Tri-Community Family Branch - 43 Everett St, Southbridge, MA 01550 - 2026-12-20 to 2026-12-26
-# 37 events
+# Tri-Community Family Branch - 43 Everett St, Southbridge, MA 01550 - 2026-12-21 to 2026-12-27
+# 42 events
 
 Mon 12/21 08:15AM - 08:45AM | Water Fitness @ Pool [Group Exercise]
 Mon 12/21 09:00AM - 11:30AM | Group Exercise @ Gym [Group Exercise]
@@ -38,3 +38,8 @@ Fri 12/25 09:00AM - 09:45AM | CANCELED: Fitball @ Lower Level [Group Exercise]
 Fri 12/25 10:00AM - 11:00AM | CANCELED: Progressive Hatha @ Lower Level [Group Exercise]
 Sat 12/26 08:00AM - 09:00AM | Cycle Fusion @ Lower Level [Group Exercise]
 Sat 12/26 09:15AM - 10:15AM | Yoga for All @ Lower Level [Group Exercise]
+Mon 12/28 08:15AM - 08:45AM | Water Fitness @ Pool [Group Exercise]
+Mon 12/28 09:00AM - 11:30AM | Group Exercise @ Gym [Group Exercise]
+Mon 12/28 09:00AM - 09:45AM | Fit After 50 @ Gym [Group Exercise]
+Mon 12/28 10:00AM - 11:00AM | Progressive Hatha @ Lower Level [Group Exercise]
+Mon 12/28 05:30PM - 06:15PM | Toy Box @ Lower Level [Group Exercise]

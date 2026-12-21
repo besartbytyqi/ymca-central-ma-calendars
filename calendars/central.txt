@@ -1,5 +1,5 @@
-# Central Community Branch - 766 Main St, Worcester, MA 01610 - 2026-12-20 to 2026-12-26
-# 29 events
+# Central Community Branch - 766 Main St, Worcester, MA 01610 - 2026-12-21 to 2026-12-27
+# 34 events
 
 Mon 12/21 09:00AM - 09:45AM | Aqua Zumba @ Small Pool [Group Exercise]
 Mon 12/21 05:00PM - 06:00PM | HIIT @ Studio A [Group Exercise]
@@ -30,3 +30,8 @@ Fri 12/25 05:30PM - 06:15PM | Pilates @ Studio A [Group Exercise]
 Fri 12/25 06:30PM - 07:30PM | Zumba @ Studio A [Group Exercise]
 Sat 12/26 09:00AM - 10:00AM | Spin @ Studio C [Group Exercise]
 Sat 12/26 10:00AM - 11:00AM | Step @ Studio A [Group Exercise]
+Mon 12/28 09:00AM - 09:45AM | Aqua Zumba @ Small Pool [Group Exercise]
+Mon 12/28 05:00PM - 06:00PM | HIIT @ Studio A [Group Exercise]
+Mon 12/28 06:00PM - 07:00PM | Women's Boxing @ Boxing Room [Group Exercise]
+Mon 12/28 06:45PM - 07:45PM | Zumba @ Studio A [Group Exercise]
+Mon 12/28 07:00PM - 08:30PM | Boxing Open Gym @ Boxing Room [Group Exercise]
