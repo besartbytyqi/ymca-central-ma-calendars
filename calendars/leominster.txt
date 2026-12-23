@@ -1,16 +1,9 @@
-# Leominster Community Branch - 108 Adams St, Leominster, MA 01453 - 2026-12-22 to 2026-12-28
-# 47 events
+# Leominster Community Branch - 108 Adams St, Leominster, MA 01453 - 2026-12-23 to 2026-12-29
+# 46 events
 
-Tue 12/22 05:15AM - 06:00AM | Sunrise Strength @ Group Exercise Room [Group Exercise]
-Tue 12/22 08:00AM - 09:00AM | Yoga for All @ Group Exercise Room [Group Exercise]
-Tue 12/22 09:15AM - 10:15AM | SilverSneakers @ Group Exercise Room [Group Exercise]
-Tue 12/22 10:30AM - 11:30AM | SilverSneakers @ Group Exercise Room [Group Exercise]
-Tue 12/22 12:45PM - 01:30PM | Scenic Cycling @ Group Exercise Room [Group Exercise]
-Tue 12/22 04:30PM - 05:30PM | Zumba @ Group Exercise Room [Group Exercise]
-Tue 12/22 07:00PM - 07:45PM | HIIT @ HIIT Deck [Group Exercise]
 Wed 12/23 05:15AM - 06:00AM | Early Bird Cycling @ Group Exercise Room [Group Exercise]
-Wed 12/23 07:00AM - 07:45AM | HIIT @ HIIT Deck [Group Exercise]
-Wed 12/23 08:15AM - 09:00AM | HIIT @ HIIT Deck [Group Exercise]
+Wed 12/23 07:00AM - 07:45AM | CANCELED: HIIT @ HIIT Deck [Group Exercise]
+Wed 12/23 08:15AM - 09:00AM | CANCELED: HIIT @ HIIT Deck [Group Exercise]
 Wed 12/23 09:15AM - 10:15AM | Zumba Gold @ Group Exercise Room [Group Exercise]
 Wed 12/23 10:30AM - 11:15AM | Zumba Gold Chair @ Group Exercise Room [Group Exercise]
 Wed 12/23 10:30AM - 11:15AM | HIIT @ HIIT Deck [Group Exercise]
@@ -48,3 +41,9 @@ Tue 12/29 10:30AM - 11:30AM | SilverSneakers @ Group Exercise Room [Group Exerci
 Tue 12/29 12:45PM - 01:30PM | CANCELED: Scenic Cycling @ Group Exercise Room [Group Exercise]
 Tue 12/29 04:30PM - 05:30PM | Zumba @ Group Exercise Room [Group Exercise]
 Tue 12/29 07:00PM - 07:45PM | HIIT @ HIIT Deck [Group Exercise]
+Wed 12/30 05:15AM - 06:00AM | Early Bird Cycling @ Group Exercise Room [Group Exercise]
+Wed 12/30 07:00AM - 07:45AM | HIIT @ HIIT Deck [Group Exercise]
+Wed 12/30 08:15AM - 09:00AM | HIIT @ HIIT Deck [Group Exercise]
+Wed 12/30 09:15AM - 10:15AM | Zumba Gold @ Group Exercise Room [Group Exercise]
+Wed 12/30 10:30AM - 11:15AM | Zumba Gold Chair @ Group Exercise Room [Group Exercise]
+Wed 12/30 10:30AM - 11:15AM | HIIT @ HIIT Deck [Group Exercise]
