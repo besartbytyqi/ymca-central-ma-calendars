@@ -1,12 +1,6 @@
-# Leominster Community Branch - 108 Adams St, Leominster, MA 01453 - 2026-12-23 to 2026-12-29
-# 46 events
+# Leominster Community Branch - 108 Adams St, Leominster, MA 01453 - 2026-12-24 to 2026-12-30
+# 48 events
 
-Wed 12/23 05:15AM - 06:00AM | Early Bird Cycling @ Group Exercise Room [Group Exercise]
-Wed 12/23 07:00AM - 07:45AM | CANCELED: HIIT @ HIIT Deck [Group Exercise]
-Wed 12/23 08:15AM - 09:00AM | CANCELED: HIIT @ HIIT Deck [Group Exercise]
-Wed 12/23 09:15AM - 10:15AM | Zumba Gold @ Group Exercise Room [Group Exercise]
-Wed 12/23 10:30AM - 11:15AM | Zumba Gold Chair @ Group Exercise Room [Group Exercise]
-Wed 12/23 10:30AM - 11:15AM | HIIT @ HIIT Deck [Group Exercise]
 Thu 12/24 05:15AM - 06:00AM | Sunrise Strength @ Group Exercise Room [Group Exercise]
 Thu 12/24 08:00AM - 09:00AM | Yoga for All @ Group Exercise Room [Group Exercise]
 Thu 12/24 09:15AM - 10:15AM | SilverSneakers @ Group Exercise Room [Group Exercise]
@@ -47,3 +41,11 @@ Wed 12/30 08:15AM - 09:00AM | HIIT @ HIIT Deck [Group Exercise]
 Wed 12/30 09:15AM - 10:15AM | Zumba Gold @ Group Exercise Room [Group Exercise]
 Wed 12/30 10:30AM - 11:15AM | Zumba Gold Chair @ Group Exercise Room [Group Exercise]
 Wed 12/30 10:30AM - 11:15AM | HIIT @ HIIT Deck [Group Exercise]
+Thu 12/31 05:15AM - 06:00AM | Sunrise Strength @ Group Exercise Room [Group Exercise]
+Thu 12/31 08:00AM - 09:00AM | Yoga for All @ Group Exercise Room [Group Exercise]
+Thu 12/31 09:15AM - 10:15AM | SilverSneakers @ Group Exercise Room [Group Exercise]
+Thu 12/31 10:30AM - 11:15AM | Active Adults @ Group Exercise Room [Group Exercise]
+Thu 12/31 11:45AM - 12:30PM | CANCELED: Scenic Cycling @ Group Exercise Room [Group Exercise]
+Thu 12/31 04:30PM - 05:30PM | Zumba @ Group Exercise Room [Group Exercise]
+Thu 12/31 06:15PM - 07:00PM | Spin @ Group Exercise Room [Group Exercise]
+Thu 12/31 07:00PM - 07:45PM | HIIT @ HIIT Deck [Group Exercise]

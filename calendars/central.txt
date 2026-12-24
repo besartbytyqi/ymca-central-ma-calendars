@@ -1,12 +1,6 @@
-# Central Community Branch - 766 Main St, Worcester, MA 01610 - 2026-12-23 to 2026-12-29
-# 34 events
+# Central Community Branch - 766 Main St, Worcester, MA 01610 - 2026-12-24 to 2026-12-30
+# 35 events
 
-Wed 12/23 08:00AM - 08:45AM | Pilates @ Studio A [Group Exercise]
-Wed 12/23 08:45AM - 09:30AM | Yoga @ Studio A [Group Exercise]
-Wed 12/23 09:00AM - 09:45AM | Aqua Stretch and Flex @ Small Pool [Group Exercise]
-Wed 12/23 05:00PM - 06:00PM | HIIT @ Studio A [Group Exercise]
-Wed 12/23 06:45PM - 07:45PM | Zumba @ Studio A [Group Exercise]
-Wed 12/23 07:00PM - 08:30PM | Boxing Open Gym @ Boxing Room [Group Exercise]
 Thu 12/24 06:00AM - 06:30AM | Cycling @ Studio C [Group Exercise]
 Thu 12/24 06:30AM - 07:00AM | Sunrise Strength @ Studio A [Group Exercise]
 Thu 12/24 08:00AM - 09:00AM | Mobility Training @ Studio A [Group Exercise]
@@ -35,3 +29,10 @@ Wed 12/30 09:00AM - 09:45AM | Aqua Stretch and Flex @ Small Pool [Group Exercise
 Wed 12/30 05:00PM - 06:00PM | HIIT @ Studio A [Group Exercise]
 Wed 12/30 06:45PM - 07:45PM | Zumba @ Studio A [Group Exercise]
 Wed 12/30 07:00PM - 08:30PM | Boxing Open Gym @ Boxing Room [Group Exercise]
+Thu 12/31 06:00AM - 06:30AM | Cycling @ Studio C [Group Exercise]
+Thu 12/31 06:30AM - 07:00AM | Sunrise Strength @ Studio A [Group Exercise]
+Thu 12/31 08:00AM - 09:00AM | Mobility Training @ Studio A [Group Exercise]
+Thu 12/31 09:00AM - 09:45AM | Aqua Dance: Classics @ Small Pool [Group Exercise]
+Thu 12/31 06:00PM - 08:30PM | Boxing Open Gym @ Boxing Room [Group Exercise]
+Thu 12/31 06:00PM - 07:00PM | Cycling @ Studio C [Group Exercise]
+Thu 12/31 06:45PM - 07:45PM | ZumbaSTRONG @ Studio A [Group Exercise]

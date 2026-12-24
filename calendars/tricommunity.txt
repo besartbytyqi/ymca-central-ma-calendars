@@ -1,13 +1,6 @@
-# Tri-Community Family Branch - 43 Everett St, Southbridge, MA 01550 - 2026-12-23 to 2026-12-29
-# 43 events
+# Tri-Community Family Branch - 43 Everett St, Southbridge, MA 01550 - 2026-12-24 to 2026-12-30
+# 44 events
 
-Wed 12/23 06:00AM - 06:45AM | Cycling @ Lower Level [Group Exercise]
-Wed 12/23 08:15AM - 08:45AM | Water Fitness @ Pool [Group Exercise]
-Wed 12/23 09:00AM - 09:45AM | Zumba @ Gym [Group Exercise]
-Wed 12/23 09:00AM - 11:00AM | Group Exercise @ Gym [Group Exercise]
-Wed 12/23 09:00AM - 09:45AM | POUND @ Lower Level [Group Exercise]
-Wed 12/23 10:00AM - 10:45AM | Fit After 50 @ Gym [Group Exercise]
-Wed 12/23 06:00PM - 07:00PM | Yoga @ Lower Level [Group Exercise]
 Thu 12/24 06:00AM - 06:45AM | Power Pulse @ Studio 2 [Group Exercise]
 Thu 12/24 06:15AM - 07:00AM | Cycling @ Lower Level [Group Exercise]
 Thu 12/24 08:00AM - 11:30AM | Group Exercise @ Gym [Group Exercise]
@@ -44,3 +37,11 @@ Wed 12/30 09:00AM - 11:00AM | Group Exercise @ Gym [Group Exercise]
 Wed 12/30 09:00AM - 09:45AM | POUND @ Lower Level [Group Exercise]
 Wed 12/30 10:00AM - 10:45AM | Fit After 50 @ Gym [Group Exercise]
 Wed 12/30 06:00PM - 07:00PM | Yoga @ Lower Level [Group Exercise]
+Thu 12/31 06:00AM - 06:45AM | Power Pulse @ Studio 2 [Group Exercise]
+Thu 12/31 06:15AM - 07:00AM | Cycling @ Lower Level [Group Exercise]
+Thu 12/31 08:00AM - 11:30AM | Group Exercise @ Gym [Group Exercise]
+Thu 12/31 08:30AM - 09:30AM | Yoga for All @ Lower Level [Group Exercise]
+Thu 12/31 09:00AM - 10:00AM | Water Volleyball @ Pool [Group Exercise]
+Thu 12/31 09:00AM - 09:45AM | Fitness Party @ Gym [Group Exercise]
+Thu 12/31 10:00AM - 11:15AM | Strength Training Circuit @ Fitness Center [Group Exercise]
+Thu 12/31 05:00PM - 06:00PM | Circuits &amp; More @ Lower Level [Group Exercise]
