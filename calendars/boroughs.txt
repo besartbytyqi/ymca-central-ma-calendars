@@ -1,15 +1,6 @@
-# Boroughs Family Branch - 4 Valente Drive, Westborough, MA 01581 - 2026-12-25 to 2026-12-31
-# 83 events
+# Boroughs Family Branch - 4 Valente Drive, Westborough, MA 01581 - 2026-12-26 to 2027-01-01
+# 81 events
 
-Fri 12/25 05:45AM - 06:30AM | CANCELED: Pilates @ Studio 1 [Group Exercise]
-Fri 12/25 05:45AM - 06:30AM | CANCELED: Group Cycling @ Cycling Studio [Group Exercise]
-Fri 12/25 06:45AM - 07:15AM | CANCELED: Morning Muscle: LIIT @ Studio 1 [Group Exercise]
-Fri 12/25 08:00AM - 09:00AM | CANCELED: Power Vinyasa Yoga @ Studio 2 [Group Exercise]
-Fri 12/25 09:15AM - 10:15AM | CANCELED: Kick Bootcamp @ Studio 1 [Group Exercise]
-Fri 12/25 10:30AM - 11:30AM | CANCELED: Kripalu Vinyasa Yoga @ Studio 2 [Group Exercise]
-Fri 12/25 10:30AM - 11:30AM | CANCELED: SilverSneakers @ Studio 1 [Group Exercise]
-Fri 12/25 11:30AM - 12:25PM | CANCELED: Chair Assisted Yoga @ Studio 1 [Group Exercise]
-Fri 12/25 06:45PM - 07:45PM | CANCELED: Zumba @ Studio 1 [Group Exercise]
 Sat 12/26 07:00AM - 08:00AM | Group Cycling @ Cycling Studio [Group Exercise]
 Sat 12/26 08:15AM - 09:15AM | Yoga @ Studio 2 [Group Exercise]
 Sat 12/26 08:30AM - 09:30AM | Group Cycling @ Cycling Studio [Group Exercise]
@@ -84,3 +75,10 @@ Fri 01/01 10:30AM - 11:30AM | Kripalu Vinyasa Yoga @ Studio 2 [Group Exercise]
 Fri 01/01 10:30AM - 11:30AM | SilverSneakers @ Studio 1 [Group Exercise]
 Fri 01/01 11:30AM - 12:25PM | Chair Assisted Yoga @ Studio 1 [Group Exercise]
 Fri 01/01 06:45PM - 07:45PM | Zumba @ Studio 1 [Group Exercise]
+Sat 01/02 07:00AM - 08:00AM | Group Cycling @ Cycling Studio [Group Exercise]
+Sat 01/02 08:15AM - 09:15AM | Yoga @ Studio 2 [Group Exercise]
+Sat 01/02 08:30AM - 09:30AM | Group Cycling @ Cycling Studio [Group Exercise]
+Sat 01/02 08:45AM - 09:45AM | Mat PiYo Core @ Studio 1 [Group Exercise]
+Sat 01/02 10:00AM - 11:00AM | Muscle Conditioning @ Studio 1 [Group Exercise]
+Sat 01/02 10:00AM - 11:00AM | Zumba @ Studio 2 [Group Exercise]
+Sat 01/02 11:15AM - 12:45PM | Pilates Barre @ Studio 1 [Group Exercise]
