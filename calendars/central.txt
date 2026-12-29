@@ -1,11 +1,6 @@
-# Central Community Branch - 766 Main St, Worcester, MA 01610 - 2026-12-28 to 2027-01-03
-# 32 events
+# Central Community Branch - 766 Main St, Worcester, MA 01610 - 2026-12-29 to 2027-01-04
+# 34 events
 
-Mon 12/28 09:00AM - 09:45AM | CANCELED: Aqua Zumba @ Small Pool [Group Exercise]
-Mon 12/28 05:00PM - 06:00PM | HIIT @ Studio A [Group Exercise]
-Mon 12/28 06:00PM - 07:00PM | Women's Boxing @ Boxing Room [Group Exercise]
-Mon 12/28 06:45PM - 07:45PM | Zumba @ Studio A [Group Exercise]
-Mon 12/28 07:00PM - 08:30PM | Boxing Open Gym @ Boxing Room [Group Exercise]
 Tue 12/29 06:00AM - 07:00AM | Cycling @ Cycling [Group Exercise]
 Tue 12/29 08:00AM - 09:00AM | Mobility Training @ Studio A [Group Exercise]
 Tue 12/29 09:00AM - 09:45AM | Aqua Stretch and Flex @ Small Pool [Group Exercise]
@@ -26,10 +21,17 @@ Thu 12/31 06:00PM - 07:00PM | Cycling @ Studio C [Group Exercise]
 Fri 01/01 09:00AM - 09:45AM | Aqua Zumba @ Small Pool [Group Exercise]
 Fri 01/01 05:30PM - 06:15PM | Pilates @ Studio A [Group Exercise]
 Fri 01/01 06:30PM - 07:30PM | Zumba @ Studio A [Group Exercise]
-Sat 01/02 09:00AM - 10:00AM | Spin @ Studio C [Group Exercise]
+Sat 01/02 09:00AM - 10:00AM | CANCELED: Spin @ Studio C [Group Exercise]
 Sat 01/02 10:00AM - 11:00AM | Step @ Studio A [Group Exercise]
+Sat 01/02 10:00AM - 04:00PM | Fitness Bonanza @ Studio A [Group Exercise]
 Mon 01/04 09:00AM - 09:45AM | Aqua Zumba @ Small Pool [Group Exercise]
 Mon 01/04 05:00PM - 06:00PM | HIIT @ Studio A [Group Exercise]
 Mon 01/04 06:00PM - 07:00PM | Women's Boxing @ Boxing Room [Group Exercise]
-Mon 01/04 06:45PM - 07:45PM | Zumba @ Studio A [Group Exercise]
+Mon 01/04 06:15PM - 07:15PM | Zumba @ Studio A [Group Exercise]
 Mon 01/04 07:00PM - 08:30PM | Boxing Open Gym @ Boxing Room [Group Exercise]
+Tue 01/05 06:00AM - 07:00AM | Cycling @ Cycling [Group Exercise]
+Tue 01/05 08:00AM - 09:00AM | Mobility Training @ Studio A [Group Exercise]
+Tue 01/05 09:00AM - 09:45AM | Aqua Stretch and Flex @ Small Pool [Group Exercise]
+Tue 01/05 06:00PM - 08:30PM | Boxing Open Gym @ Boxing Room [Group Exercise]
+Tue 01/05 06:00PM - 07:00PM | Cycling @ Studio C [Group Exercise]
+Tue 01/05 06:00PM - 07:30PM | Line Dance! @ Studio A [Group Exercise]

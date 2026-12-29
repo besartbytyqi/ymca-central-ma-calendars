@@ -8,78 +8,10 @@ DESCRIPTION:Schedule for Central Community Branch - 766 Main St\, Worceste
 X-WR-CALNAME:YMCA - Central Community Branch
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:CANCELED: Aqua Zumba @ Small Pool
-DTSTART:20261228T140000Z
-DTEND:20261228T144500Z
-DTSTAMP:20261228T194509Z
-UID:central-monday-december-28-2026-900am-945am-canceled-aqua-zumba@ymcaof
- cm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nBranch: Central 
- Community Branch
-LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
-  MA 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HIIT @ Studio A
-DTSTART:20261228T220000Z
-DTEND:20261228T230000Z
-DTSTAMP:20261228T194509Z
-UID:central-monday-december-28-2026-500pm-600pm-hiit@ymcaofcm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
- mmunity Branch
-LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Women's Boxing @ Boxing Room
-DTSTART:20261228T230000Z
-DTEND:20261229T000000Z
-DTSTAMP:20261228T194509Z
-UID:central-monday-december-28-2026-600pm-700pm-womens-boxing@ymcaofcm-702
- 2
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
-  Community Branch
-LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
- \, MA 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zumba @ Studio A
-DTSTART:20261228T234500Z
-DTEND:20261229T004500Z
-DTSTAMP:20261228T194509Z
-UID:central-monday-december-28-2026-645pm-745pm-zumba@ymcaofcm-7022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
- mmunity Branch
-LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
- A 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Boxing Open Gym @ Boxing Room
-DTSTART:20261229T000000Z
-DTEND:20261229T013000Z
-DTSTAMP:20261228T194509Z
-UID:central-monday-december-28-2026-700pm-830pm-boxing-open-gym@ymcaofcm-7
- 022
-CATEGORIES:Group Exercise
-DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
-  Community Branch
-LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
- \, MA 01610
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cycling @ Cycling
 DTSTART:20261229T110000Z
 DTEND:20261229T120000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-tuesday-december-29-2026-600am-700am-cycling@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Cycling\nBranch: Central Com
@@ -92,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Mobility Training @ Studio A
 DTSTART:20261229T130000Z
 DTEND:20261229T140000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-tuesday-december-29-2026-800am-900am-mobility-training@ymcaofc
  m-7022
 CATEGORIES:Group Exercise
@@ -106,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Stretch and Flex @ Small Pool
 DTSTART:20261229T140000Z
 DTEND:20261229T144500Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-tuesday-december-29-2026-900am-945am-aqua-stretch-and-flex@ymc
  aofcm-7022
 CATEGORIES:Group Exercise
@@ -120,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20261229T230000Z
 DTEND:20261230T013000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-tuesday-december-29-2026-600pm-830pm-boxing-open-gym@ymcaofcm-
  7022
 CATEGORIES:Group Exercise
@@ -134,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Studio C
 DTSTART:20261229T230000Z
 DTEND:20261230T000000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-tuesday-december-29-2026-600pm-700pm-cycling@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nBranch: Central Co
@@ -147,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates @ Studio A
 DTSTART:20261230T130000Z
 DTEND:20261230T134500Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-wednesday-december-30-2026-800am-845am-pilates@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
@@ -160,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga @ Studio A
 DTSTART:20261230T134500Z
 DTEND:20261230T143000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-wednesday-december-30-2026-845am-930am-yoga@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
@@ -173,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Stretch and Flex @ Small Pool
 DTSTART:20261230T140000Z
 DTEND:20261230T144500Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-wednesday-december-30-2026-900am-945am-aqua-stretch-and-flex@y
  mcaofcm-7022
 CATEGORIES:Group Exercise
@@ -187,7 +119,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ Studio A
 DTSTART:20261230T220000Z
 DTEND:20261230T230000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-wednesday-december-30-2026-500pm-600pm-hiit@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
@@ -200,7 +132,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio A
 DTSTART:20261230T234500Z
 DTEND:20261231T004500Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-wednesday-december-30-2026-645pm-745pm-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
@@ -213,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20261231T000000Z
 DTEND:20261231T013000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-wednesday-december-30-2026-700pm-830pm-boxing-open-gym@ymcaofc
  m-7022
 CATEGORIES:Group Exercise
@@ -227,7 +159,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Studio C
 DTSTART:20261231T110000Z
 DTEND:20261231T113000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-thursday-december-31-2026-600am-630am-cycling@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nBranch: Central Co
@@ -240,7 +172,7 @@ BEGIN:VEVENT
 SUMMARY:Sunrise Strength @ Studio A
 DTSTART:20261231T113000Z
 DTEND:20261231T120000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-thursday-december-31-2026-630am-700am-sunrise-strength@ymcaofc
  m-7022
 CATEGORIES:Group Exercise
@@ -254,7 +186,7 @@ BEGIN:VEVENT
 SUMMARY:Mobility Training @ Studio A
 DTSTART:20261231T130000Z
 DTEND:20261231T140000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-thursday-december-31-2026-800am-900am-mobility-training@ymcaof
  cm-7022
 CATEGORIES:Group Exercise
@@ -268,7 +200,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Dance: Classics @ Small Pool
 DTSTART:20261231T140000Z
 DTEND:20261231T144500Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-thursday-december-31-2026-900am-945am-aqua-dance-classics@ymca
  ofcm-7022
 CATEGORIES:Group Exercise
@@ -282,7 +214,7 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20261231T230000Z
 DTEND:20270101T013000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-thursday-december-31-2026-600pm-830pm-boxing-open-gym@ymcaofcm
  -7022
 CATEGORIES:Group Exercise
@@ -296,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling @ Studio C
 DTSTART:20261231T230000Z
 DTEND:20270101T000000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-thursday-december-31-2026-600pm-700pm-cycling@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nBranch: Central Co
@@ -309,7 +241,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Zumba @ Small Pool
 DTSTART:20270101T140000Z
 DTEND:20270101T144500Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-friday-january-1-2027-900am-945am-aqua-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nBranch: Central 
@@ -322,7 +254,7 @@ BEGIN:VEVENT
 SUMMARY:Pilates @ Studio A
 DTSTART:20270101T223000Z
 DTEND:20270101T231500Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-friday-january-1-2027-530pm-615pm-pilates@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
@@ -335,7 +267,7 @@ BEGIN:VEVENT
 SUMMARY:Zumba @ Studio A
 DTSTART:20270101T233000Z
 DTEND:20270102T003000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-friday-january-1-2027-630pm-730pm-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
@@ -345,11 +277,12 @@ LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Spin @ Studio C
+SUMMARY:CANCELED: Spin @ Studio C
 DTSTART:20270102T140000Z
 DTEND:20270102T150000Z
-DTSTAMP:20261228T194509Z
-UID:central-saturday-january-2-2027-900am-1000am-spin@ymcaofcm-7022
+DTSTAMP:20261229T165713Z
+UID:central-saturday-january-2-2027-900am-1000am-canceled-spin@ymcaofcm-70
+ 22
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nBranch: Central Co
  mmunity Branch
@@ -361,8 +294,22 @@ BEGIN:VEVENT
 SUMMARY:Step @ Studio A
 DTSTART:20270102T150000Z
 DTEND:20270102T160000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-saturday-january-2-2027-1000am-1100am-step@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fitness Bonanza @ Studio A
+DTSTART:20270102T150000Z
+DTEND:20270102T210000Z
+DTSTAMP:20261229T165713Z
+UID:central-saturday-january-2-2027-1000am-400pm-fitness-bonanza@ymcaofcm-
+ 7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
  mmunity Branch
@@ -374,7 +321,7 @@ BEGIN:VEVENT
 SUMMARY:Aqua Zumba @ Small Pool
 DTSTART:20270104T140000Z
 DTEND:20270104T144500Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-monday-january-4-2027-900am-945am-aqua-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nBranch: Central 
@@ -387,7 +334,7 @@ BEGIN:VEVENT
 SUMMARY:HIIT @ Studio A
 DTSTART:20270104T220000Z
 DTEND:20270104T230000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-monday-january-4-2027-500pm-600pm-hiit@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
@@ -400,7 +347,7 @@ BEGIN:VEVENT
 SUMMARY:Women's Boxing @ Boxing Room
 DTSTART:20270104T230000Z
 DTEND:20270105T000000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-monday-january-4-2027-600pm-700pm-womens-boxing@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
@@ -411,10 +358,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zumba @ Studio A
-DTSTART:20270104T234500Z
-DTEND:20270105T004500Z
-DTSTAMP:20261228T194509Z
-UID:central-monday-january-4-2027-645pm-745pm-zumba@ymcaofcm-7022
+DTSTART:20270104T231500Z
+DTEND:20270105T001500Z
+DTSTAMP:20261229T165713Z
+UID:central-monday-january-4-2027-615pm-715pm-zumba@ymcaofcm-7022
 CATEGORIES:Group Exercise
 DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
  mmunity Branch
@@ -426,7 +373,7 @@ BEGIN:VEVENT
 SUMMARY:Boxing Open Gym @ Boxing Room
 DTSTART:20270105T000000Z
 DTEND:20270105T013000Z
-DTSTAMP:20261228T194509Z
+DTSTAMP:20261229T165713Z
 UID:central-monday-january-4-2027-700pm-830pm-boxing-open-gym@ymcaofcm-702
  2
 CATEGORIES:Group Exercise
@@ -434,6 +381,87 @@ DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
   Community Branch
 LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
  \, MA 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cycling @ Cycling
+DTSTART:20270105T110000Z
+DTEND:20270105T120000Z
+DTSTAMP:20261229T165713Z
+UID:central-tuesday-january-5-2027-600am-700am-cycling@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Cycling\nBranch: Central Com
+ munity Branch
+LOCATION:Cycling\, Central Community Branch\, 766 Main St\, Worcester\, MA
+  01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mobility Training @ Studio A
+DTSTART:20270105T130000Z
+DTEND:20270105T140000Z
+DTSTAMP:20261229T165713Z
+UID:central-tuesday-january-5-2027-800am-900am-mobility-training@ymcaofcm-
+ 7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aqua Stretch and Flex @ Small Pool
+DTSTART:20270105T140000Z
+DTEND:20270105T144500Z
+DTSTAMP:20261229T165713Z
+UID:central-tuesday-january-5-2027-900am-945am-aqua-stretch-and-flex@ymcao
+ fcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Small Pool\nBranch: Central 
+ Community Branch
+LOCATION:Small Pool\, Central Community Branch\, 766 Main St\, Worcester\,
+  MA 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boxing Open Gym @ Boxing Room
+DTSTART:20270105T230000Z
+DTEND:20270106T013000Z
+DTSTAMP:20261229T165713Z
+UID:central-tuesday-january-5-2027-600pm-830pm-boxing-open-gym@ymcaofcm-70
+ 22
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Boxing Room\nBranch: Central
+  Community Branch
+LOCATION:Boxing Room\, Central Community Branch\, 766 Main St\, Worcester
+ \, MA 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cycling @ Studio C
+DTSTART:20270105T230000Z
+DTEND:20270106T000000Z
+DTSTAMP:20261229T165713Z
+UID:central-tuesday-january-5-2027-600pm-700pm-cycling@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio C\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio C\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Line Dance! @ Studio A
+DTSTART:20270105T230000Z
+DTEND:20270106T003000Z
+DTSTAMP:20261229T165713Z
+UID:central-tuesday-january-5-2027-600pm-730pm-line-dance@ymcaofcm-7022
+CATEGORIES:Group Exercise
+DESCRIPTION:Category: Group Exercise\nStudio: Studio A\nBranch: Central Co
+ mmunity Branch
+LOCATION:Studio A\, Central Community Branch\, 766 Main St\, Worcester\, M
+ A 01610
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
